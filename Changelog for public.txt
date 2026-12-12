@@ -16,12 +16,18 @@ Issues Fixed:
 - Gary's opponent in an OW battle on Route 37 missing his Pokémon for the battle
 - Fix certain trainers having Alolan/Galarian forms of Pokémon in battle
 - Fix graphical glitch with PWC building in the alternate universe in the postgame
+- Fix being able to see into the void on Unova Route 20
+- Fix Pokémon Adventures trainers in the postgame having inaccurate teams
+- Furfrou forms having incorrect shiny icons
 
 Misc.:
 - Further improve map graphics across the game as a whole
 - Fix Officer Jenny having incorrect text colour in Saffron City and Safari Zone Kanto
-- Delete duplicate Pokémon cry files in Audio/SE, which should reduce zip file extraction times/compensate for the new audio
-- Add a .nomedia file to the game's root folder to prevent images showing up in phone gallery
+- Delete duplicate Pokémon cry files in Audio/SE
+- Add a .nomedia file to the game's root folder to prevent the game's graphics from showing up in phone gallery
+- TM pocket sorts by numerical order rather than lexicographic order
+- Added a key to register an item when hovering over it in the bag
+- Removed Dynamax/Legendary Pokémon trainer sprites as per Reinhartmax's wishes
 
 
 **************************
