@@ -132,7 +132,9 @@ Asso
 Cancel
 Annulla
 Master
-Master
+Maestro
+\rGreat, let's begin!
+\rOttimo, iniziamo!
 [Map1]
 \bHello! Sorry to keep you waiting!
 \bCiao! Ti chiedo scusa per l'attesa!
@@ -989,6 +991,54 @@ Yes
 Sì
 No
 No
+This place...appears to be Pallet Town.
+Questo posto... sembra essere Biancavilla.
+This place...appears to be the Viridian Gym.
+Questo posto... sembra essere la Palestra di Smeraldopoli.
+This place...appears to be the Indigo Plateau.
+Questo posto... sembra essere l'Altopiano Blu.
+This place...appears to be Viridian Forest.
+Questo posto... sembra essere il Bosco Smeraldo.
+This place...appears to be New Bark Town.
+Questo posto... sembra essere Borgo Foglianova.
+This place...appears to be Viridian City.
+Questo posto... sembra essere Smeraldopoli.
+This place...appears to be Ecruteak City.
+Questo posto... sembra essere Amarantopoli.
+This place...appears to be Slateport City.
+Questo posto... sembra essere Porto Selcepoli.
+This place...appears to be Littleroot Town.
+Questo posto... sembra essere Albanova.
+This place...appears to be the Battle Tower.
+Questo posto... sembra essere la Torre Lotta.
+This place...appears to be Iron Island.
+Questo posto... sembra essere l Isola Ferrosa.
+This place...appears to be Pastoria City.
+Questo posto... sembra essere Pratopoli.
+This place...appears to be Mt. Coronet.
+Questo posto... sembra essere il Monte Corona.
+This place...appears to be the Unova Pokémon League.
+Questo posto... sembra essere la Lega Pokémon di Unima.
+This place...appears to be the Unova Pokémon League.
+Questo posto... sembra essere la Lega Pokémon di Unima.
+This place...appears to be Nimbasa City.
+Questo posto... sembra essere Sciroccopoli.
+This place...appears to be Virbank City.
+Questo posto... sembra essere Zondopoli.
+This place...appears to be Aspertia City.
+Questo posto... sembra essere Alisopoli.
+This place...appears to be Geosenge Town.
+Questo posto... sembra essere Cromleburgo.
+This place...appears to be Shalour City.
+Questo posto... sembra essere Yantaropoli.
+This place...appears to be Iki Town.
+Questo posto... sembra essere Lili.
+This place...appears to be Aether Paradise.
+Questo posto... sembra essere Æther Paradise.
+This place...appears to be Tower Summit.
+Questo posto... sembra essere la Vetta della Torre.
+This place...appears to be Slumbering Weald.
+Questo posto... sembra essere il Bosco Assopito.
 [Map76]
 \bBe careful of the grass. Wild Pokémon can jump out.
 \bAttenzione all'erba alta: i Pokémon selvatici possono balzare fuori all'improvviso!
@@ -1081,6 +1131,10 @@ Nuvema
 Soffiolieve
 Lumiose
 Luminopoli
+When confused, a Pokémon's may attack itself.
+Quando è confuso, un Pokémon può attaccare se stesso.
+When confused, a Pokémon's may attack itself.
+Quando è confuso, un Pokémon può attaccare se stesso.
 [Map78]
 \bAbra...
 \bAbra...
@@ -1330,6 +1384,10 @@ Yes
 Sì
 No
 No
+\bThis path is currently under construction.
+\bQuesto sentiero è attualmente in costruzione.
+\bThis path leads to the Battle Pyramid. Only Trainers who have beat the six other Frontiers may go here.
+\bQuesto sentiero porta alla Piramide Lotta. Solo gli Allenatori che hanno sconfitto gli altri sei Assi del Parco possono passare qui.
 [Map83]
 \rSuzie: Have you battled my big brother yet?
 \rSuzie: C'è già stato un confronto sul campo con mio fratello maggiore?
@@ -2820,7 +2878,7 @@ Isola Cero
 Farfetch'd
 Farfetch'd
 Autumn
-Autumn
+Autunno
 \PN traded Spearow for Farfetch'd!
 \PN scambia Spearow per Farfetch'd!
 \bThanks!
@@ -2911,11 +2969,11 @@ Lin
 Cufant
 Cufant
 Class
-Class
+Classe
 \PN traded Sylveon for Cufant!
 \PN scambia Sylveon per Cufant!
 \rFree
-\rFree
+\rGratis
 \bI'm looking for a Psyduck.
 \bSto cercando un Psyduck.
 \bWant to trade it for my Stunfisk?
@@ -3748,7 +3806,7 @@ Pokémon Fan Magazine\n Grande estrazione a premi mensile!
 \rPsy?
 \rPsy?
 \rFree!
-\rFree!
+\rLibero!
 Yes
 Sì
 No
@@ -5204,7 +5262,7 @@ Accipicchia, sembra che i Pokémon pronti alla lotta non siano sufficienti. Rivo
 \rHehe, desperate yea? I could heal you up with the unit behind me, but it is still not ready yet.
 \rEh eh, la disperazione chiama, vero? Potrei rimettere in sesto la squadra con il macchinario alle mie spalle, ma non è ancora pronto.
 \rSheeeeeeeesh.
-\rSheeeeeeeesh.
+\rAcciderbolina.
 \rEither these Titans have a ridiculous amount of health and/or defenses, or our damage is being reduced by an insane amount.
 \rO questi Titani vantano una quantità spropositata di PS e difese, oppure i danni inflitti subiscono una riduzione folle.
 \rWelp. Either way, it sure feels like I'm facing a JRPG boss every time.
@@ -5386,7 +5444,7 @@ Veterano
 Ace
 Asso
 Master
-Master
+Maestro
 Challenge
 Sfida
 Win Counts
@@ -5399,6 +5457,14 @@ Yes?
 Sì?
 No!
 No!
+\bYou want some general tips? Hmm. Best tip I can give here is to expect the unexpected. They don't play by the meta of the main series game, they play by PoMas's meta.
+\bVuoi qualche consiglio generale? Mmm. Il miglior consiglio che posso darti qui è di aspettarti l'inaspettato. Non giocano secondo il meta dei giochi principali, ma secondo il meta di PoMas.
+\ch[77,,Default Beats,Spring Violin,Summer Flute,Autumn Guitar,Winter Harmonica,Night Piano]
+\ch[77,,Ritmo Predefinito,Violino Primaverile,Flauto Estivo,Chitarra Autunnale,Armonica Invernale,Piano Notturno]
+YOU HAVE \v[80] CREDITS IN YOUR ACCOUNT. PLEASE SELECT AN OPTION.\ch[98,-1,View active buffs,Other options?,Close menu]
+HAI \v[80] CREDITI SUL TUO ACCOUNT. SELEZIONA UN'OPZIONE.\ch[98,-1,Vedi potenziamenti,Altre opzioni?,Chiudi menu]
+The other options have been grayed out. Maybe they can only be accessed before starting a challenge?
+Le altre opzioni sono disattivate. Forse vi si può accedere solo prima di iniziare una sfida?
 [Map152]
 Celadon City Pokémon Gym Leader:\nErika
 Capopalestra di Azzurropoli:\nErika
@@ -5895,6 +5961,8 @@ Forse.
 \rLa MT53 contiene Energipalla. Infligge danni e può ridurre la Difesa Speciale dell'avversario.
 \rErika: Aren't the perfume and flowers here just lovely?
 \rErika: Non trovi che il profumo e i fiori qui siano semplicemente incantevoli?
+\bThey are strong against Water, Ground, and Rock. Electirc, Grass, Ground, and Water moves also don't do much damage.
+\bSono forti contro i tipi Acqua, Terra e Roccia. Inoltre, le mosse Elettro, Erba, Terra e Acqua infliggono loro pochi danni.
 [Map164]
 \rPlease don't get out of hand.
 \rPer favore, niente colpi di testa.
@@ -6455,7 +6523,7 @@ Amichevole e dal movimento lento.
 Safari Game
 Gioco Safari
 \bRem raid
-\bRem raid
+\bIncursione Rem
 \rKanga
 \rKanga
 \bThis Pokémon is so cool!
@@ -6465,7 +6533,7 @@ Nome: Lapras
 The king of the seas.
 Il re dei mari.
 \rSlow...
-\rSlow...
+\rLento...
 \rKaku
 \rKaku
 [Map175]
@@ -7234,7 +7302,7 @@ Niente affatto?
 \bStop! I'm gonna beat you!
 \bFermati! Ti sconfiggerò!
 Ugh.
-Ugh.
+Uff.
 \bWe used to have a Gym on the island. I miss it.
 \bUn tempo avevamo una Palestra sull'isola. Mi manca.
 \bWhat are you looking for?
@@ -7509,7 +7577,7 @@ No
 \bThe Indigo League is done. Come back next year.
 \bLa Lega Indaco si è conclusa. Torna l'anno prossimo.
 \rFree Free
-\rFree Free
+\rGratis Gratis
 Yes
 Sì
 No
@@ -9737,7 +9805,7 @@ Che sfortuna! Ricevi comunque dei Crediti del Grandeur Club per il tentativo.
 You got \v[61] credits.
 Hai ottenuto \v[61] crediti.
 Ding dong!
-Ding dong!
+Din don!
 \bLuc-ker: I made a severe and continuous lapse in my judgement, and I don't expect to be forgiven. I'm simply here to apologize.
 \bLuc-ker: Ho commesso un grave e continuo errore di giudizio, e non mi aspetto di essere perdonato. Sono qui solo per scusarmi.
 \bI recognise how difficult the Titan Challenge is, so I'm going to help you out a little. Pay attention to what's to my left next time in the Titan Challenge.
@@ -10903,7 +10971,7 @@ La fredda porta di ferro è chiusa.
 \rMarley: I... am Marley. I... I don't like to talk... I choose my words carefully, but they may still hurt someone accidentally...
 \rRisetta: Io... sono Risetta. Non mi piace parlare... Scelgo le mie parole con cura, ma potrebbero comunque ferire qualcuno accidentalmente...
 \ts[5]Ding dong!
-\ts[5]Ding dong!
+\ts[5]Din don!
 \bI recognise how difficult the Sync Challenge is, so I'm going to help you out a little. Pay attention to what's to my left next time in the Sync Challenge.
 \bRiconosco quanto sia difficile la Sfida Sincronia, quindi ti darò una mano. La prossima volta, nella Sfida Sincronia, fai attenzione a quello che ho alla mia sinistra.
 Choose the Pokémon to give Arceus' Blessing to.
@@ -10940,6 +11008,84 @@ Return to Lobby
 Torna alla Lobby
 Escape
 Scappa
+\rSo let's have a fun and intense battle that both of our teams can really enjoy!
+\rQuindi facciamo una lotta intensa e divertente, che entrambe le nostre squadre possano godersi appieno!
+\bThe strength of friendship, being kind, having fun... Maybe I should say... we all got stronger together, huh?
+\bLa forza dell'amicizia, l'essere gentili, il divertirsi... Forse dovrei dire... che siamo diventati tutti più forti insieme, eh?
+\bRoark: I'm but one Trainer who decided to walk proudly with Rock-type Pokémon. Everyday, we toughen ourselves by digging up Fossils.
+\bPedro: Sono solo un Allenatore che ha deciso di camminare con orgoglio insieme ai Pokémon di tipo Roccia. Ogni giorno ci tempriamo scavando Fossili.
+\bRoark: I'm but one Trainer who decided to walk proudly with Rock-type Pokémon. Everyday, we toughen ourselves by digging up Fossils.
+\bPedro: Sono solo un Allenatore che ha deciso di camminare con orgoglio insieme ai Pokémon di tipo Roccia. Ogni giorno ci tempriamo scavando Fossili.
+\rDiantha: Welcome trainer. Since I’m an actress, sometimes people will talk to me because they’re fans of mine!
+\rDiantha: Benvenuto, Allenatore. Dato che sono un'attrice, a volte le persone mi rivolgono la parola perché sono miei fan!
+\rDiantha: Welcome trainer. Since I’m an actress, sometimes people will talk to me because they’re fans of mine!
+\rDiantha: Benvenuto, Allenatore. Dato che sono un'attrice, a volte le persone mi rivolgono la parola perché sono miei fan!
+\rOften, they’ll say that watching me act gave them courage or cheered them up! But I also get a lot of energy from my fans when I meet them!
+\rSpesso mi dicono che vedermi recitare ha dato loro coraggio o li ha tirati su di morale! Ma anch'io ricevo tantissima energia dai miei fan quando li incontro!
+\rOften, they’ll say that watching me act gave them courage or cheered them up! But I also get a lot of energy from my fans when I meet them!
+\rSpesso mi dicono che vedermi recitare ha dato loro coraggio o li ha tirati su di morale! Ma anch'io ricevo tantissima energia dai miei fan quando li incontro!
+\rSerena: Everyone has their own good points. That’s true of people and Pokémon alike!
+\rSerena: Ognuno ha i propri punti di forza. Vale sia per le persone che per i Pokémon!
+\rSerena: Everyone has their own good points. That’s true of people and Pokémon alike!
+\rSerena: Ognuno ha i propri punti di forza. Vale sia per le persone che per i Pokémon!
+\rI’ve definitely noticed what your good points are! I’ll bet you anything your Pokémon have noticed, too.
+\rIo ho già capito quali sono i tuoi punti di forza! Scommetto che se ne sono accorti anche i tuoi Pokémon.
+\rI’ve definitely noticed what your good points are! I’ll bet you anything your Pokémon have noticed, too.
+\rIo ho già capito quali sono i tuoi punti di forza! Scommetto che se ne sono accorti anche i tuoi Pokémon.
+\rThere are trainers here who come to challenge you to battles, so you can’t let your guard down!
+\rQui ci sono Allenatori che vengono a sfidarti, quindi non puoi abbassare la guardia!
+\rThere are trainers here who come to challenge you to battles, so you can’t let your guard down!
+\rQui ci sono Allenatori che vengono a sfidarti, quindi non puoi abbassare la guardia!
+\bDon't take it too serious now. You’ll tire yourself out if you’re always in a rush.
+\bNon prenderla troppo sul serio, ora. Ti stancherai se vai sempre di fretta.
+\bDon't take it too serious now. You’ll tire yourself out if you’re always in a rush.
+\bNon prenderla troppo sul serio, ora. Ti stancherai se vai sempre di fretta.
+\bIt’s been a while since I’ve walked around in a new place and met so many new people. It’s a nice feeling.
+\bEra da un po' che non giravo in un posto nuovo e non incontravo così tante persone nuove. E' una bella sensazione.
+\bIt’s been a while since I’ve walked around in a new place and met so many new people. It’s a nice feeling.
+\bEra da un po' che non giravo in un posto nuovo e non incontravo così tante persone nuove. E' una bella sensazione.
+\bNow I’ve got to do what I can to keep up with the others. Let's battle!
+\bOra devo fare il possibile per tenere il passo con gli altri. Lottiamo!
+\bNow I’ve got to do what I can to keep up with the others. Let's battle!
+\bOra devo fare il possibile per tenere il passo con gli altri. Lottiamo!
+\bYou’ll meet people and Pokémon... and may sometimes encounter some things that can’t be seen.
+\bIncontrerai persone e Pokémon... e a volte potresti imbatterti in cose che non si possono vedere.
+\bYou’ll meet people and Pokémon... and may sometimes encounter some things that can’t be seen.
+\bIncontrerai persone e Pokémon... e a volte potresti imbatterti in cose che non si possono vedere.
+\rSelene: Alola! I’m Selene, there's been nonstop excitement ever since I arrived here!
+\rSelene: Alola! Sono Selene, da quando sono arrivata qui è un'emozione continua!
+\rSelene: Alola! I’m Selene, there's been nonstop excitement ever since I arrived here!
+\rSelene: Alola! Sono Selene, da quando sono arrivata qui è un'emozione continua!
+\rLet’s be so energized today that we shine even brighter than the sun and the moon!
+\rOggi cerchiamo di avere così tanta energia da brillare persino più del sole e della luna!
+\rLet’s be so energized today that we shine even brighter than the sun and the moon!
+\rOggi cerchiamo di avere così tanta energia da brillare persino più del sole e della luna!
+\bElio: Alola! My name’s Elio. Isn't it amazing that someone was able to make something this huge?
+\bElio: Alola! Mi chiamo Elio. Non è incredibile che qualcuno sia riuscito a costruire qualcosa di così enorme?
+\bElio: Alola! My name’s Elio. Isn't it amazing that someone was able to make something this huge?
+\bElio: Alola! Mi chiamo Elio. Non è incredibile che qualcuno sia riuscito a costruire qualcosa di così enorme?
+\bI’d be happy to show you what I'm capable of.
+\bSarò felice di mostrarti di cosa sono capace.
+\bI’d be happy to show you what I'm capable of.
+\bSarò felice di mostrarti di cosa sono capace.
+\bLuc-ker: I made a severe and continuous lapse in my judgement, and I don’t expect to be forgiven. I’m simply here to apologize.
+\bLuc-ker: Ho commesso una grave e continua leggerezza di giudizio e non mi aspetto di essere perdonato. Sono qui solo per chiedere scusa.
+\bLuc-ker: I made a severe and continuous lapse in my judgement, and I don’t expect to be forgiven. I’m simply here to apologize.
+\bLuc-ker: Ho commesso una grave e continua leggerezza di giudizio e non mi aspetto di essere perdonato. Sono qui solo per chiedere scusa.
+\rVermint: My, my quite surprising You've decided to battle me without true resolve?
+\rVermint: Oh, oh, davvero sorprendente. Hai deciso di lottare contro di me senza una vera determinazione?
+\bNanu: Don't take it too serious now. You’ll tire yourself out if you’re always in a rush.
+\bAugusto: Non prenderla troppo sul serio, ora. Ti stancherai se vai sempre di fretta.
+\bNanu: Don't take it too serious now. You’ll tire yourself out if you’re always in a rush.
+\bAugusto: Non prenderla troppo sul serio, ora. Ti stancherai se vai sempre di fretta.
+\bMolayne: Now I’ve got to do what I can to keep up with the others. Let's battle!
+\bTapso: Ora devo fare il possibile per tenere il passo con gli altri. Lottiamo!
+\bMolayne: Now I’ve got to do what I can to keep up with the others. Let's battle!
+\bTapso: Ora devo fare il possibile per tenere il passo con gli altri. Lottiamo!
+\bElio: I’d be happy to show you what I am capable of.
+\bElio: Sarò felice di mostrarti di cosa sono capace.
+\bElio: I’d be happy to show you what I am capable of.
+\bElio: Sarò felice di mostrarti di cosa sono capace.
 [Map215]
 \rPidgey
 \rPidgey
@@ -13183,7 +13329,7 @@ Harry
 Aipom
 Aipom
 Ruby
-Ruby
+Rubino
 \PN traded Mankey for Aipom!
 \PN scambia Mankey con Aipom!
 \rI love my new Pokémon!
@@ -14276,7 +14422,7 @@ Come è successo?
 \bThis place helps keep us Sailors safe.
 \bQuesto posto ci aiuta a mantenerci al sicuro, noi Marinai.
 Hmm.
-Hmm.
+Mh.
 \bAmphy guides the ships with its light.
 \bAmphy guida le navi con la sua luce.
 [Map314]
@@ -14289,7 +14435,7 @@ Sono così stanco.
 \rI should win.
 \rDovrei vincere.
 Aw.
-Aw.
+Ah.
 \rI wonder if I should keep climbing?
 \rMi chiedo se dovrei continuare a salire?
 [Map315]
@@ -15458,6 +15604,8 @@ Area Svago\nRelax e divertimento!
 \rPN, mi serve il tuo aiuto! Io cercherò di placare Dragonite, mentre tu dovrai vedertela con quei due!
 \bJames: I guess it's up to us to stop you.
 \bJames: E così tocca a noi sbarrarti la strada!
+\r\PN, I need your help. I'm going to stop Dragonite. I need you to stop them.
+\r\PN, ho bisogno del tuo aiuto. Io fermerò Dragonite, tu devi fermare loro.
 [Map349]
 \rI wish I had more money. They don't sell this forever.
 \rMagari avessi più denaro con me... Questa merce non rimarrà in vendita per sempre!
@@ -16230,7 +16378,7 @@ La studentessa modello amante dei Pokémon Roccia!
 \bThis town is the home of science. Not even Kanto can beat us.
 \bQuesta città è la culla dell'innovazione: Kanto non può reggere il confronto!
 \bZag
-\bZag
+\bZigzagoon
 \rMr Briney has such a cute Wingull, Peeko.
 \rIl Signor Marino ha un Wingull adorabile di nome Peeko!
 \bDo you need something?
@@ -16851,7 +16999,7 @@ Regieleki
 \rTaillow
 \rTaillow
 \bSob...
-\bSob...
+\bSinghiozzo...
 \bInteleon
 \bInteleon
 \rRoggenrola
@@ -18172,7 +18320,7 @@ No
 No
 [Map421]
 \bFree!
-\bFree!
+\bLibero!
 \bXatu
 \bXatu
 \rOh my Butterfree is so happy!
@@ -19040,7 +19188,7 @@ SmartRotom: Avviso. Nuovo incontro programmato per il Torneo Mondiale per l'Inco
 \rCome back anytime!
 \rTorna pure quando vuoi.
 \rMunch
-\rMunch
+\rGnam
 Riyado Town
 Città di Riyado
 \rI want to enter the contest here, but it is just too far away.
@@ -20830,6 +20978,8 @@ Yes
 Sì
 No
 No
+\bJames: I can't believe out luck. The boss is going to love us for this.
+\bJames: Non posso credere alla nostra fortuna. Il capo ci adorerà per questo.
 [Map495]
 \rDon't you look tired. Please stay awhile.
 \rChe aria stanca. Fermati pure a riposare un momento.
@@ -21154,7 +21304,7 @@ Laboratorio del Professor Rowan
 \rYou came here to challenge Gyms? Head north from the east side of town.
 \rLa tua meta sono le sfide nelle Palestre? Prosegui verso nord dal lato est della città.
 \rStar
-\rStar
+\rStella
 \bGoh: The crisis is over. I can't believe we did it.
 \bGoh: L'emergenza è rientrata. Non posso credere che ci siamo riusciti.
 \bLet's head back to the lab.
@@ -22721,6 +22871,8 @@ No
 \rNon c'è speranza di vittoria.
 \rI hope Gardenia wipes you out!
 \rSpero che Gardenia spazzi via la tua squadra!
+\bThey are strong against Water, Ground, and Rock. Electirc, Grass, Ground, and Water moves also don't do much damage.
+\bSono forti contro i tipi Acqua, Terra e Roccia. Inoltre, le mosse Elettro, Erba, Terra e Acqua infliggono loro pochi danni.
 [Map546]
 \bLong bridge, isn't it?
 \bUn ponte bello lungo, non trovi?
@@ -24413,6 +24565,8 @@ Yes
 Sì
 No
 No
+\rMay: Maybe we'll meet up and face each other in the Contest.
+\rVera: Magari ci incontreremo e ci affronteremo nella Gara Pokémon.
 [Map592]
 \bPaul: Hmph. I saw the Wallace Cup. I'm surprised you didn't use the opportunity to help your team grow with your <i>love</i> and <i>trust</i>.
 \bPaul: Mpf. Ho seguito la Coppa Adriano. Mi stupisce che tu non abbia colto l'occasione per far crescere la tua squadra con i tuoi ideali di <i>amore</i> e <i>fiducia</i>.
@@ -25746,6 +25900,10 @@ Yes
 Sì
 No
 No
+\rThanks!
+\rGrazie!
+\rThanks for the trade.
+\rGrazie per lo scambio.
 [Map627]
 \bCandice uses Ice types. A perfect fit for this town.
 \bBianca usa il tipo Ghiaccio: una scelta perfetta per questa città.
@@ -25879,7 +26037,7 @@ SmartRotom: Chiamata in arrivo da Chrys:
 \bDon't think this is it. We'll...
 \bNon credere che finisca qui. Noi...
 \bBrr...
-\bBrr...
+\bBrrr...
 \bI can't feel my toes.
 \bNon mi sento più le dita dei piedi.
 \bNot now.
@@ -26726,7 +26884,7 @@ Caramella Rara
 \bUnfezant
 \bUnfezant
 \rStar
-\rStar
+\rStella
 \bProfessor Juniper focuses on the origins of Pokémon.
 \bLa Professoressa Aralia si concentra sulle origini dei Pokémon.
 Trip's house
@@ -27253,6 +27411,8 @@ No
 \bChicco: La sfida finale è Spighetto. Sarà una lotta dal retrogusto agrodolce!
 \bChili: I can't believe you beat us all. It really burns me up.
 \bChicco: Non posso credere che tu ci abbia battuto tutti. Mi brucia davvero!
+\bThey are strong against Water, Ground, and Rock. Electirc, Grass, Ground, and Water moves also don't do much damage.
+\bSono forti contro i tipi Acqua, Terra e Roccia. Inoltre, le mosse Elettro, Erba, Terra e Acqua infliggono loro pochi danni.
 [Map664]
 \rHave you ever had trouble fighting because your Pokémon was unevolved? Try this out if you do.
 \rHai mai avuto difficoltà a lottare perché il tuo Pokémon non era evoluto? Se ti succede, prova questo strumento.
@@ -27434,6 +27594,8 @@ Yes
 Sì
 No
 No
+\G\rYou don't have enough money...
+\G\rNon hai abbastanza soldi...
 [Map667]
 \rThis class is so much fun!
 \rQuesta lezione è davvero divertente!
@@ -28638,6 +28800,8 @@ Yes
 Sì
 No
 No
+\bRyuki: They won't let me inside...saying I'm not a real Gym Leader. But I am. I'm the true star of the show. Let me show you.
+\bRyuki: Non mi fanno entrare...dicono che non sono un vero Capopalestra. Ma lo sono. Sono io la vera star dello spettacolo. Lascia che te lo dimostri.
 [Map695]
 \bThe bridge is free to cross. Want to go?
 \bIl passaggio sul ponte è libero: desideri attraversarlo?
@@ -29401,6 +29565,10 @@ No
 \bBel tentativo.
 \bKeep it moving. There may be another trainer coming soon.
 \bContinua ad avanzare: potrebbe arrivare qualche altra sfida a breve.
+\rOh, good! You and your Pokémon are looking great. Take care now! The Pokémon here can be a little wild.
+\rOh, bene! Tu e i tuoi Pokémon siete in gran forma. Fai attenzione ora! I Pokémon qui possono essere un po' selvaggi.
+\rOh, good! You and your Pokémon are looking great. Take care now! The Pokémon here can be a little wild.
+\rOh, bene! Tu e i tuoi Pokémon siete in gran forma. Fai attenzione ora! I Pokémon qui possono essere un po' selvaggi.
 [Map722]
 \bI recently found a fossil.
 \bHo rinvenuto un fossile di recente.
@@ -29598,7 +29766,7 @@ No
 \bThey are strong against Dragon, Flying, Grass, and Ground. They are resistant to only Ice.
 \bI loro colpi sono superefficaci contro Drago, Erba, Terra e Volante, mentre resistono soltanto al tipo Ghiaccio.
 \bBrrr..
-\bBrrr..
+\bBrrr...
 \bWhy does every ice gym have to have an ice floor?
 \bPerché ogni Palestra di tipo Ghiaccio deve avere il pavimento ghiacciato?
 [Map730]
@@ -30395,7 +30563,7 @@ No
 \bThis is where the Top 64 fight? Are you ready?
 \bQui è dove si disputano i trentaduesimi di finale: tutto pronto?
 \bPignite!
-\bPignite!
+\b Pignite!
 \rHello, and welcome to the Pokémon Center.
 \rTi diamo il benvenuto al Centro Pokémon!
 \rWe restore your tired Pokémon to full health.
@@ -30434,6 +30602,8 @@ Yes
 Sì
 No
 No
+\bThis is where the begining rounds take place.
+\bE' qui che si svolgono i turni preliminari.
 [Map759]
 \bTrip: Who would have thought you would be my first challenge. Let's get started.
 \bDiapo: Chi avrebbe mai detto che la mia prima sfida saresti tu: si comincia.
@@ -30473,6 +30643,8 @@ No
 \bC'era intenzione di trattenersi, eh? Ecco cosa succede!
 \bWe've both definitely improved from last time, but I still can't believe how that went.
 \bI progressi dall'ultima volta sono evidenti per entrambi, ma stento ancora a credere a come sia andata.
+\bCongratulations on winning your third match. \nYour next battle will be on the right.
+\bCongratulazioni per aver vinto il tuo terzo incontro.\nLa tua prossima lotta sarà sulla destra.
 [Map762]
 \bHey there. I know you'll try your best, because you won't win without it.
 \bSaluti a te! So che darai il massimo, perché senza dare fondo a ogni energia la vittoria non arriverà.
@@ -30486,6 +30658,8 @@ No
 \bEhi, almeno stavolta la squadra conta 6 Pokémon!
 \bAww man! I totally thought I was going to win again.
 \bUffa! Ero nell'assoluta certezza di vincere ancora!
+\bCongratulations on winning your fourth match. \nYour next battle will be on the right.
+\bCongratulazioni per aver vinto il tuo quarto incontro.\nLa tua prossima lotta sarà sulla destra.
 [Map763]
 \b... Oh, a Trainer? Battle time?
 \b... Oh, una sfida? È l'ora di lottare?
@@ -32167,6 +32341,24 @@ No
 \rAh, aria di lotta?
 \rPichu doesn't actually belong to me yet. My sister is letting me take care of him.
 \rIn realtà Pichu non appartiene ancora a me: mia sorella mi concede solo di prendermene cura.
+\bJames: And make it double!
+\bJames: E facciamo il raddoppio!
+\rTo protect the world from devastation!
+\rPer proteggere il mondo dalla devastazione!
+\bTo unite all people within our nation!
+\bPer unire tutti i popoli nella nostra nazione!
+\rTo denounce the evils of truth and love!
+\rPer denunciare i mali di verità e amore!
+\bTo extend our reach to the stars above!
+\bPer estendere la nostra portata fino alle stelle!
+\rIt's Jessie!
+\rE Jessie!
+\bAnd James!
+\bE James!
+\rTeam Rocket, blast off at the speed of light!
+\rTeam Rocket, riparte alla velocità della luce!
+\bSurrender now, or prepare to fight!
+\bArrenditi ora, o preparati a lottare!
 [Map804]
 \bPumpka
 \bPumpka!
@@ -33329,6 +33521,8 @@ No
 \bNon mi aspettavo una sfida da parte tua.
 \bDon't rush. You may miss the path you want to take.
 \bNiente foga: la fretta rischia di far smarrire il cammino desiderato.
+\bThey are strong against Water, Ground, and Rock. Electirc, Grass, Ground, and Water moves also don't do much damage.
+\bSono forti contro i tipi Acqua, Terra e Roccia. Inoltre, le mosse Elettro, Erba, Terra e Acqua infliggono loro pochi danni.
 [Map832]
 \bTime to dance my way to victory.
 \bÈ tempo di danzare fino alla vittoria!
@@ -33506,6 +33700,20 @@ Yes
 Sì
 No
 No
+\G\bAwesome\nHere's your Pokémon.
+\G\bFantastico\nEcco il tuo Pokémon.
+\G\bAwesome\nHere's your Pokémon.
+\G\bFantastico\nEcco il tuo Pokémon.
+\bCome back another time.
+\bTorna in un altro momento.
+\bHello \PN. How's it going? Your Pokémon got stronger.
+\bCiao \PN. Come va? I tuoi Pokémon sono diventati più forti.
+\bHello \PN. How's it going? Your Pokémon got stronger.
+\bCiao \PN. Come va? I tuoi Pokémon sono diventati più forti.
+\G\bWonderful\nHere's your Pokémon.
+\G\bSplendido\nEcco il tuo Pokémon.
+\G\bWonderful\nHere's your Pokémon.
+\G\bSplendido\nEcco il tuo Pokémon.
 [Map835]
 Voltorb
 Voltorb
@@ -33708,6 +33916,8 @@ No
 \rLa grazia dei miei tipi Folletto spazzerà via ogni resistenza!
 \rNext time I'll do better.
 \rLa prossima volta saprò fare di meglio.
+\rTM117 contains Moonblast. It has a chance to lower the opponents special attack.
+\rL'MT117 contiene Forza Lunare. Ha la possibilità di ridurre l'Attacco Speciale dell'avversario.
 [Map841]
 \rDo you have a moment to talk about our lord and savior Arceus?
 \rCi sarebbe un istante per parlare del nostro sommo creatore Arceus?
@@ -34747,6 +34957,8 @@ No
 \bPeccato, ma è stata comunque una gran bella lotta!
 \bYes! Good battle, \PN.
 \bEvviva! Splendido scontro, \PN!
+\bCongratulations on winning your second match. \nYour next battle will be on to the right.
+\bCongratulazioni per aver vinto il tuo secondo incontro. \nLa tua prossima lotta sarà sulla destra.
 [Map872]
 \bAll the way from Viridian Forest baby.
 \bDirettamente dal Bosco Smeraldo, gente!
@@ -34758,6 +34970,8 @@ No
 \bUffa, che disdetta: non sono riuscito a reggere il tuo ritmo neanche per un attimo!
 \bCouldn't keep up this time?
 \bLa fatica ha preso il sopravvento stavolta?
+\bCongratulations on winning your third match. \nYour next battle will be on to the right.
+\bCongratulazioni per aver vinto il tuo terzo incontro. \nLa tua prossima lotta sarà sulla destra.
 [Map873]
 \rLet's give it everything.
 \rDiamo fondo a ogni energia!
@@ -34769,6 +34983,8 @@ No
 \rSplendida prova.
 \rWell fought.
 \rBella lotta.
+\bCongratulations on winning your fourth match. \nYour next battle will be on to the right.
+\bCongratulazioni per aver vinto il tuo quarto incontro. \nLa tua prossima lotta sarà sulla destra.
 [Map874]
 \bSawyer: Well \PN. Looks like it's time. I'll show you everything I've learned.
 \bSandro: Ebbene, \PN: il momento è giunto! Ti mostrerò i frutti di tutto ciò che ho appreso sul campo!
@@ -34805,6 +35021,8 @@ Rotom Phone: Based on performance, your rank is now 9.
 SmartRotom: In base ai risultati ottenuti, la posizione attuale è al rango 9.
 \rDrasna: I must say, I'm surprised.
 \rLilia: Devo ammetterlo: che magnifica sorpresa.
+\bAlain: Unlucky, \PN. Remeber that I've won this league before and was a Masters 8 participant like you.
+\bAlan: Che sfortuna, \PN. Ricorda che ho già vinto questa Lega in passato e ho partecipato agli Otto Maestri proprio come te.
 [Map876]
 \bThe world will be ours.
 \bIl mondo apparterrà a noi!
@@ -37779,7 +37997,7 @@ No
 \rNanijin ga kore o rikai shite imasu ka?
 \rNanijin ga kore o rikai shite imasu ka?
 \rAnata ga rikai sureba, Aether Paradise no Master Ball ni tsuite wasurenaide kudasai.
-\rAnata ga rikai sureba, Aether Paradise no Master Ball ni tsuite wasurenaide kudasai.
+\rAnata ga rikai sureba, Æther Paradise no Master Ball ni tsuite wasurenaide kudasai.
 \bGladion: \PN? I didn't expect to see anyone else here.
 \bIridio: \PN? Non mi aspettavo di trovare qualcun altro quaggiù.
 \bI'm just training one of my Pokémon. Want to help?
@@ -37901,6 +38119,14 @@ Exit
 Esci
 Ancient Poni Path
 Via Antica di Poni
+\bYou'll need at least two Pokémon if you want to battle us.
+\bTi serviranno almeno due Pokémon se vuoi lottare contro di noi.
+\bYou'll need at least two Pokémon if you want to battle us.
+\bTi serviranno almeno due Pokémon se vuoi lottare contro di noi.
+\bAh, looks like a challenging Trainer. Ready, Aimee?
+\bAh, sembra un Allenatore forte. Pronta, Aimee?
+\bStay with me Aimee.
+\bResta con me Aimee.
 [Map922]
 You are about to enter a battle with a legendary that will be unobtainable until the post game if it is not caught here. Save?
 Stai per affrontare una lotta con un Pokémon leggendario non più ottenibile prima del post-game se non viene catturato adesso. Salvare i progressi?
@@ -38217,7 +38443,7 @@ Villaggio Tapu
 \bWelcome. Where would you like to go?
 \bTi diamo il benvenuto! Verso quale destinazione facciamo rotta?
 \bYo.
-\bYo.
+\bCiao.
 \bI don't know what you're doing in this run down town but I suggest you go back to where you came from.
 \bNon so cosa ci faccia gente estranea in questo borgo decadente, ma il mio consiglio è di fare dietrofront all'istante.
 \rAcerola: Woah, hold on! The desert ahead is scary. You really shouldn't go in there.
@@ -38734,7 +38960,7 @@ Malie\nCittà dal fascino orientale.
 Happiny
 Happiny
 Happy
-Happy
+Felice
 \PN traded Pancham for Happiny!
 \PN scambia Pancham con Happiny!
 \rThank you!
@@ -40675,12 +40901,2679 @@ Yes
 Sì
 No
 No
+\rThis way to the contestants' lounge.
+\rDa questa parte per la sala d'attesa dei concorrenti.
 [Map996]
 Congratulations on winning the Pokémon World Championships!
 Complimenti per aver trionfato nel Torneo Mondiale per l'Incoronazione!
 [Map997]
 [Map998]
 [Map999]
+[Map2]
+\bThese doors are examples of good, solid door events.
+\bQueste porte sono esempi di eventi porta ben fatti e affidabili.
+\bWhen the player goes outside, be sure to transfer the player onto the door rather than next to it. It looks better that way.
+\bQuando il giocatore esce all'esterno, assicurati di trasferirlo sulla porta anziché accanto. Così ha un aspetto migliore.
+[Map3]
+Choose a topic.
+Scegli un argomento.
+Do you want to record your voice for the Trainer Card?
+Vuoi registrare la tua voce per la Scheda Allenatore?
+Thank you. Check your Trainer Card.
+Grazie. Controlla la tua Scheda Allenatore.
+You can record your voice later if you change your mind.
+Potrai registrare la tua voce più tardi se cambi idea.
+The download failed.
+Il download è fallito.
+\v[1]
+\v[1]
+You came from \v[1], \v[2].
+Vieni da \v[1], \v[2].
+Couldn't retrieve the location information.
+Impossibile recuperare le informazioni sulla posizione.
+Choose a destination.\ch[1,-1,Game Corner,Trainer area,Shadow Pokémon area,Bridges map,Water map, Harbour,Cycle Road,Cancel]
+Scegli una destinazione.\ch[1,-1,Sala Giochi,Area Allenatori,Area Pokémon Ombra,Mappa Ponti,Mappa Acqua, Porto,Pista Ciclabile,Annulla]
+Choose a destination.\ch[1,-1,Game Corner,Trainer area,Shadow Pokémon area,Bridges map,Water map, Harbour,Cycle Road,Cancel]
+Scegli una destinazione.\ch[1,-1,Sala Giochi,Area Allenatori,Area Pokémon Ombra,Mappa Ponti,Mappa Acqua, Porto,Pista Ciclabile,Annulla]
+The $Trainer global variable contains valuable information on the player, including their trainer type, ID, name, party Pokémon, money, and so on.
+La variabile globale $Trainer contiene informazioni preziose sul giocatore, tra cui tipo di Allenatore, ID, nome, Pokémon in squadra, denaro e altro ancora.
+The $Trainer global variable contains valuable information on the player, including their trainer type, ID, name, party Pokémon, money, and so on.
+La variabile globale $Trainer contiene informazioni preziose sul giocatore, tra cui tipo di Allenatore, ID, nome, Pokémon in squadra, denaro e altro ancora.
+Refer to PokeBattle_Trainer for details on Trainer objects.
+Consulta PokeBattle_Trainer per i dettagli sugli oggetti Trainer.
+The Map Connector (also known as the Visual Editor) allows you to connect maps together.
+Il Map Connector (noto anche come Visual Editor) ti permette di collegare le mappe tra loro.
+In the Debug menu (F9 or in the pause menu), choose the "Map Connections" option.
+Nel menu Debug (F9 o nel menu di pausa), scegli l'opzione "Map Connections".
+Once there, choose a map to display by pressing the S key. Select it and press the E key to edit its encounters, or double-click it to edit its metadata.
+Una volta lì, scegli una mappa da visualizzare premendo il tasto S. Selezionala e premi il tasto E per modificarne gli incontri, oppure fai doppio clic per modificarne i metadati.
+Add additional maps to the canvas by pressing the A key, and drag them around to connect them. Maps only connect if just their edges touch.
+Aggiungi altre mappe all'area premendo il tasto A e trascinale per collegarle. Le mappe si collegano solo se i loro bordi si toccano.
+Every tile in a tileset has a terrain tag, which is a number. This number is used to give certain tiles special effects.
+Ogni tile in un tileset ha un terrain tag, ovvero un numero. Questo numero serve a dare effetti speciali a determinati tile.
+For example, ledge tiles have terrain tag 1, which means the player jumps over them. Ledge tiles also have a single passable direction (set separately).
+Ad esempio, i tile dei salti hanno il terrain tag 1, il che significa che il giocatore li salta. I tile dei salti hanno anche un'unica direzione percorribile (impostata separatamente).
+Grass tiles (in which you can have wild encounters) have terrain tag 2. Water tiles have terrain tag 6 or 7.
+I tile d'erba (in cui possono avvenire incontri selvatici) hanno il terrain tag 2. I tile d'acqua hanno il terrain tag 6 o 7.
+Terrain tag 0 means the tile has no special effect. See the wiki for more information and a complete list of all terrain tags and their effects.
+Il terrain tag 0 indica che il tile non ha alcun effetto speciale. Consulta la wiki per ulteriori informazioni e per l'elenco completo di tutti i terrain tag e dei loro effetti.
+To set a tileset's terrain tags, open the Debug menu (F9 or from the pause menu) and choose "Edit Terrain Tags".
+Per impostare i tag terreno di un tileset, apri il menu Debug (F9 o dal menu di pausa) e scegli "Edit Terrain Tags".
+\rThe "Choices" event command cannot allow more than 4 choices. This is what you should do instead.
+\rIl comando evento "Scelte" non può avere più di 4 opzioni. Ecco cosa devi fare invece.
+Please choose one.\ch[1,-1, Choice 1,Choice 2,Choice 3, Choice 4,Choice 5,Choice 6]
+Scegline una.\ch[1,-1, Scelta 1,Scelta 2,Scelta 3, Scelta 4,Scelta 5,Scelta 6]
+The choice was cancelled.
+La scelta è stata annullata.
+Choice 1 was chosen.
+E' stata scelta la Scelta 1.
+Choice 2 was chosen.
+E' stata scelta la Scelta 2.
+Choice 3 was chosen.
+E' stata scelta la Scelta 3.
+Choice 4 was chosen.
+E' stata scelta la Scelta 4.
+Choice 5 was chosen.
+E' stata scelta la Scelta 5.
+Choice 6 was chosen.
+E' stata scelta la Scelta 6.
+Please choose one. This choice can't be canceled.\ch[1,0,Choice 1,Choice 2]
+Scegline una. Questa scelta non può essere annullata.\ch[1,0,Scelta 1,Scelta 2]
+Multiple choice commands like these are enabled using the \\ch message command.
+Comandi a scelta multipla come questi si attivano usando il comando messaggio \\ch.
+The bracketed area after \\ch consists of the Variable to store the choice, a default choice in case the player cancels, and then a number of choices.
+La parte tra parentesi quadre dopo \\ch contiene la Variabile in cui salvare la scelta, un'opzione predefinita se il giocatore annulla e poi le varie scelte.
+If the default choice is set to 0, the player can't cancel.
+Se la scelta predefinita è impostata su 0, il giocatore non può annullare.
+The $DEBUG flag was set. This flag is set automatically during playtesting within RMXP.
+Il flag $DEBUG è attivo. Questo flag viene impostato automaticamente durante i test in RMXP.
+Debug mode allows you to access the Debug menu (F9 or in the pause menu), and to modify Pokémon in your party/the PC.
+La modalità Debug ti permette di accedere al menu Debug (F9 o nel menu di pausa) e di modificare i Pokémon in squadra o nel PC.
+Debug mode allows you to access the Debug menu (F9 or in the pause menu), and to modify Pokémon in your party/the PC.
+La modalità Debug ti permette di accedere al menu Debug (F9 o nel menu di pausa) e di modificare i Pokémon in squadra o nel PC.
+You can also use hidden moves anytime, and hold CTRL to skip any battles and decide the outcome of Trainer battles.
+Puoi anche usare le mosse nascoste in qualsiasi momento e tenere premuto CTRL per saltare le lotte e decidere l'esito delle lotte contro gli Allenatori.
+Obtained all badges for the first and second regions.
+Hai ottenuto tutte le medaglie della prima e della seconda regione.
+To add a badge, use $Trainer.badges[X]=true where X is a number from 0 through 7.
+Per aggiungere una medaglia, usa $Trainer.badges[X]=true dove X è un numero da 0 a 7.
+In Debug mode, you can set your badges in the Debug menu.
+In modalità Debug, puoi impostare le tue medaglie nel menu Debug.
+Press F8 to take a screenshot of the game.
+Premi F8 per catturare una schermata del gioco.
+The screenshot will be put in the folder where the save file is kept.
+Lo screenshot verrà salvato nella cartella in cui si trova il file di salvataggio.
+Choose a text option.
+Scegli un'opzione di testo.
+\bThis is the text of a male character. \rThis is the text of a female character.
+\bQuesto è il testo di un personaggio maschile. \rQuesto è il testo di un personaggio femminile.
+\pgThis text is the colour of the player's gender. \pogThis text is the colour of the opposite gender to the player.
+\pgQuesto testo ha il colore del sesso del giocatore. \pogQuesto testo ha il colore del sesso opposto a quello del giocatore.
+\c[0]Default text, \c[1]blue text, \c[2]red text, \c[3] green text, \c[4]cyan text, \c[5]magenta text, \c[6] yellow text, \c[7]grey text, \c[8]white text.
+\c[0]Testo predefinito, \c[1]testo blu, \c[2]testo rosso, \c[3] testo verde, \c[4]testo ciano, \c[5]testo magenta, \c[6] testo giallo, \c[7]testo grigio, \c[8]testo bianco.
+<b>Bold text,</b> <i>italic text,</i> <u>underlined text,</u> <s>strikethrough text,</s> <outln>outline text,</outln> <outln2>thicker outline text.</outln2>
+<b>Testo in grassetto,</b> <i>testo in corsivo,</i> <u>testo sottolineato,</u> <s>testo barrato,</s> <outln>testo con contorno,</outln> <outln2>testo con contorno spesso.</outln2>
+<fn=Arial>Arial text,</fn> <fs=25>size 25 text,</fs> <fs=40>size 40 text,</fs> <o=128>half-transparent text.</o>
+<fn=Arial>Testo Arial,</fn> <fs=25>testo dimensione 25,</fs> <fs=40>testo dimensione 40,</fs> <o=128>testo semitrasparente.</o>
+This is a line\n break. Text is \n<r>right-aligned until next line\n break. Text is <ac>centred</ac> here. Text is <ar>right-aligned</ar> here.
+Questa è un'interruzione di\n riga. Il testo è \n<r>allineato a destra fino alla prossima\n riga. Qui il testo è <ac>centrato</ac>. Qui è <ar>allineato a destra</ar>.
+\PN is the player's name, \PM is the player's money, \v[12] is the content of Variable 12.
+\PN è il nome del giocatore, \PM è il denaro del giocatore, \v[12] è il contenuto della Variabile 12.
+\GThe money window is shown.
+\GLa finestra dei soldi è mostrata.
+\CNThe coins window is shown.
+\CNLa finestra delle monete è mostrata.
+\G\CNThe money and coins windows are both shown. The coins window must be shown second.
+\G\CNVengono mostrate sia la finestra del denaro sia quella dei gettoni. La finestra dei gettoni va mostrata per seconda.
+\f[introBoy]The introBoy picture from the Graphics/Pictures folder is shown.
+\f[introBoy]Viene mostrata l'immagine introBoy dalla cartella Graphics/Pictures.
+\ff[introBoy]The introBoy picture is shown again, but cropped to the top-left 96x96 pixels of it.
+\ff[introBoy]L'immagine introBoy viene mostrata di nuovo, ma ritagliata ai 96x96 pixel in alto a sinistra.
+This is <icon=bagPocket3> bagPocket3 from the folder Graphics/Icons. Icons shown this way are not padded.
+Questa è l'icona <icon=bagPocket3> bagPocket3 dalla cartella Graphics/Icons. Le icone mostrate così non hanno margini.
+\w[signskin]The windowskin has changed to "signskin" here.
+\w[signskin]Qui la windowskin è cambiata in "signskin".
+\l[3]This message box has 3 lines to it rather than 2, so more text can be shown at once. Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+\l[3]Questo riquadro di messaggio ha 3 righe invece di 2, così può mostrare più testo insieme. Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+\wuThis message box is at the top.
+\wuQuesto box di testo è in alto.
+\wmThis message box is in the middle.
+\wmQuesto box di testo è al centro.
+\wuThis message box is\wm jumping around the screen\wd in a rather off-putting way.
+\wuQuesto riquadro di messaggio sta\wm saltando sullo schermo\wd in modo piuttosto spiazzante.
+\opThis message box slides on-screen at the start.
+\opQuesto riquadro di messaggio entra scorrendo sullo schermo all'inizio.
+\clThis message box slides off-screen at the end.
+\clQuesto riquadro di messaggio esce scorrendo dallo schermo alla fine.
+\ts[]This text appeared instantly!
+\ts[]Questo testo è apparso istantaneamente!
+\ts[5]This text is slow.
+\ts[5]Questo testo è lento.
+\se[itemlevel]Sound effect itemlevel was played.
+\se[itemlevel]E' stato riprodotto l'effetto sonoro itemlevel.
+Music effect Jingle - HMTM will be played. \me[Jingle - HMTM]
+Verrà riprodotto l'effetto musicale Jingle - HMTM. \me[Jingle - HMTM]
+A complete list of all message options is available on the wiki.
+Una lista completa di tutte le opzioni dei messaggi è disponibile sulla wiki.
+\PN received a Pokédex!
+\PN ha ricevuto un Pokédex!
+\PN received a Pokédex!
+\PN ha ricevuto un Pokédex!
+You already have a Pokédex.
+Possiedi già un Pokédex.
+You already have a Pokédex.
+Possiedi già un Pokédex.
+You don't have any Pokémon with you.
+Non hai con te nessun Pokémon.
+You don't have any Pokémon with you.
+Non hai con te nessun Pokémon.
+\v[2] is the first Pokémon in your party.
+\v[2] è il primo Pokémon nella tua squadra.
+\v[2] is the first Pokémon in your party.
+\v[2] è il primo Pokémon nella tua squadra.
+You have a Celebi in your party.
+Hai un Celebi nella tua squadra.
+You don't have a Celebi in your party.
+Non hai un Celebi nella tua squadra.
+\rRemember to read the wiki for further information. An Internet shortcut to the wiki can be found in the main folder.
+\rRicorda di consultare la wiki per maggiori informazioni. Nella cartella principale trovi un collegamento Internet alla wiki.
+\PN obtained six different Pokémon.
+\PN ha ottenuto sei Pokémon diversi.
+\PN obtained six different Pokémon.
+\PN ha ottenuto sei Pokémon diversi.
+Also received a Pokégear and Running Shoes.
+Hai anche ricevuto un Pokégear e delle Scarpe da Corsa.
+Also received a Pokégear and Running Shoes.
+Hai anche ricevuto un Pokégear e delle Scarpe da Corsa.
+\rOh... Are you all right? Well, you'll have better luck this time.
+\rOh... Stai bene? Su, avrai più fortuna stavolta.
+<<[>>This message was triggered by the "Starting Over" switch, which is currently set to true. Now turning that switch off.<<]>>
+<<[>>Questo messaggio è stato attivato dall'interruttore "Starting Over", attualmente impostato su true. Ora lo disattivo.<<]>>
+Choose a roaming Pokémon.
+Scegli un Pokémon errante.
+Choose a roaming Pokémon.
+Scegli un Pokémon errante.
+Switch 53 is on. Latias and Latios are roaming.
+L'interruttore 53 è attivo. Latias e Latios stanno vagando.
+Switch 53 is off. Latias and Latios are not roaming. Do you want to make Latias and Latios roam?
+L'interruttore 53 è disattivo. Latias e Latios non stanno vagando. Vuoi far vagare Latias e Latios?
+Latias and Latios are now roaming.
+Latias e Latios ora vagano liberamente.
+Switch 54 is on. Kyogre is roaming.
+L'Interruttore 54 è attivo. Kyogre sta vagando.
+Switch 54 is off. Kyogre is not roaming. Do you want to make Kyogre roam?
+L'interruttore 54 è disattivo. Kyogre non sta vagando. Vuoi far vagare Kyogre?
+Kyogre is now roaming.
+Kyogre ora sta vagando.
+Switch 55 is on. Entei is roaming.
+L'Interruttore 55 è attivo. Entei sta vagando.
+Switch 55 is off. Entei is not roaming. Do you want to make Entei roam?
+L'interruttore 55 è disattivo. Entei non sta vagando. Vuoi far vagare Entei?
+Entei is now roaming.
+Entei ora sta vagando.
+Choose a destination.\ch[1,-1,Poké Center,Mart, Pokémon Gym,Day Care,Cave,Safari Zone, Bug Catching Contest,Battle Frontier,Cancel]
+Scegli una destinazione.\ch[1,-1,Centro Pokémon,Pokémon-Market, Palestra Pokémon,Pensione Pokémon,Grotta,Zona Safari, Gara Pigliamosche,Parco Lotta,Annulla]
+Choose a destination.\ch[1,-1,Poké Center,Mart, Pokémon Gym,Day Care,Cave,Safari Zone, Bug Catching Contest,Battle Frontier,Cancel]
+Scegli una destinazione.\ch[1,-1,Centro Pokémon,Pokémon-Market, Palestra Pokémon,Pensione Pokémon,Grotta,Zona Safari, Gara Pigliamosche,Parco Lotta,Annulla]
+Voice Recorder
+Registratore Vocale
+Download a file
+Scarica un file
+Your real world location
+La tua posizione nel mondo reale
+Cancel
+Annulla
+Yes
+Sì
+No
+No
+About the trainer
+Informazioni sull'allenatore
+Map Connector
+Connettore Mappa
+Terrain Tags
+Tag del Terreno
+Debug mode
+Modalità Debug
+Give all badges
+Assegna tutte le medaglie
+Taking screenshots
+Cattura di schermate
+Colour and formatting
+Colore e formattazione
+Showing extra things
+Mostrare cose extra
+Other
+Altro
+What is your first Pokémon?
+Qual è il tuo primo Pokémon?
+What is your first Pokémon?
+Qual è il tuo primo Pokémon?
+Is a Celebi in your party?
+C'è un Celebi nella tua squadra?
+Give a Celebi
+Assegna un Celebi
+Latias/Latios
+Latias/Latios
+Kyogre
+Kyogre
+Entei
+Entei
+[Map4]
+This ball contains a Pokémon caught by the Professor.
+Questa sfera contiene un Pokémon catturato dal Professore.
+This ball contains a Pokémon caught by the Professor.
+Questa sfera contiene un Pokémon catturato dal Professore.
+\bOak: So, you want Charmander, the fire Pokémon?
+\bOak: Quindi vuoi Charmander, il Pokémon di tipo Fuoco?
+\bOak: So, you want Charmander, the fire Pokémon?
+\bOak: Quindi vuoi Charmander, il Pokémon di tipo Fuoco?
+\bOak: Choose carefully!
+\bOak: Scegli con attenzione!
+Global variable 7 should store 1 if the player chose the Grass starter, 2 if they chose the Fire starter, and 3 if they chose the Water starter.
+La variabile globale 7 dovrebbe salvare 1 se il giocatore ha scelto lo starter di tipo Erba, 2 se ha scelto quello di tipo Fuoco e 3 se ha scelto quello di tipo Acqua.
+This information can be used later in the game, e.g. to determine which Pokémon the rival uses.
+Questa informazione può essere usata più avanti nel gioco, ad es. per determinare quale Pokémon usa il rivale.
+This information can be used later in the game, e.g. to determine which Pokémon the rival uses.
+Questa informazione può essere usata più avanti nel gioco, ad es. per determinare quale Pokémon usa il rivale.
+\bOak: So, you want Squirtle, the water Pokémon?
+\bOak: Quindi vuoi Squirtle, il Pokémon di tipo Acqua?
+\bOak: So, you want Squirtle, the water Pokémon?
+\bOak: Quindi vuoi Squirtle, il Pokémon di tipo Acqua?
+\bOak: You should battle with your Pokémon to make it strong.
+\bOak: Dovresti lottare insieme al tuo Pokémon per farlo diventare forte.
+\bOak: You should battle with your Pokémon to make it strong.
+\bOak: Dovresti lottare insieme al tuo Pokémon per farlo diventare forte.
+\bOak: If you register me in your Pokégear, you can call me any time to rate your Pokédex completion.
+\bOak: Se mi registri nel tuo Pokégear, puoi chiamarmi quando vuoi per valutare il completamento del tuo Pokédex.
+\bOak: If you register me in your Pokégear, you can call me any time to rate your Pokédex completion.
+\bOak: Se mi registri nel tuo Pokégear, puoi chiamarmi quando vuoi per valutare il completamento del tuo Pokédex.
+\bOak: Please let me know how you get on!
+\bOak: Fammi sapere come te la cavi!
+\bOak: Oh, okay. Let me know if you change your mind.
+\bOak: Oh, va bene. Fammi sapere se cambi idea.
+\bOak: Well, which one do you want?
+\bOak: Bene, quale vuoi?
+\PN received a Pokédex!
+\PN ha ricevuto un Pokédex!
+\PN received a Pokédex!
+\PN ha ricevuto un Pokédex!
+You already have a Pokédex.
+Possiedi già un Pokédex.
+You already have a Pokédex.
+Possiedi già un Pokédex.
+\bOak: Wait, don't leave yet!
+\bOak: Aspetta, non andartene ancora!
+\bI can control your Pokédex access. What do you want me to do?
+\bPosso gestire il tuo accesso al Pokédex. Cosa vuoi che faccia?
+\bI can control your Pokédex access. What do you want me to do?
+\bPosso gestire il tuo accesso al Pokédex. Cosa vuoi che faccia?
+\bWhat about it?
+\bChe ne dici?
+\bThe Kanto Dex was unlocked.
+\bIl Pokédex di Kanto è stato sbloccato.
+\bThe Kanto Dex was locked.
+\bIl Pokédex di Kanto è stato bloccato.
+\bThe Johto Dex was unlocked.
+\bIl Pokédex di Johto è stato sbloccato.
+\bThe Johto Dex was locked.
+\bIl Pokédex di Johto è stato bloccato.
+\bThe National Dex was unlocked.
+\bIl Pokédex Nazionale è stato sbloccato.
+\bThe National Dex was locked.
+\bIl Pokédex Nazionale è stato bloccato.
+\bOak: Here, take one of these rare Pokémon.
+\bOak: Ecco, prendi uno di questi Pokémon rari.
+\bOak: Here, take one of these rare Pokémon.
+\bOak: Ecco, prendi uno di questi Pokémon rari.
+\bOak: Ah, you made your choice!
+\bOak: Ah, hai fatto la tua scelta!
+\bOak: Bulbasaur, an excellent choice!
+\bOak: Bulbasaur, una scelta eccellente!
+\bOak: Charmander, an excellent choice!
+\bOak: Charmander, una scelta eccellente!
+\bOak: Squirtle, an excellent choice!
+\bOak: Squirtle, una scelta eccellente!
+\bOak: If I had a grandson, he would probably want his own Pokémon around now...
+\bOak: Se avessi un nipote, probabilmente vorrebbe il suo Pokémon proprio ora...
+\bOak: If I had a grandson, he would probably want his own Pokémon around now...
+\bOak: Se avessi un nipote, probabilmente vorrebbe il suo Pokémon proprio ora...
+\bHi! I'm \v[2].
+\bCiao! Sono \v[2].
+\bI created the Pokémon Storage System.
+\bHo creato il Sistema Memoria Pokémon.
+\bI created the Pokémon Storage System.
+\bHo creato il Sistema Memoria Pokémon.
+\bThat's interesting, isn't it?
+\bE' interessante, non trovi?
+\bOak: So, you want Bulbasaur, the grass Pokémon?
+\bOak: Quindi vuoi Bulbasaur, il Pokémon di tipo Erba?
+\bOak: So, you want Bulbasaur, the grass Pokémon?
+\bOak: Quindi vuoi Bulbasaur, il Pokémon di tipo Erba?
+The event next to the Professor contains the autorun commands.
+L'evento accanto al Professore contiene i comandi autorun.
+There are two lots: those that happen when the player first enters the map, and those that happen when the player has chosen a starter.
+Ci sono due gruppi: quelli che avvengono quando il giocatore entra per la prima volta nella mappa e quelli che avvengono dopo che ha scelto uno starter.
+Yes
+Sì
+No
+No
+Kanto Dex access
+Accesso Pokédex di Kanto
+Johto Dex access
+Accesso Pokédex di Johto
+National Dex access
+Accesso Pokédex Nazionale
+Exit
+Esci
+Unlock Kanto Dex
+Sblocca Pokédex di Kanto
+Lock Kanto Dex
+Blocca Pokédex di Kanto
+Unlock Johto Dex
+Sblocca Pokédex di Johto
+Lock Johto Dex
+Blocca Pokédex di Johto
+Unlock National Dex
+Sblocca Pokédex Nazionale
+Lock National Dex
+Blocca Pokédex Nazionale
+[Map6]
+\bHello! I'm Kurt!
+\bSalve! Sono Franz!
+\bI specialise in turning Apricorns into Poké Balls.
+\bSono specializzato nel trasformare le Ghicocche in Poké Ball.
+\bI specialise in turning Apricorns into Poké Balls.
+\bSono specializzato nel trasformare le Ghicocche in Poké Ball.
+\bIf you like, I can convert one of yours into a Poké Ball.
+\bSe vuoi, posso trasformare una delle tue in una Poké Ball.
+\bIf you like, I can convert one of yours into a Poké Ball.
+\bSe vuoi, posso trasformare una delle tue in una Poké Ball.
+\bHello again. Do you have an Apricorn for me?
+\bCiao di nuovo. Hai una Ghicocca per me?
+<c2=6546675A>Which Apricorn would you like me to convert?
+<c2=6546675A>Quale Ghicocca vorresti che trasformassi?
+\bLet me know when you want me to convert an Apricorn for you.
+\bFammi sapere quando vuoi che trasformi una Ghicocca per te.
+\bCome back when you have an Apricorn for me.
+\bTorna quando avrai una Ghicocca per me.
+\bOkay. I'll turn your \v[3] into a Poké Ball for you.
+\bVa bene. Trasformerò la tua \v[3] in una Poké Ball per te.
+\bOkay. I'll turn your \v[3] into a Poké Ball for you.
+\bVa bene. Trasformerò la tua \v[3] in una Poké Ball per te.
+\bI should be finished by tomorrow.
+\bDovrei aver finito per domani.
+\bI've been waiting for you. I've completed the Poké Ball you asked me to make.
+\bTi stavo aspettando. Ho completato la Poké Ball che mi hai chiesto di fare.
+\bI've been waiting for you. I've completed the Poké Ball you asked me to make.
+\bTi stavo aspettando. Ho completato la Poké Ball che mi hai chiesto di fare.
+\bYou have no room left. Make room, then come see me.
+\bNon hai più spazio. Libera un po' di spazio, poi torna da me.
+\bI tried making a Poké Ball out of what you gave me, but it didn't work.
+\bHo provato a fare una Poké Ball con quello che mi hai dato, ma non ha funzionato.
+\bI tried making a Poké Ball out of what you gave me, but it didn't work.
+\bHo provato a fare una Poké Ball con quello che mi hai dato, ma non ha funzionato.
+\bSorry.
+\bScusa.
+\bI'm still working on your Apricorn. Come back later.
+\bSto ancora lavorando alla tua Ghicocca. Torna più tardi.
+[Map7]
+\w[signskin]Cedolan Gym
+\w[signskin]Palestra di Cedolan
+\w[signskin]Pokémon Institute
+\w[signskin]Istituto Pokémon
+\w[signskin]Pokémon Institute
+\w[signskin]Istituto Pokémon
+\w[signskin]"Building Tomorrow Out Of Yesterday"
+\w[signskin]"Costruire il domani dallo ieri"
+\w[signskin]Move Maniac Meeting Room
+\w[signskin]Sala Riunioni Esperto Mosse
+[Map8]
+\rHi! I'm the Contest Lady!
+\rSalve! Sono la Signora delle Gare!
+\rI give out contest ribbons. Do you want one?
+\rDistribuisco fiocchi delle Gare Pokémon. Ne vuoi uno?
+\rSorry, your \v[2] already has the highest ranked Cool Ribbon.
+\rSpiacente, il tuo \v[2] ha già il Fiocco Classe di grado più alto.
+\PN received the \v[3]. \se[itemlevel]\wtnp[20]
+\PN ha ricevuto \v[3]. \se[itemlevel]\wtnp[20]
+\PN put the \v[3] on \v[2].
+\PN ha messo il \v[3] su \v[2].
+\rThat's your choice.
+\rQuesta è la tua scelta.
+\bIf you'd like, I could judge the intriguing potential of your Pokémon.
+\bSe vuoi, posso giudicare l'interessante potenziale del tuo Pokémon.
+\bIf you'd like, I could judge the intriguing potential of your Pokémon.
+\bSe vuoi, posso giudicare l'interessante potenziale del tuo Pokémon.
+\bWhich Pokémon would you like me to judge?
+\bQuale Pokémon vorresti che giudicassi?
+\bWhich Pokémon would you like me to judge?
+\bQuale Pokémon vorresti che giudicassi?
+\b...Oh? You don't need me to judge. I get it.
+\b...Oh? Non hai bisogno del mio giudizio. Capisco.
+decent
+discreto
+above average
+superiore alla media
+relatively superior
+relativamente superiore
+outstanding
+eccezionale
+\bI see, I see...
+\bCapisco, capisco...
+\bThis Pokémon's potential is \v[2] overall.
+\bIl potenziale di questo Pokémon è \v[2] in generale.
+\bThis Pokémon's potential is \v[2] overall.
+\bIl potenziale di questo Pokémon è \v[2] in generale.
+\bThat's my determination, and it's final.
+\bQuesta è la mia valutazione, ed è definitiva.
+HP
+PS
+Attack
+Attacco
+Defense
+Difesa
+Speed
+Velocità
+Sp. Atk
+Att. Sp.
+Sp. Def
+Dif. Sp.
+\bIncidentally, I would say the best potential lies in its \v[4] stat.
+\bA proposito, direi che il potenziale migliore risiede nella sua statistica \v[4].
+And its Attack stat is also good.
+Anche le sue statistiche di Attacco sono buone.
+I see, its Defense stat is also good.
+Capisco, anche le sue statistiche di Difesa sono buone.
+Well, its Speed stat is also good.
+Beh, anche le sue statistiche di Velocità sono buone.
+Its Sp. Atk stat is equally good.
+Anche le sue statistiche di Att. Sp. sono altrettanto buone.
+Its Sp. Def stat is good as well.
+Anche le sue statistiche di Dif. Sp. sono buone.
+\b\v[4]
+\b\v[4]
+It's rather decent
+E piuttosto discreto
+It's very good
+E molto buono
+It's fantastic
+E fantastico
+It can't be better
+Non può andare meglio di così
+\b\v[4] in that regard. That's how I judged it.
+\b\v[4] a questo riguardo. E' così che l'ho giudicato.
+\rDaisy: Hi, \PN!
+\rDaisy: Ciao, \PN!
+\rDaisy: Would you like me to groom one of your Pokémon?
+\rDaisy: Vuoi che spazzoli uno dei tuoi Pokémon?
+\rDaisy: Would you like me to groom one of your Pokémon?
+\rDaisy: Vuoi che spazzoli uno dei tuoi Pokémon?
+\rDaisy: Which Pokémon do you want me to groom?
+\rDaisy: Quale Pokémon vuoi che spazzoli?
+\rDaisy: Which Pokémon do you want me to groom?
+\rDaisy: Quale Pokémon vuoi che spazzoli?
+\rDaisy: Oh, okay then.
+\rDaisy: Oh, va bene allora.
+\rDaisy: There! \v[2] looks a lot happier and prettier now!
+\rDaisy: Ecco fatto! \v[2] sembra molto più felice e grazioso ora!
+\bDr. Footstep: Hi! I rate the footprints of Pokémon!
+\bDott. Orma: Ciao! Io valuto le orme dei Pokémon!
+\bDr. Footstep: Hi! I rate the footprints of Pokémon!
+\bDott. Orma: Ciao! Io valuto le orme dei Pokémon!
+\bDr. Footstep: Can I rate your Pokémon for you?
+\bDott. Orma: Posso valutare il tuo Pokémon?
+\bDr. Footstep: Can I rate your Pokémon for you?
+\bDott. Orma: Posso valutare il tuo Pokémon?
+\bDr. Footstep: Which Pokémon do you want me to rate?
+\bDott. Orma: Quale Pokémon vuoi che valuti?
+\bDr. Footstep: Which Pokémon do you want me to rate?
+\bDott. Orma: Quale Pokémon vuoi che valuti?
+\bDr. Footstep: Maybe next time, then.
+\bDottor Orma: Forse la prossima volta, allora.
+\bDr. Footstep: By any chance, you... Are you a very strict person? I feel that your \v[2] really doesn't like you...
+\bDott. Orma: Per caso, tu... sei una persona molto severa? Sento che non piaci affatto al tuo \v[2]...
+\bDr. Footstep: Hmmm... Your \v[2] may not like you very much.
+\bDott. Orma: Mmm... Forse al tuo \v[2] non piaci molto.
+\bDr. Footstep: The relationship is neither good nor bad... Your \v[2] looks neutral.
+\bDott. Orma: Il vostro rapporto non è né buono né cattivo... Il tuo \v[2] sembra neutrale.
+\bDr. Footstep: Your \v[2] is a little friendly to you... That's what I'm getting.
+\bDott. Orma: Il tuo \v[2] ti è un po' affezionato... Questo è ciò che percepisco.
+\bDr. Footstep: Your \v[2] is friendly to you. It must be happy with you.
+\bDott. Orma: Il tuo \v[2] ti è affezionato. Deve essere felice con te.
+\bDr. Footstep: Your \v[2] is quite friendly to you! You must be a kind person!
+\bDott. Orma: Il tuo \v[2] ti è molto affezionato! Devi essere una persona gentile!
+\bDr. Footstep: Your \v[2] is super friendly to you! I'm a bit jealous!
+\bDott. Orma: Il tuo \v[2] ti è super affezionato! Sono un po' geloso!
+\bDr. Footstep: I shall reward your \v[2] with a ribbon!
+\bDott. Orma: Ricompenserò il tuo \v[2] con un fiocco!
+\PN received the Footprint Ribbon. \se[itemlevel]\wtnp[20]
+\PN ha ricevuto il Fiocco Orma. \se[itemlevel]\wtnp[20]
+\PN put the Footprint Ribbon on \v[2].
+\PN ha messo il Fiocco Orma su \v[2].
+\rOh?\nYour \v[1]...
+\rOh?\nIl tuo \v[1]...
+\rOh! Your \v[1], that Effort Ribbon looks good on it!
+\rOh! Al tuo \v[1] dona proprio quel Fiocco Merito!
+\rWent for it stupendously!
+\rCi ha dato dentro alla grande!
+\rAs its reward, please give it this Effort Ribbon.
+\rCome ricompensa, dagli questo Fiocco Merito.
+\PN received the Effort Ribbon. \se[itemlevel]\wtnp[20]
+\PN ha ricevuto il Fiocco Merito. \se[itemlevel]\wtnp[20]
+\PN put the Effort Ribbon on \v[1].
+\PN ha messo il Fiocco Merito su \v[1].
+\rYou have to go for it a little harder.
+\rDevi impegnarti un po' più a fondo.
+\rIf you do, I'll give your Pokémon something nice.
+\rSe lo farai, darò qualcosa di bello al tuo Pokémon.
+\rIf you do, I'll give your Pokémon something nice.
+\rSe lo farai, darò qualcosa di bello al tuo Pokémon.
+Yes
+Sì
+No
+No
+[Map9]
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rThank you for waiting.
+\rGrazie per l'attesa.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe hope to see you again!
+\rSperiamo di rivederti!
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rWe hope you excel!
+\rTi auguriamo il meglio!
+Yes
+Sì
+No
+No
+[Map10]
+\bThis is an example of a Pokémon Gym.
+\bQuesto è un esempio di Palestra Pokémon.
+\bThis is an example of a Pokémon Gym.
+\bQuesto è un esempio di Palestra Pokémon.
+\bThe only differences are that the trainers become inactive if the Leader is defeated, and that the Leader gives you a badge and TM after defeating him.
+\bLe uniche differenze sono che gli allenatori diventano inattivi se il Capopalestra viene sconfitto, e che il Capopalestra ti dà una medaglia e una MT dopo averlo battuto.
+\bYou've made it this far, but can you beat me?
+\bSei arrivato fin qui, ma riuscirai a battermi?
+Very good.
+Molto bene.
+\bYou've earned the Boulder Badge.
+\bHai ottenuto la Medaglia Sasso.
+\bHere, have this TM too.
+\bTieni, prendi anche questa MT.
+\bI often work in the caves on Route 7, digging up fossils.
+\bLavoro spesso nelle grotte sul Percorso 7, scavando fossili.
+\bThere's a man in the Pokémon Institute who can revive fossils into living Pokémon.
+\bC'è un uomo all'Istituto Pokémon che sa riportare in vita i fossili trasformandoli in Pokémon.
+\bThere's a man in the Pokémon Institute who can revive fossils into living Pokémon.
+\bC'è un uomo all'Istituto Pokémon che sa riportare in vita i fossili trasformandoli in Pokémon.
+\bBattle me now!
+\bLotta contro di me adesso!
+A very good battle, indeed.
+Una lotta davvero ottima.
+\bYou're pretty hot. But not as hot as Brock!
+\bSei piuttosto tosto. Ma non quanto Brock!
+[Map11]
+\bOh, hello. I'm a scientist.
+\bOh, salve. Sono uno Scienziato.
+\bI can turn fossils into living, breathing Pokémon!
+\bPosso trasformare i fossili in Pokémon vivi e vegeti!
+\bI can turn fossils into living, breathing Pokémon!
+\bPosso trasformare i fossili in Pokémon vivi e vegeti!
+\bAiyah! You come again!
+\bAiyah! Sei tornato!
+<c2=6546675A>Do you have a fossil for me to revive?
+<c2=6546675A>Hai un fossile da farmi riportare in vita?
+\bLet me know when you want me to revive a fossil for you.
+\bFammi sapere quando vuoi che riporti in vita un fossile per te.
+\bOkay. I'll see if I can revive your \v[3].
+\bVa bene. Vedrò se riesco a rivitalizzare il tuo \v[3].
+\bCome back later.
+\bTorna più tardi.
+\bWhere have you been? I've finished reviving your fossil.
+\bDove sei stato? Ho finito di riportare in vita il tuo fossile.
+\bIt was \v[3] like I thought.
+\bEra \v[3] proprio come pensavo.
+\bYou have no room left. Make room, then come see me.
+\bNon hai più spazio. Libera un po' di spazio, poi torna da me.
+\bI managed to revive your fossil.
+\bSono riuscito a rivitalizzare il tuo fossile.
+\bHowever, what I brought back didn't live long...\1 fortunately.
+\bTuttavia, ciò che ho riportato in vita non è vissuto a lungo...\1 per fortuna.
+\bSorry.
+\bScusa.
+\bI told you, come back later.
+\bTe l'ho detto, torna più tardi.
+[Map12]
+\rHello! I'm a Move Tutor!
+\rSalve! Sono un Insegnamosse!
+\rI can teach a special and powerful move to your Pokémon.
+\rPosso insegnare una mossa speciale e potente al tuo Pokémon.
+\rI can teach a special and powerful move to your Pokémon.
+\rPosso insegnare una mossa speciale e potente al tuo Pokémon.
+\rWhich special move would you like me to teach?
+\rQuale mossa speciale vorresti che insegnassi?
+\rWould you like me to teach another Pokémon a special move?
+\rVorresti che insegnassi una mossa speciale a un altro Pokémon?
+\rWould you like me to teach another Pokémon a special move?
+\rVorresti che insegnassi una mossa speciale a un altro Pokémon?
+\rCome back any time!
+\rTorna quando vuoi!
+\bUh...\nOh, yes, I'm the Move Deleter.
+\bUh...\nOh, sì, sono l'Eliminamosse.
+\bI can make Pokémon forget their moves.
+\bPosso fare in modo che i Pokémon dimentichino le loro mosse.
+\bI can make Pokémon forget their moves.
+\bPosso fare in modo che i Pokémon dimentichino le loro mosse.
+\bWould you like me to do that?
+\bVuoi che lo faccia?
+\bWhich Pokémon should forget a move?
+\bQuale Pokémon deve dimenticare una mossa?
+\bWhich Pokémon should forget a move?
+\bQuale Pokémon deve dimenticare una mossa?
+\bCome again if there are moves that need to be forgotten.
+\bTorna pure se ci sono mosse da far dimenticare.
+\bWhat? No Egg should know any moves.
+\bCosa? Nessun Uovo dovrebbe conoscere mosse.
+\bWhat? I can't make Shadow Pokémon forget a move.
+\bCosa? Non posso far dimenticare una mossa ai Pokémon Ombra.
+\bWhat? I can't make Shadow Pokémon forget a move.
+\bCosa? Non posso far dimenticare una mossa ai Pokémon Ombra.
+\b\v[3] seems to know only one move...
+\b\v[3] sembra conoscere una sola mossa...
+\bWhich move should be forgotten?
+\bQuale mossa deve essere dimenticata?
+\bHm! \v[3]'s \v[4]? That move should be forgotten?
+\bMmm! \v[4] di \v[3]? Bisogna dimenticare questa mossa?
+\bIt worked to perfection!
+\bHa funzionato alla perfezione!
+\b\v[3] has forgotten \v[4] completely.
+\b\v[3] ha dimenticato completamente \v[4].
+\bI'm the Pokémon Move Maniac.
+\bSono il Maniaco delle Mosse Pokémon.
+\bI'm the Pokémon Move Maniac.
+\bSono il Maniaco delle Mosse Pokémon.
+\bI know every single move that Pokemon learn growing up.
+\bConosco ogni singola mossa che i Pokémon imparano crescendo.
+\bI'm also a collector of Heart Scales.
+\bSono anche un collezionista di Squame Cuore.
+\bIf you bring me one, I'll teach a move to one of your Pokémon.
+\bSe me ne porti una, insegnerò una mossa a uno dei tuoi Pokémon.
+\bIf you bring me one, I'll teach a move to one of your Pokémon.
+\bSe me ne porti una, insegnerò una mossa a uno dei tuoi Pokémon.
+\bOh! That's it! That's an honest to goodness Heart Scale!
+\bOh! E' proprio lei! E' un'autentica Squama Cuore!
+\bLet me guess, you want me to teach one of your Pokémon a move?
+\bFammi indovinare: vuoi che insegni una mossa a uno dei tuoi Pokémon?
+\bLet me guess, you want me to teach one of your Pokémon a move?
+\bFammi indovinare: vuoi che insegni una mossa a uno dei tuoi Pokémon?
+\bWhich Pokémon needs tutoring?
+\bQuale Pokémon ha bisogno di un insegnamento?
+\bWhich Pokémon needs tutoring?
+\bQuale Pokémon ha bisogno di un insegnamento?
+\bIf your Pokémon need to learn a move, come back with a Heart Scale.
+\bSe i tuoi Pokémon devono imparare una mossa, torna con una Squama Cuore.
+\bIf your Pokémon need to learn a move, come back with a Heart Scale.
+\bSe i tuoi Pokémon devono imparare una mossa, torna con una Squama Cuore.
+\bHunh? There isn't a single move that I can teach an egg.
+\bEh? Non c'è una sola mossa che possa insegnare a un Uovo.
+\bNo way, I don't want to go near a Shadow Pokémon..
+\bNeanche per idea, non voglio avvicinarmi a un Pokémon Ombra..
+\bNo way, I don't want to go near a Shadow Pokémon..
+\bNeanche per idea, non voglio avvicinarmi a un Pokémon Ombra..
+\bSorry...
+\bScusa...
+\bIt doesn't appear as if I have any move I can teach to your \v[3].
+\bA quanto pare non ho nessuna mossa da insegnare al tuo \v[3].
+\bWhich move should I teach to your \v[3]?
+\bQuale mossa devo insegnare al tuo \v[3]?
+\PN handed over one Heart Scale in exchange.
+\PN ha consegnato una Squama Cuore in cambio.
+\bHello, hello!\nI am the official Name Rater!
+\bSalve, salve!\nSono il Giudice Onomastico ufficiale!
+\bWant me to rate the nicknames of your Pokémon?
+\bVuoi che valuti i soprannomi dei tuoi Pokémon?
+\bWant me to rate the nicknames of your Pokémon?
+\bVuoi che valuti i soprannomi dei tuoi Pokémon?
+\bWhich Pokémon's nickname should I critique?
+\bDi quale Pokémon dovrei esaminare il soprannome?
+\bWhich Pokémon's nickname should I critique?
+\bDi quale Pokémon dovrei esaminare il soprannome?
+\bI see.\nDo come visit again.
+\bCapisco.\nTorna a trovarmi.
+\bNow, now... That is merely an Egg!
+\bOra, ora... Quello è semplicemente un Uovo!
+\bI wouldn't dare critique a Shadow Pokémon's name!
+\bNon oserei mai giudicare il nome di un Pokémon Ombra!
+\bI wouldn't dare critique a Shadow Pokémon's name!
+\bNon oserei mai giudicare il nome di un Pokémon Ombra!
+\bHmmm... \v[3] it is!
+\bHmm... Sarà \v[3]!
+\bThis is a magnificent nickname! It is impeccably beyond reproach!
+\bE' un soprannome magnifico! E' impeccabile e davvero ineccepibile!
+\bYou'll do well to cherish your \v[3] now and beyond.
+\bFarai bene ad avere cura del tuo \v[3] ora e per sempre.
+\b\v[3], is it?\nThat is a decent nickname!
+\b\v[3], dici?\nE' un soprannome decente!
+\bBut, would you like me to give it a nicer name?
+\bPerò, vorresti che gli dessi un nome più bello?
+\bHow about it?
+\bChe ne dici?
+\bAh, good. Then, what shall the new nickname be?
+\bAh, bene. Allora, quale sarà il nuovo soprannome?
+\bDone! From now on, this Pokémon shall be known as \v[3]!
+\bFatto! D'ora in poi questo Pokémon si chiamerà \v[3]!
+\bDone! From now on, this Pokémon shall be known as \v[3]!
+\bFatto! D'ora in poi questo Pokémon si chiamerà \v[3]!
+\bIt looks no different from before, and yet, this is vastly superior!
+\bSembra identico a prima, eppure questo è di gran lunga superiore!
+\bHow fortunate for you!
+\bChe fortuna sfacciata!
+\bDone! From now on, this Pokémon shall be known as \v[5]!
+\bFatto! D'ora in poi questo Pokémon si chiamerà \v[5]!
+\bDone! From now on, this Pokémon shall be known as \v[5]!
+\bFatto! D'ora in poi questo Pokémon si chiamerà \v[5]!
+\bIt is a better name than before!\nHow fortunate for you!
+\bE' un nome migliore di prima!\nChe fortuna per te!
+Frenzy Plant
+Radicalbero
+Blast Burn
+Incendio
+Hydro Cannon
+Idrocannone
+Exit
+Esci
+Yes
+Sì
+No
+No
+[Map13]
+\rIf you win, I'll give you an Arceus card!
+\rSe vinci, ti darò una carta Arceus!
+Mr. Game: \bShow me how you play and make my heart pound with excitement!
+Mr. Game: \bMostrami come giochi e fammi battere forte il cuore dall'emozione!
+\rI'm here to explain the rules of Triple Triad.
+\rSono qui per spiegare le regole del Triple Triad.
+\rWhich topic do you want to learn about?
+\rDi quale argomento vuoi saperne di più?
+\rTriple Triad is a game played with special square cards placed on a 3x3 board.
+\rIl Triple Triad si gioca con speciali carte quadrate disposte su una griglia 3x3.
+\rEach card has 4 numbers on it, one per side. These numbers are so-called stats.
+\rOgni carta ha 4 numeri, uno per lato. Questi numeri sono chiamati statistiche.
+\rPlayers take turns placing cards on the board. As they do so, they try to capture and gain control of their opponent's cards.
+\rI giocatori piazzano a turno le carte sulla griglia, cercando di catturare e prendere il controllo delle carte avversarie.
+\rThat's where the numbers come in. If a player places a card with a higher number next to a card with a lower number, the player captures that card.
+\rE' qui che entrano in gioco i numeri. Se piazzi una carta con un numero più alto accanto a una con un numero più basso, la catturi.
+\rThus, the goal of the game is to gain control of more cards than the other player by the end of the game.
+\rQuindi, lo scopo è controllare più carte dell'avversario alla fine della partita.
+\rThere are a number of optional game rules you can apply to individual games.
+\rCi sono diverse regole opzionali che puoi applicare alle singole partite.
+\rThey can affect card stats, how cards capture each other, the scoring and the prizes.
+\rPossono influenzare le statistiche, il modo in cui le carte si catturano, il punteggio e i premi.
+\rWhen you win a game, you will recive 1 random card from your opponent from their Deck.
+\rQuando vinci una partita, ricevi 1 carta casuale dal mazzo del tuo avversario.
+\rThis also works the other way around: if you lose, you have to give your opponent one of your cards, chosen at random.
+\rVale anche al contrario: se perdi, devi dare all'avversario una delle tue carte, scelta a caso.
+\rYou can change what you win or lose from a game by using an optional game rule.
+\rPuoi cambiare ciò che vinci o perdi in una partita usando una regola opzionale.
+\rThis is the Pokémon Lottery Corner. I'm Felicity, your attendant today.
+\rQuesta è la Lotteria Pokémon. Sono Felicity, la tua assistente di oggi.
+\rThis is the Pokémon Lottery Corner. I'm Felicity, your attendant today.
+\rQuesta è la Lotteria Pokémon. Sono Felicity, la tua assistente di oggi.
+\rIf the drawn number matches the ID No. of any of your Pokémon, you could win fabulous gifts.
+\rSe il numero estratto corrisponde al N° ID di uno dei tuoi Pokémon, potresti vincere premi favolosi.
+\rIf the drawn number matches the ID No. of any of your Pokémon, you could win fabulous gifts.
+\rSe il numero estratto corrisponde al N° ID di uno dei tuoi Pokémon, potresti vincere premi favolosi.
+\rWould you like to check today's lucky number?
+\rVuoi controllare il numero fortunato di oggi?
+\rFirst, I'll look up today's Pokémon Lottery Corner lucky number.
+\rPer prima cosa, controllo il numero fortunato di oggi della Lotteria Pokémon.
+\rFirst, I'll look up today's Pokémon Lottery Corner lucky number.
+\rPer prima cosa, controllo il numero fortunato di oggi della Lotteria Pokémon.
+...
+...
+\rYour Loto Ticket number is \v[1].
+\rIl numero del tuo biglietto Lotterebol è \v[1].
+\rNow, let's see if it matches the ID No. of any of your Pokemon.
+\rOra vediamo se corrisponde al N° ID di uno dei tuoi Pokémon.
+\rI'm sorry. You didn't get a match...
+\rMi dispiace. Non hai fatto alcuna vincita...
+\rPlease do visit again.
+\rTorna a trovarci.
+\rCongratulations!
+\rCongratulazioni!
+\rThe ID number of your team's \v[2] matches your Loto Ticket number!
+\rIl N° ID del \v[2] nella tua squadra corrisponde al tuo Biglietto Lotteria!
+\rThe ID number of your PC-boxed \v[2] matches your Loto Ticket number!
+\rIl N° ID del \v[2] nel tuo Box del PC corrisponde al tuo Biglietto Lotteria!
+\rOh my goodness, all five digits matched!
+\rMio Dio, tutte e cinque le cifre coincidono!
+\rYou've won the jackpot prize!
+\rHai vinto il jackpot!
+\rPlease do visit again! Good-bye from Felicity, your attendant!
+\rTorna a trovarci! Arrivederci da Felicity, la tua assistente!
+\rYou have no room left. Make room, then come see me.
+\rNon hai più spazio. Fai spazio, poi torna da me.
+\rThe last four digits matched, so you win the first prize!
+\rLe ultime quattro cifre corrispondono: vinci il primo premio!
+\rThe last three digits matched, so you win the second prize!
+\rLe ultime tre cifre corrispondono: vinci il secondo premio!
+\rThe last two digits matched, so you win the third prize!
+\rLe ultime due cifre corrispondono: vinci il terzo premio!
+\rThe last digit matched, so you win the fourth prize!
+\rL'ultima cifra corrisponde: vinci il quarto premio!
+\rOh, I see.\nPlease do visit us again.
+\rOh, capisco.\nTorna a trovarci.
+\rYou've already drawn a Loto Ticket today. Please come back tomorrow.
+\rHai già ritirato un Biglietto Lotteria oggi. Torna domani.
+\rI've been waiting for you. Here's the item you won.
+\rTi stavo aspettando. Ecco lo strumento che hai vinto.
+\CN\bWe exchange your coins for prizes.
+\CN\bScambiamo le tue monete con dei premi.
+\CN\bWhich prize would you like?\ch[1,6, Smoke Ball - 800 coins,Miracle Seed - 1000 coins, Charcoal - 1000 coins,Mystic Water - 1000 coins, Yellow Flute - 1600 coins,No thanks]
+\CN\bQuale premio desideri?\ch[1,6,Palla Fumo - 800 gettoni,Miracolseme - 1000 gettoni,Carbonella - 1000 gettoni,Acqua Magica - 1000 gettoni,Flauto Giallo - 1600 gettoni,No grazie]
+\CN\bSo, you want the \v[3]?
+\CN\bQuindi, vuoi \v[3]?
+\CN\bSorry, you'll need more coins than that.
+\CN\bSpiacente, ti servono più gettoni.
+\CN\bYou have no room in your Bag.
+\CN\bNon hai spazio nello Zaino.
+\bWelcome to the Triad Card Shop.
+\bBenvenuto al negozio di carte Triade.
+\bAnything else I can do for you?
+\bPosso fare altro per te?
+\bHere is where you can purchase new cards for Triple Triad duels.
+\bQui puoi acquistare nuove carte per i duelli di Triple Triad.
+\bThe selection grows as you catch and find new Pokémon, so check often.
+\bLa selezione cresce man mano che catturi e trovi nuovi Pokémon, quindi controlla spesso.
+\bThe selection grows as you catch and find new Pokémon, so check often.
+\bLa selezione cresce man mano che catturi e trovi nuovi Pokémon, quindi controlla spesso.
+\bAnd, of course, stronger Pokémon cards cost more than weaker cards.
+\bE, ovviamente, le carte dei Pokémon più forti costano più di quelle più deboli.
+\bAnd, of course, stronger Pokémon cards cost more than weaker cards.
+\bE, ovviamente, le carte dei Pokémon più forti costano più di quelle più deboli.
+\bPlease come again.
+\bTorna a trovarci.
+\CN\bWhich prize would you like?\ch[1,6, Abra - 180 coins,Clefairy - 500 coins, Dratini - 2800 coins,Scyther - 5500 coins, Porygon - 9999 coins,No thanks]
+\CN\bQuale premio desideri?\ch[1,6,Abra - 180 gettoni,Clefairy - 500 gettoni,Dratini - 2800 gettoni,Scyther - 5500 gettoni,Porygon - 9999 gettoni,No grazie]
+\bMy name is Mr. Game!
+\bIl mio nome è Mr. Game!
+\bMy heart pounds with excitement when people enjoy my Coin game!
+\bIl cuore mi batte forte dall'emozione quando la gente si diverte al mio gioco di gettoni!
+\bIn fact, that's what I live for!\nGo ahead and play it!
+\bE' proprio ciò per cui vivo!\nForza, gioca pure!
+\bMake my heart pound with excitement!
+\bFai battere il mio cuore dall'emozione!
+\bGo ahead and play my Coin game!
+\bVai avanti e prova il mio gioco delle monete!
+\bI'm ready to duel with you.
+\bSono pronto a duellare con te.
+\CN\bWhich prize would you like?\ch[1,6, TM13 - 4000 coins,TM23 - 3500 coins, TM24 - 4000 coins,TM30 - 4500 coins, TM35 - 4000 coins,No thanks]
+\CN\bQuale premio desideri?\ch[1,6,MT13 - 4000 gettoni,MT23 - 3500 gettoni,MT24 - 4000 gettoni,MT30 - 4500 gettoni,MT35 - 4000 gettoni,No grazie]
+\G\CN\bWelcome to Rocket Game Corner!
+\G\CN\bBenvenuto al Casinò Team Rocket!
+\G\CN\bDo you need some game coins?\nWould you like to buy some?
+\G\CN\bTi servono dei gettoni da gioco?\nVorresti comprarne un po'?
+\G\CN\bYou don't have a Coin Case.
+\G\CN\bNon hai un Salvadanaio.
+\G\CN\bWhoops!\nYour Coin Case is full.
+\G\CN\bOps!\nIl tuo Salvadanaio è pieno.
+\G\CN\bYou can't afford the coins.
+\G\CN\bNon puoi permetterti le monete.
+\G\CN\bThank you\nHere are your coins!
+\G\CN\bGrazie\nEcco le tue monete!
+\G\CN\bNo?\nPlease come play sometime!
+\G\CN\bNo?\nTorna a giocare qualche volta!
+\rReady for a real rule duel?
+\rPronto per un vero duello con le regole?
+\bI built my deck specially for this!
+\bHo costruito il mio mazzo appositamente per questo!
+\rWelcome!
+\rBenvenuto!
+\rOh, you don't have a Coin Case? Here.
+\rOh, non hai un Salvadanaio? Tieni.
+\rYou can exchange your coins for fabulous prizes next door.
+\rPuoi scambiare i tuoi gettoni con premi favolosi nella porta accanto.
+\rYou don't have any room for it. Come back when you do.
+\rNon hai abbastanza spazio. Torna quando ne avrai.
+Basics
+Basi
+Game rules
+Regole di gioco
+Prizes
+Premi
+Exit
+Esci
+Yes
+Sì
+No
+No
+Buy Cards
+Compra carte
+Sell Cards
+Vendi carte
+Information
+Informazioni
+50 coins [$1,000]
+50 monete [$1,000]
+500 coins [$10,000]
+500 monete [$10,000]
+[Map14]
+\sign[signskin]1F: Service Counter
+\sign[signskin]1P: Banco informazioni
+\rHello! Welcome to Cedolan Dept. Store.
+\rSalve! Benvenuto al Centro Commerciale di Celanopoli.
+[Map15]
+\sign[signskin]Top-Grade Items for Trainers!
+\sign[signskin]Articoli di prima scelta per Allenatori!
+\sign[signskin]2F: Trainer's Market
+\sign[signskin]2P: Mercato degli Allenatori
+[Map16]
+\sign[signskin]3F: TV Game Shop
+\sign[signskin]3P: Negozio di videogiochi
+[Map17]
+\sign[signskin]Express yourself with gifts! 4F: Wise Man Gifts
+\sign[signskin]Esprimiti con i regali! 4° Piano: Regali del Saggio
+\sign[signskin]Evolution Special!\nElement Stones on sale now!
+\sign[signskin]Speciale Evoluzione!\nPietre evolutive in offerta ora!
+[Map18]
+\sign[signskin]5F: Drugstore
+\sign[signskin]5P: Farmacia
+[Map19]
+\sign[signskin]Rooftop Square: Vending Machines
+\sign[signskin]Terrazza: Distributori automatici
+It's a vending machine.\n Which drink would you like?\G
+E' un distributore automatico.\n Quale bevanda vuoi?\G
+\GA Fresh Water dropped down!
+\GE' caduta un'Acqua fresca!
+\GBonus! Another Fresh Water dropped down.
+\GBonus! E' caduta un'altra Acqua fresca.
+\GYou have no room left in the Bag.
+\GNon c'è più spazio nello Zaino.
+\GYou don't have enough money.
+\GNon hai abbastanza soldi.
+\GA Soda Pop dropped down!
+\GE' caduta una Gassosa!
+\GBonus! Another Soda Pop dropped down.
+\GBonus! E' caduta un'altra Gassosa.
+\GA Lemonade dropped down!
+\GE' caduto un Lemonsucco!
+\GBonus! Another Lemonade dropped down.
+\GBonus! E' caduto un altro Lemonsucco.
+\GDecided not to buy a drink.
+\GHai deciso di non comprare una bibita.
+Fresh Water - $200
+Acqua fresca - $200
+Soda Pop - $300
+Gassosa - $300
+Lemonade - $350
+Lemonsucco - $350
+Cancel
+Annulla
+[Map20]
+Which floor do you want?
+A quale piano vuoi andare?
+5F
+5P
+4F
+4P
+3F
+3P
+2F
+2P
+1F
+1P
+Exit
+Esci
+[Map21]
+Rare Candies
+Caramelle rare
+[Map23]
+\bAh, it's you!
+\bAh, sei tu!
+\bWe were raising your Pokémon, and my goodness, were we surprised!
+\bStavamo allevando i tuoi Pokémon e, mamma mia, che sorpresa!
+\bWe were raising your Pokémon, and my goodness, were we surprised!
+\bStavamo allevando i tuoi Pokémon e, mamma mia, che sorpresa!
+\bYour Pokémon was holding an Egg!
+\bIl tuo Pokémon teneva un Uovo!
+\bYour Pokémon was holding an Egg!
+\bIl tuo Pokémon teneva un Uovo!
+\bWe don't know how it got there, but your Pokémon had it.
+\bNon sappiamo come sia arrivato lì, ma ce l'avevano i tuoi Pokémon.
+\bWe don't know how it got there, but your Pokémon had it.
+\bNon sappiamo come sia arrivato lì, ma ce l'avevano i tuoi Pokémon.
+\bYou do want it, don't you?
+\bLo vuoi davvero, vero?
+\bYou have no room for it right now... Come back when you've made room.
+\bNon hai spazio al momento... Torna quando avrai fatto spazio.
+\PN received the Egg from the Day-Care Man.
+\PN ha ricevuto l'Uovo dal signore della Pensione Pokémon.
+\bYou take good care of it.
+\bTrattalo con cura.
+\bI really will keep it. You do want this Egg, yes?
+\bAltrimenti lo terrò io. Vuoi questo Uovo, vero?
+\bWell all right then, I'll take it. Thank you.
+\bVa bene allora, lo tengo io. Grazie.
+\bThat is, I don't think we'll ever find another...
+\bCioè, non credo che ne troveremo mai un altro...
+\bNo, no, I'm sure we'll find another one. I'm definitely sure of it!
+\bNo, no, sono sicuro che ne troveremo un altro. Ne sono proprio sicuro!
+\bI'm the Day-Care Man.
+\bSono il signore della Pensione Pokémon.
+\bI help take care of the precious Pokémon of trainers.
+\bAiuto a prendermi cura dei preziosi Pokémon degli Allenatori.
+\bI help take care of the precious Pokémon of trainers.
+\bAiuto a prendermi cura dei preziosi Pokémon degli Allenatori.
+\bAny Pokémon you'd like to have raised you can leave in my wife's care.
+\bPuoi affidare a mia moglie qualsiasi Pokémon tu voglia far crescere.
+\bAny Pokémon you'd like to have raised you can leave in my wife's care.
+\bPuoi affidare a mia moglie qualsiasi Pokémon tu voglia far crescere.
+\bAh, it's you!\nGood to see you!
+\bAh, sei tu!\nChe piacere rivederti!
+\bYour \v[3] is doing just fine.
+\bIl tuo \v[3] sta benissimo.
+\bYour \v[3] and \v[4] are doing just fine.
+\bIl tuo \v[3] e il tuo \v[4] stanno benissimo.
+\bThe two play with other Pokémon rather than with each other...
+\bI due giocano con gli altri Pokémon piuttosto che tra di loro...
+\bThe two play with other Pokémon rather than with each other...
+\bI due giocano con gli altri Pokémon piuttosto che tra di loro...
+\bThe two don't seem to like each other much.
+\bI due non sembrano piacersi molto.
+\bThe two seem to get along.
+\bI due sembrano andare d'accordo.
+\bThe two seem to get along very well.
+\bI due sembrano andare molto d'accordo.
+\w[signskin]Pokémon Fan Club
+\w[signskin]Pokémon Fan Club
+\w[signskin]Pokémon Fan Club
+\w[signskin]Pokémon Fan Club
+Yes
+Sì
+No
+No
+[Map24]
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rThank you for waiting.
+\rGrazie per l'attesa.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe hope to see you again!
+\rSperiamo di rivederti!
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rWe hope you excel!
+\rTi auguriamo il meglio!
+Yes
+Sì
+No
+No
+[Map25]
+There is a questionnaire.\nWould you like to fill it out?
+C'è un questionario.\nVuoi compilarlo?
+\PN filled in the questionnaire.
+\PN ha compilato il questionario.
+\bOh, hello!\nYou filled in the questionnaire?
+\bOh, salve!\nHai compilato il questionario?
+\bThat means you must know about the Mystery Gift.
+\bAllora conosci sicuramente il Dono Segreto.
+\bFrom now on, you should be receiving Mystery Gifts!
+\bD'ora in poi dovresti ricevere dei Doni Segreti!
+\w[signskin]Once you save your game, you can access the Mystery Gift.
+\w[signskin]Una volta salvata la partita, potrai accedere al Dono Segreto.
+\bHello. You must be \PN.
+\bCiao. Tu devi essere \PN.
+\bI've received a gift for you.\nHere you go!
+\bHo ricevuto un regalo per te.\nEcco a te!
+\bI haven't received any other gifts for you.
+\bNon ho ricevuto altri regali per te.
+\bWe look forward to your next visit.
+\bNon vedono l'ora di rivederti.
+Yes
+Sì
+No
+No
+[Map26]
+\rI'm looking for a female Dragonair.
+\rCerco una Dragonair femmina.
+\rWant to trade it for my Dodrio?
+\rTi va di scambiarla con il mio Dodrio?
+\rYou don't want to trade? Aww...
+\rNon vuoi scambiare? Peccato...
+\rOK, let's get started.
+\rOk, iniziamo.
+\PN traded Dragonair for Dodrio!
+\PN ha scambiato Dragonair per Dodrio!
+\rThanks!
+\rGrazie!
+\rAre you taking good care of Doris?
+\rTi prendi cura di Doris?
+\bMy Shuckie is a great Pokémon, but I can't train it anymore.
+\bIl mio Shuckie è un ottimo Pokémon, ma non posso più allenarlo.
+\bMy Shuckie is a great Pokémon, but I can't train it anymore.
+\bIl mio Shuckie è un ottimo Pokémon, ma non posso più allenarlo.
+\bWould you take Shuckie and raise it like it deserves?
+\bPrenderesti Shuckie per allevarlo come merita?
+Kirk
+Kirk
+Shuckie
+Shuckie
+\bTake good care of Shuckie!
+\bPrenditi cura di Shuckie!
+\bOh, you don't have any space for it.
+\bOh, non hai abbastanza spazio.
+\bOh, that's a shame.
+\bOh, che peccato.
+\bAre you raising my Shuckie well?
+\bStai crescendo bene il mio Shuckie?
+\bOh, hi!
+\bOh, ciao!
+\bWould you like this Pokémon egg?
+\bTi piacerebbe questo Uovo di Pokémon?
+\bWould you like this Pokémon egg?
+\bTi piacerebbe questo Uovo di Pokémon?
+Fan Club President
+Presidente del Fan Club
+\bTake good care of it!
+\bPrenditene cura!
+\bOh, you can't carry it with you.
+\bOh, non puoi portarlo con te.
+\bMake some space in your party and come back.
+\bFai spazio in squadra e torna.
+\bOh. Will I ever find someone to take this egg?
+\bOh. Troverò mai qualcuno che prenda questo Uovo?
+\bI wonder what that egg will hatch into?
+\bChissà cosa nascerà da quell'uovo?
+\bI'm looking for a Rattata.
+\bSto cercando un Rattata.
+\bWant to trade it for my Haunter?
+\bTi va di scambiarlo per il mio Haunter?
+\bYou don't want to trade? Aww...
+\bNon vuoi scambiare? Peccato...
+\bOK, let's get started.
+\bOK, iniziamo.
+\PN traded Rattata for Haunter!
+\PN ha scambiato Rattata per Haunter!
+\bThanks!
+\bGrazie!
+\bThanks for trading with me!
+\bGrazie per aver scambiato con me!
+There's no more room for Pokémon!
+Non c'è più spazio per altri Pokémon!
+There's no more room for Pokémon!
+Non c'è più spazio per altri Pokémon!
+The Pokémon Boxes are full and can't accept any more!
+I Box Pokémon sono pieni e non possono accoglierne altri!
+The Pokémon Boxes are full and can't accept any more!
+I Box Pokémon sono pieni e non possono accoglierne altri!
+\rI have a rather special Bulbasaur! Its ability is something I could only dream of.
+\rHo un Bulbasaur piuttosto speciale! La sua Abilità è qualcosa che potevo solo sognare.
+\rI can't look after it, though. Would you like Bulbasaur?
+\rPerò non posso occuparmene. Vorresti Bulbasaur?
+Dorima
+Dorima
+Sauri
+Sauri
+\rTake good care of Sauri!
+\rPrenditi cura di Sauri!
+\rOh, you don't have any space.
+\rOh, non hai abbastanza spazio.
+\rOh, that's a shame.
+\rOh, che peccato.
+\rI hope you're taking good care of my Sauri!
+\rSpero che ti stia prendendo cura del mio Sauri!
+Yes
+Sì
+No
+No
+[Map27]
+\rAh, there you are! My husband was looking for you.
+\rAh, eccoti qui! Mio marito ti stava cercando.
+\rI'm the Day-Care Lady. We can raise Pokémon for you.
+\rSono la signora della Pensione Pokémon. Possiamo allevare i Pokémon per te.
+\rI'm the Day-Care Lady. We can raise Pokémon for you.
+\rSono la signora della Pensione Pokémon. Possiamo allevare i Pokémon per te.
+\rWould you like us to raise your Pokémon?
+\rVuoi che ci prendiamo cura del tuo Pokémon?
+\rWould you like us to raise your Pokémon?
+\rVuoi che ci prendiamo cura del tuo Pokémon?
+\rOh? But you only have one Pokémon with you.
+\rOh? Ma hai un solo Pokémon con te.
+\rOh? But you only have one Pokémon with you.
+\rOh? Ma hai un solo Pokémon con te.
+\rYou can't go off without a Pokémon. Come back another time.
+\rNon puoi andartene senza neanche un Pokémon. Torna un'altra volta.
+\rYou can't go off without a Pokémon. Come back another time.
+\rNon puoi andartene senza neanche un Pokémon. Torna un'altra volta.
+\rWhich Pokémon should we raise for you?
+\rQuale Pokémon dobbiamo far crescere per te?
+\rWhich Pokémon should we raise for you?
+\rQuale Pokémon dobbiamo far crescere per te?
+\rOh, fine, then.\nCome again.
+\rAh, va bene allora.\nTorna a trovarci.
+\rIf you leave me that Pokémon, what are you gonna battle with?
+\rSe mi lasci quel Pokémon, con cosa lotterai?
+\rIf you leave me that Pokémon, what are you gonna battle with?
+\rSe mi lasci quel Pokémon, con cosa lotterai?
+\rCome back another time.
+\rTorna un'altra volta.
+\rFine, we'll raise your \v[3] for a while.
+\rVa bene, terremo il tuo \v[3] per un po'.
+\rCome back for it later.
+\rPassa a riprenderlo più tardi.
+\rWe can raise two of your Pokémon. Would you like us to raise another?
+\rPossiamo allevare due dei tuoi Pokémon. Vuoi che ne alleviamo un altro?
+\rWe can raise two of your Pokémon. Would you like us to raise another?
+\rPossiamo allevare due dei tuoi Pokémon. Vuoi che ne alleviamo un altro?
+\rVery good. Come again.
+\rMolto bene. Torna a trovarci.
+\rAh, it's you! Good to see you. Now, about your Pokémon...
+\rAh, sei tu! Che bello vederti. Dunque, riguardo ai tuoi Pokémon...
+\rAh, it's you! Good to see you. Now, about your Pokémon...
+\rAh, sei tu! Che bello vederti. Dunque, riguardo ai tuoi Pokémon...
+\rBy level, your \v[3] has grown by about \v[4].
+\rDi livello, il tuo \v[3] è cresciuto di circa \v[4].
+\rDo you want your Pokémon back?
+\rVuoi riprendere il tuo Pokémon?
+\rDo you want your Pokémon back?
+\rVuoi riprendere il tuo Pokémon?
+\rYour Pokémon team is full. Make room, then come see me.
+\rLa tua squadra Pokémon è piena. Fai spazio, poi torna da me.
+\rYour Pokémon team is full. Make room, then come see me.
+\rLa tua squadra Pokémon è piena. Fai spazio, poi torna da me.
+Which one do you want back?
+Quale vuoi riprendere?
+\G\rIf you want your \v[3] back, it will cost $\v[4].
+\G\rSe rivuoi indietro il tuo \v[3], ti costerà $\v[4].
+\G\rYou don't have enough money...
+\G\rNon hai abbastanza soldi...
+\G\rExcellent\nHere's your Pokémon.
+\G\rOttimo.\nEcco il tuo Pokémon.
+\G\rExcellent\nHere's your Pokémon.
+\G\rOttimo.\nEcco il tuo Pokémon.
+\PN took \v[3] back from the Day-Care Lady.
+\PN ha ripreso \v[3] dalla Signora della Pensione Pokémon.
+\rDo you want to take back the other one, too?
+\rVuoi riprendere anche l'altro?
+Yes
+Sì
+No
+No
+[Map31]
+\bDid I notice you, or did you notice me?
+\bHo notato te, o hai notato me?
+A very good battle, indeed.
+Una lotta davvero ottima.
+\bLet's have a rematch!
+\bFacciamo una rivincita!
+You beat me again!
+Mi hai battuto di nuovo!
+\bI don't think I'll ever be able to beat you.
+\bNon credo che riuscirò mai a batterti.
+\bI'll get even stronger, and beat you next time!
+\bDiventerò ancora più forte e la prossima volta ti batterò!
+\bHi \PN! I'm your Rival!
+\bCiao \PN! Sono il tuo Rivale!
+\bDo you want to name me, or leave me with my default name as defined in trainers.txt?
+\bVuoi darmi un nome o lasciarmi quello predefinito definito in trainers.txt?
+\bSo my name is \v[12], huh? Okay then.
+\bQuindi il mio nome è \v[12], eh? D'accordo allora.
+\bLet's get down to the battle!
+\bMettiamoci a lottare!
+Not too shabby.
+Niente male.
+\bI'm going to leave now. Smell you later!
+\bMe ne vado ora. Ci si vede!
+\rYou'll need at least two Pokémon if you want to battle us.
+\rTi serviranno almeno due Pokémon se vuoi lottare contro di noi.
+\rYou'll need at least two Pokémon if you want to battle us.
+\rTi serviranno almeno due Pokémon se vuoi lottare contro di noi.
+\rAh, looks like a challenging trainer. Ready, Bob?
+\rAh, sembra un Allenatore promettente. Pronto, Bob?
+Our teamwork failed!
+Il nostro gioco di squadra è fallito!
+\rNotice that our events aren't created by comments.
+\rNota che i nostri eventi non sono creati tramite commenti.
+Something unseeable is in the way. Want to use the Silph Scope?
+Qualcosa di invisibile blocca la strada. Vuoi usare la Spettrosonda?
+The invisible Pokémon became completely visible!
+Il Pokémon invisibile è diventato completamente visibile!
+The invisible Pokémon became completely visible!
+Il Pokémon invisibile è diventato completamente visibile!
+The startled Pokémon attacked!
+Il Pokémon spaventato ha attaccato!
+The startled Pokémon attacked!
+Il Pokémon spaventato ha attaccato!
+Something unseeable is in the way. Want to use the Devon Scope?
+Qualcosa di invisibile blocca la strada. Vuoi usare il Devonscopio?
+Something unseeable is in the way.
+Qualcosa di invisibile blocca la strada.
+\rBattle me now!
+\rLotta con me!
+Defeated! Oh my!
+Sconfitto! Oh cielo!
+\rCan I add you to my contacts list?
+\rPosso aggiungerti alla mia rubrica?
+\rI'll say the same thing after every battle.
+\rDirò la stessa cosa dopo ogni lotta.
+\bYou'll need at least two Pokémon if you want to battle us.
+\bTi serviranno almeno due Pokémon se vuoi lottare contro di noi.
+\bYou'll need at least two Pokémon if you want to battle us.
+\bTi serviranno almeno due Pokémon se vuoi lottare contro di noi.
+\bAh, looks like a challenging trainer. Ready, Alice?
+\bAh, sembra un Allenatore promettente. Pronta, Alice?
+\bNotice that our events aren't created by comments.
+\bNota che i nostri eventi non sono creati tramite commenti.
+\rI've brought my own special backdrop!
+\rHo portato il mio fondale speciale!
+My Skitty!
+Il mio Skitty!
+\rI battled you first because my event's number (7) comes before the Hiker's and Fisherman's event numbers.
+\rHo lottato per primo con te perché il numero del mio evento (7) viene prima di quelli dell'Avventuriero e del Pescatore.
+\bDo you want to team up with me?
+\bVuoi fare squadra con me?
+\PN teamed up with Brendan!\se[itemlevel]\wtnp[20]
+\PN fa squadra con Brendon!\se[itemlevel]\wtnp[20]
+\bOK then.
+\bD'accordo allora.
+These are all the particle effects available in Essentials. An event can only have one particle effect.
+Questi sono tutti gli effetti particellari disponibili in Essentials. Un evento può avere un solo effetto particellare.
+Shadow sources can be modified as in the top left particle event.
+Le sorgenti d'ombra possono essere modificate come nell'evento particellare in alto a sinistra.
+All four parameters (anglemax, anglemin, maxdistance, opacity) must be included in that order if you want to change any of them.
+Tutti e quattro i parametri (anglemax, anglemin, maxdistance, opacity) devono essere inclusi in quest'ordine se vuoi modificarne uno.
+The default values are "anglemax 0", "anglemin 0", "maxdistance 350", "opacity 100". Distance is in pixels.
+I valori predefiniti sono "anglemax 0", "anglemin 0", "maxdistance 350", "opacity 100". La distanza è in pixel.
+The shadow-related comments must come before the particle effect comment.
+I commenti relativi alle ombre devono precedere il commento dell'effetto particellare.
+\bThis battle will go without a hitch!
+\bQuesta lotta andrà liscia come l'olio!
+You're too good for me!
+Sei troppo bravo per me!
+\bHow did you manage to face all three of us?
+\bCome hai fatto ad affrontarci tutti e tre?
+\bI'll get my tackle out for you!
+\bTirerò fuori la mia mossa Azione per te!
+Washed out!
+Spazzato via!
+\bI don't understand why my Magikarp couldn't beat you.
+\bNon capisco perché il mio Magikarp non sia riuscito a batterti.
+\bHi! I like shorts! They're comfy and easy to wear!
+\bCiao! Mi piacciono i pantaloncini! Sono comodi e facili da indossare!
+Aww, I lost.
+Ah, ho perso.
+\bYou can't get a trainer event simpler than me!
+\bNon esiste un evento Allenatore più semplice di me!
+\rGet ready for a double battle!
+\rPreparati per una lotta in doppio!
+You didn't have to win so convincingly!
+Non dovevi vincere in modo così convincente!
+\rMake sure all double battle opponents have at least 2 Pokémon!
+\rAssicurati che tutti gli avversari nelle lotte in doppio abbiano almeno 2 Pokémon!
+\rMake sure all double battle opponents have at least 2 Pokémon!
+\rAssicurati che tutti gli avversari nelle lotte in doppio abbiano almeno 2 Pokémon!
+Rename
+Ridenomina
+Cancel
+Annulla
+Yes
+Sì
+No
+No
+[Map34]
+This is another boulder-down-hole puzzle.
+Questo e un altro enigma del masso nella buca.
+It is identical to the regular kind, except the boulder downstairs is just a regular immovable event rather than a boulder itself.
+E' identico a quello normale, tranne che il masso al piano di sotto è solo un normale evento immobile anziché un vero masso.
+On the right is an example of a cracked ice tile. You can walk over it once, but step on it again and you'll fall through to another map.
+A destra c'è un esempio di casella di ghiaccio incrinato. Puoi passarci sopra una volta, ma se ci sali di nuovo cadrai in un'altra mappa.
+In this case, you will "fall down" to a different part of this same map. There's no difference to warrant the two levels of this cave to be on different maps.
+In questo caso, "cadrai giù" in una parte diversa di questa stessa mappa. Non c'è abbastanza differenza da giustificare che i due livelli di questa grotta siano su mappe diverse.
+Ice you slide around on has terrain tag 12.
+Il ghiaccio su cui scivoli ha l'attributo terreno 12.
+[Map36]
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rThank you for waiting.
+\rGrazie per l'attesa.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe hope to see you again!
+\rSperiamo di rivederti!
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rWe hope you excel!
+\rTi auguriamo il meglio!
+Yes
+Sì
+No
+No
+[Map37]
+\bI'll battle you each time you enter my room because I use a temporary switch to decide when I'm beaten, rather than a Self Switch.
+\bLotterò con te ogni volta che entri nella mia stanza perché uso uno switch temporaneo per decidere quando sono sconfitto, invece di un Self Switch.
+A good battle indeed!
+Davvero una bella lotta!
+\bYou beat me! Go on to the Hall of Fame.
+\bMi hai battuto! Vai alla Sala d'Onore.
+[Map46]
+\bSorry, you can't enter Cycle Road without a Bicycle.
+\bMi spiace, non puoi accedere alla Pista Ciclabile senza una Bicicletta.
+\bCycling Road is a great ride.
+\bLa Pista Ciclabile e un ottimo percorso.
+[Map47]
+\bI'm a basic trainer with a Shadow Pokémon.
+\bSono un allenatore base con un Pokémon Ombra.
+\bI'm a basic trainer with a Shadow Pokémon.
+\bSono un allenatore base con un Pokémon Ombra.
+You're too good for me!
+Sei troppo bravo per me!
+\bDid you manage to snag my Shadow Pokémon? Because you can't battle me again for another chance.
+\bSei riuscito a catturare il mio Pokémon Ombra?  Perché non puoi riaffrontarmi per avere un'altra occasione.
+\bDid you manage to snag my Shadow Pokémon? Because you can't battle me again for another chance.
+\bSei riuscito a catturare il mio Pokémon Ombra?  Perché non puoi riaffrontarmi per avere un'altra occasione.
+\rYou can battle me repeatedly, and have unlimited attempts to snag my Shadow Pokémon.
+\rPuoi lottare contro di me ripetutamente, avendo tentativi illimitati per catturare il mio Pokémon Ombra.
+\rYou can battle me repeatedly, and have unlimited attempts to snag my Shadow Pokémon.
+\rPuoi lottare contro di me ripetutamente, avendo tentativi illimitati per catturare il mio Pokémon Ombra.
+\rYou've managed to snag my Shadow Electabuzz. I'm not going to do anything now.
+\rSei riuscito a catturare il mio Electabuzz Ombra.  Ora non farò più nulla.
+\bI can tell you some things about Shadow Pokémon in Essentials. However, the wiki has far more information about them.
+\bPosso dirti alcune cose sui Pokémon Ombra in Essentials.  Tuttavia, la wiki ha molte più informazioni al riguardo.
+\bI can tell you some things about Shadow Pokémon in Essentials. However, the wiki has far more information about them.
+\bPosso dirti alcune cose sui Pokémon Ombra in Essentials.  Tuttavia, la wiki ha molte più informazioni al riguardo.
+\bWhat do you want to know?
+\bCosa vuoi sapere?
+\bShadow Pokémon are a special kind of Pokémon which appeared in Pokémon Colosseum and Pokémon XD.
+\bI Pokémon Ombra sono un tipo speciale di Pokémon apparsi in Pokémon Colosseum e Pokémon XD.
+\bShadow Pokémon are a special kind of Pokémon which appeared in Pokémon Colosseum and Pokémon XD.
+\bI Pokémon Ombra sono un tipo speciale di Pokémon apparsi in Pokémon Colosseum e Pokémon XD.
+\bThey can be included in Essentials as well. See the wiki for information on how to do this.
+\bPossono essere inclusi anche in Essentials.  Consulta la wiki per sapere come fare.
+\bTrainers with Shadow Pokémon are set up in exactly the same way as any other trainer.
+\bGli Allenatori con Pokémon Ombra si configurano esattamente come qualsiasi altro Allenatore.
+\bTrainers with Shadow Pokémon are set up in exactly the same way as any other trainer.
+\bGli Allenatori con Pokémon Ombra si configurano esattamente come qualsiasi altro Allenatore.
+\bAny Poké Ball can be defined as a Snag Ball in items.txt. If $PokemonGlobal.snagMachine is TRUE, all Poké Balls will be Snag Balls automatically.
+\bQualsiasi Poké Ball può essere definita come Snag Ball in items.txt.  Se $PokemonGlobal.snagMachine è TRUE, tutte le Poké Ball diventeranno automaticamente Snag Ball.
+\bAny Poké Ball can be defined as a Snag Ball in items.txt. If $PokemonGlobal.snagMachine is TRUE, all Poké Balls will be Snag Balls automatically.
+\bQualsiasi Poké Ball può essere definita come Snag Ball in items.txt.  Se $PokemonGlobal.snagMachine è TRUE, tutte le Poké Ball diventeranno automaticamente Snag Ball.
+\b$Trainer.shadowcaught is an array (like the Pokédex seen/owned arrays) which keeps track of which Shadow Pokémon species have been caught.
+\b$Trainer.shadowcaught è un array (come quelli del Pokédex per visti/catturati) che tiene traccia delle specie di Pokémon Ombra catturate.
+\b$Trainer.shadowcaught is an array (like the Pokédex seen/owned arrays) which keeps track of which Shadow Pokémon species have been caught.
+\b$Trainer.shadowcaught è un array (come quelli del Pokédex per visti/catturati) che tiene traccia delle specie di Pokémon Ombra catturate.
+\bYou can purify Shadow Pokémon in two ways.
+\bPuoi purificare i Pokémon Ombra in due modi.
+\bYou can purify Shadow Pokémon in two ways.
+\bPuoi purificare i Pokémon Ombra in due modi.
+\bThe first is by bringing them to the Relic Stone here.
+\bIl primo è portandoli qui alla Pietra Sacra.
+\bThe second is by placing them in the Purify Chamber, which you can access from the PC in Poké Centers.
+\bIl secondo è mettendoli nella Sala della Purificazione, accessibile dal PC nei Centri Pokémon.
+\bThe second is by placing them in the Purify Chamber, which you can access from the PC in Poké Centers.
+\bIl secondo è mettendoli nella Sala della Purificazione, accessibile dal PC nei Centri Pokémon.
+\bI've now given you access to the Purify Chamber.
+\bOra ti ho dato accesso alla Sala della Purificazione.
+\bThe effects of Heart Gauge-lowering items are already in Essentials. You just need to add the items themselves to items.txt.
+\bGli effetti degli strumenti che abbassano la Barra del Cuore sono già in Essentials.  Devi solo aggiungere gli strumenti stessi a items.txt.
+\bI can control the weather. Which weather would you like to see?\ch[1,-1,None,Rain,Storm, Snow,Sandstorm,Sunny,HeavyRain,Blizzard]
+\bPosso controllare il meteo.  Che tempo vorresti vedere?\ch[1,-1,Nessuno,Pioggia,Tempesta,Neve,Terrempesta,Sole,Pioggia forte,Bora]
+\bThis weather can occur even at night, and doesn't fade in/out. It's better if you don't use it.
+\bQuesto meteo può verificarsi anche di notte e non ha dissolvenza in entrata/uscita.  E' meglio se non lo usi.
+\bNote that the weather metadata for this map is set, even though its probability is 0. This prevents the weather from lingering when you leave this map.
+\bNota che i metadati meteo di questa mappa sono impostati, anche se la probabilità è 0.  Questo impedisce al meteo di persistere quando lasci la mappa.
+\bI stopped you as you walked past.
+\bTi ho fermato mentre passavi.
+\bHaving "Trainer(2)" as my event's name, and the "Event Touch" trigger, tells me to activate whenever you enter either of the two tiles in front of me.
+\bAvere "Trainer(2)" come nome del mio evento e il trigger "Event Touch" mi indica di attivarmi ogni volta che entri in una delle due caselle davanti a me.
+\bKernel.pbExclaim makes me exclaim. Kernel.pbNoticePlayer does the same thing, as well as make me approach you.
+\bKernel.pbExclaim mi fa esclamare.  Kernel.pbNoticePlayer fa la stessa cosa, oltre a farmi avvicinare a te.
+\bTrainers use these features by default, but other NPCs like me can use them too. Roadblock events in particular love to use them.
+\bGli Allenatori usano queste funzioni per impostazione predefinita, ma possono farlo anche altri PNG come me.  In particolare gli eventi di blocco stradale adorano usarle.
+\bShall I turn you back like a real roadblock, or should I deactivate myself?
+\bDevo farti tornare indietro come un vero blocco stradale o disattivarmi?
+\bOkay. I'll fulfil my roadblock condition myself, by turning the Global Switch I depend on (5) to ON.
+\bVa bene.  Soddisferò da solo la condizione del mio blocco stradale, impostando su ON il Global Switch da cui dipendo (5).
+\bRoadblock events don't normally set the conditions they wait for (Global Switch 5 in my case), but I did.
+\bGli eventi di blocco stradale di solito non impostano le condizioni che attendono (nel mio caso il Global Switch 5), ma io l'ho fatto.
+\bHaiiiii-yaaaaaah!
+\bHaiiiii-yaaaaaah!
+\bYou won, good job.
+\bHai vinto, bel lavoro.
+You lost, too bad.
+Hai perso, che peccato.
+\bHello. This is what I say if you talk to me during the day.
+\bCiao.  Questo è quello che dico se mi parli durante il giorno.
+\bHalt! Who goes there?
+\bAlt! Chi va là?
+\bThis is what I say if you talk to me at night.
+\bQuesto è quello che dico se mi parli di notte.
+Information
+Informazioni
+Shadow Pokémon battles
+Lotte con Pokémon Ombra
+Shadow Pokémon battles
+Lotte con Pokémon Ombra
+Purifying Pokémon
+Purificazione Pokémon
+Purifying Pokémon
+Purificazione Pokémon
+Exit
+Esci
+Roadblock
+Blocco stradale
+Deactivate
+Disattiva
+[Map49]
+\bCan you push that boulder onto the switch?
+\bRiesci a spingere quel masso sull interruttore?
+\bOh! The boulder has been moved onto the switch!
+\bOh!  Il masso è stato spostato sull'interruttore!
+\bWell done!
+\bBen fatto!
+\bOh. The boulder is not on the switch.
+\bOh. Il masso non e sull interruttore.
+This ladder leads to a random dungeon.
+Questa scala porta a un sotterraneo casuale.
+The levels of Pokémon within are based on the levels of Pokémon in the player's party. The relevant code is in the script section PokemonEncounterModifiers.
+I livelli dei Pokémon all'interno si basano sui livelli dei Pokémon nella squadra del giocatore.  Il codice relativo si trova nella sezione script PokemonEncounterModifiers.
+The levels of Pokémon within are based on the levels of Pokémon in the player's party. The relevant code is in the script section PokemonEncounterModifiers.
+I livelli dei Pokémon all'interno si basano sui livelli dei Pokémon nella squadra del giocatore.  Il codice relativo si trova nella sezione script PokemonEncounterModifiers.
+The positions of the boulders are checked by a Parallel Process event.
+Le posizioni dei massi vengono controllate da un evento Processo Parallelo.
+The hole event must have its "Through" option set, to allow boulder events to be pushed onto it.
+L'evento buco deve avere l'opzione "Attraversabile" attiva, per permettere agli eventi masso di esserci spinti sopra.
+Which tile puzzle do you want to play?\ch[1,8, Alph,Alph Rotator,Mystic Square,Tile Swap, Tile Swap Rotator,Rubik's Square,Star Rotator,Cancel]
+A quale rompicapo a tessere vuoi giocare?\ch[1,8,Alfa,Alfa Rotante,Quadrato Mistico,Scambia Tessere,Scambia Tessere Rotante,Quadrato di Rubik,Stella Rotante,Annulla]
+Puzzle solved!
+Enigma risolto!
+Gave up...
+Hai rinunciato...
+[Map50]
+When pushing a boulder down a hole, make sure it doesn't appear in the same place as the player does when they drop down.
+Quando spingi un masso giù per un buco, assicurati che non appaia nello stesso punto in cui cade il giocatore.
+\bHello! I'm the Ruin Maniac!
+\bCiao! Io sono lo Scopriruine!
+\bDo you want to dig for buried treasure?
+\bVuoi scavare alla ricerca di tesori sepolti?
+\bGrand! Let's dig into this wall.
+\bOttimo! Scaviamo in questo muro.
+\bNo? Alright then.
+\bNo? E va bene allora.
+\bWhen using this mining minigame, it is recommended that you limit how often the player can play it, to prevent them gaining lots of items for free.
+\bQuando usi questo minigioco di scavo, si consiglia di limitare quante volte il giocatore può giocarci, per evitare che ottenga troppi strumenti gratis.
+Yes
+Sì
+No
+No
+[Map53]
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rThank you for waiting.
+\rGrazie per l'attesa.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe hope to see you again!
+\rSperiamo di rivederti!
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rWe hope you excel!
+\rTi auguriamo il meglio!
+Yes
+Sì
+No
+No
+[Map54]
+There is a questionnaire.\nWould you like to fill it out?
+C'è un questionario.\nVuoi compilarlo?
+\PN filled in the questionnaire.
+\PN ha compilato il questionario.
+\bOh, hello!\nYou filled in the questionnaire?
+\bOh, salve!\nHai compilato il questionario?
+\bThat means you must know about the Mystery Gift.
+\bAllora conosci sicuramente il Dono Segreto.
+\bFrom now on, you should be receiving Mystery Gifts!
+\bD'ora in poi dovresti ricevere dei Doni Segreti!
+\w[signskin]Once you save your game, you can access the Mystery Gift.
+\w[signskin]Una volta salvata la partita, potrai accedere al Dono Segreto.
+\bHello. You must be \PN.
+\bCiao. Tu devi essere \PN.
+\bI've received a gift for you.\nHere you go!
+\bHo ricevuto un regalo per te.\nEcco a te!
+\bI haven't received any other gifts for you.
+\bNon ho ricevuto altri regali per te.
+\bWe look forward to your next visit.
+\bNon vedono l'ora di rivederti.
+Yes
+Sì
+No
+No
+[Map55]
+Check results for which challenge?
+Vuoi controllare i risultati di quale sfida?
+\PN's Battle Tower Level 50 Single Battle results:
+Risultati Lotta in Singolo Livello 50 Torre Lotta di \PN:
+Last win streak: \v[1]\nRecord win streak: \v[2]
+Ultima serie di vittorie: \v[1]\nRecord serie di vittorie: \v[2]
+\PN's Battle Tower Open Level Single Battle results:
+Risultati Lotta in Singolo Livello Libero Torre Lotta di \PN:
+\PN's Battle Tower Level 50 Double Battle results:
+Risultati Lotta in Doppio Livello 50 Torre Lotta di \PN:
+\PN's Battle Tower Open Level Double Battle results:
+Risultati Lotta in Doppio Livello Libero Torre Lotta di \PN:
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rThank you for waiting.
+\rGrazie per l'attesa.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe hope to see you again!
+\rSperiamo di rivederti!
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rWe hope you excel!
+\rTi auguriamo il meglio!
+There is no battle recorded.
+Non ci sono lotte registrate.
+\rWelcome to the Battle Tower.
+\rBenvenuto alla Torre Lotta.
+\rWould you like to participate in a single battle?
+\rVuoi partecipare a una Lotta in Singolo?
+\rDo you want to take the Level 50 challenge, or the Open Level challenge?
+\rVuoi affrontare la sfida Livello 50 o la sfida Livello Libero?
+\rSorry, you can't participate. You need three different Pokémon to enter.
+\rSpiacente, non puoi partecipare.  Servono tre Pokémon diversi per iscriversi.
+\rSorry, you can't participate. You need three different Pokémon to enter.
+\rSpiacente, non puoi partecipare.  Servono tre Pokémon diversi per iscriversi.
+\rThey must be of a different species and hold different items.
+\rDevono appartenere a specie diverse e tenere strumenti diversi.
+\rCertain exotic species, as well as eggs, are ineligible.
+\rAlcune specie particolari, così come le Uova, non sono ammesse.
+\rPlease choose the three Pokémon that will enter.
+\rScegli i tre Pokémon che parteciperanno.
+\rPlease choose the three Pokémon that will enter.
+\rScegli i tre Pokémon che parteciperanno.
+\rPlease come this way.
+\rPrego, da questa parte.
+\rCome back another time.
+\rTorna un'altra volta.
+\rCongratulations for winning.
+\rComplimenti per la vittoria.
+\rPlease take this prize.
+\rPrendi questo premio, per favore.
+\rYou have no room for it. At least you won, though.
+\rNon hai spazio per prenderlo.  Almeno hai vinto, però.
+\rWould you like to record your last battle?
+\rVuoi registrare l ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+Your results will be recorded.\wtnp[15]
+I tuoi risultati saranno registrati.\wtnp[15]
+\rThanks for playing.
+\rGrazie per aver giocato.
+\rWe've been waiting for you. Please come this way.
+\rTi stavamo aspettando.  Prego, da questa parte.
+\rExcuse me, but you didn't save before finishing your challenge last time.
+\rScusa, ma l'ultima volta non hai salvato prima di terminare la sfida.
+\rSorry, but your challenge has been canceled.
+\rSpiacente, ma la tua sfida è stata annullata.
+\rWould you like to participate in a double battle?
+\rVuoi partecipare a una Lotta in Doppio?
+Level 50
+Livello 50
+Open Level
+Livello Libero
+Cancel
+Annulla
+Yes
+Sì
+No
+No
+[Map56]
+\v[1]
+\v[1]
+\rThanks for playing. Let me heal your party.
+\rGrazie per aver giocato.  Lascia che curi la tua squadra.
+\rBattle number \v[1] is next. Are you ready?\ch[2,0,Go on,Rest,Retire,Record]
+\rLa prossima è la lotta numero \v[1].  Sei pronto?\ch[2,0,Continua,Riposo,Ritirati,Registra]
+\rBattle number \v[1] is next. Are you ready?\ch[2,0,Go on,Rest,Retire]
+\rLa prossima è la lotta numero \v[1].  Sei pronto?\ch[2,0,Continua,Riposo,Ritirati]
+\rWould you like to record your last battle?
+\rVuoi registrare l ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+\rAre you sure you want to quit your challenge?
+\rSei sicuro di voler abbandonare la sfida?
+\rWould you like to save the game and continue later?
+\rVuoi salvare la partita e continuare più tardi?
+Your game has been saved.
+Il gioco e stato salvato.
+Yes
+Sì
+No
+No
+[Map57]
+Check results for which challenge?\ch[1,5, Pika Cup,Fancy Cup,Poké Cup,Little Cup,Cancel]
+Di quale sfida vuoi vedere i risultati?\ch[1,5,Coppa Pika,Coppa Fancy,Coppa Poké,Coppa Little,Annulla]
+Check results for which challenge?\ch[1,5, Pika Cup,Fancy Cup,Poké Cup,Little Cup,Cancel]
+Di quale sfida vuoi vedere i risultati?\ch[1,5,Coppa Pika,Coppa Fancy,Coppa Poké,Coppa Little,Annulla]
+\PN's Battle Tower Pika Cup Single Battle results:
+Risultati Lotta in Singolo Coppa Pika Torre Lotta di \PN:
+Last win streak: \v[1]\nRecord win streak: \v[2]
+Ultima serie di vittorie: \v[1]\nRecord serie di vittorie: \v[2]
+\PN's Battle Tower Fancy Cup Single Battle results:
+Risultati Lotta in Singolo Coppa Fancy Torre Lotta di \PN:
+\PN's Battle Tower Poké Cup Single Battle results:
+Risultati Lotta in Singolo Coppa Poké Torre Lotta di \PN:
+\PN's Battle Tower Poké Cup Single Battle results:
+Risultati Lotta in Singolo Coppa Poké Torre Lotta di \PN:
+\PN's Battle Tower Little Cup Single Battle results:
+Risultati Lotta in Singolo Coppa Little Torre Lotta di \PN:
+\PN's Battle Tower Pika Cup Double Battle results:
+Risultati Lotta in Doppio Coppa Pika Torre Lotta di \PN:
+\PN's Battle Tower Fancy Cup Double Battle results:
+Risultati Lotta in Doppio Coppa Fancy Torre Lotta di \PN:
+\PN's Battle Tower Poké Cup Double Battle results:
+Risultati Lotta in Doppio Coppa Poké Torre Lotta di \PN:
+\PN's Battle Tower Poké Cup Double Battle results:
+Risultati Lotta in Doppio Coppa Poké Torre Lotta di \PN:
+\PN's Battle Tower Little Cup Double Battle results:
+Risultati Lotta in Doppio Coppa Little Torre Lotta di \PN:
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rHello, and welcome to the Pokémon Center.
+\rSalve, e benvenuto al Centro Pokémon.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWe restore your tired Pokémon to full health.
+\rRimettiamo in piena salute i tuoi Pokémon stanchi.
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rWould you like to rest your Pokémon?
+\rVuoi far riposare i tuoi Pokémon?
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rOK, I'll take your Pokémon for a few seconds.
+\rOK, prendo i tuoi Pokémon per qualche secondo.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rYour Pokémon may be infected by PokeRus.
+\rI tuoi Pokémon potrebbero aver contratto il PokéRus.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rLittle is known about the PokeRus except that they are microscopic life-forms that attach to Pokémon.
+\rSi sa poco del Pokérus, se non che sono forme di vita microscopiche che si attaccano ai Pokémon.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rWhile infected, Pokémon are said to grow exceptionally well.
+\rSi dice che, mentre sono infetti, i Pokémon crescano eccezionalmente bene.
+\rThank you for waiting.
+\rGrazie per l'attesa.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe've restored your Pokémon to full health.
+\rAbbiamo rimesso in piena salute i tuoi Pokémon.
+\rWe hope to see you again!
+\rSperiamo di rivederti!
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rFirst, you should restore your Pokémon to full health.
+\rPrima dovresti rimettere in piena salute i tuoi Pokémon.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rYour Pokémon have been healed to perfect health.
+\rI tuoi Pokémon sono stati curati alla perfezione.
+\rWe hope you excel!
+\rTi auguriamo il meglio!
+Which heading would you like to read?\ch[1,-1, Stadium Cups,Pika Cup,Fancy Cup, Poké Cup,Little Cup,Battle Rules,Exit]
+Quale voce vuoi leggere?\ch[1,-1,Coppe Stadium,Coppa Pika,Coppa Fancy,Coppa Poké,Coppa Little,Regole Lotta,Esci]
+Which heading would you like to read?\ch[1,-1, Stadium Cups,Pika Cup,Fancy Cup, Poké Cup,Little Cup,Battle Rules,Exit]
+Quale voce vuoi leggere?\ch[1,-1,Coppe Stadium,Coppa Pika,Coppa Fancy,Coppa Poké,Coppa Little,Regole Lotta,Esci]
+This facility lets you conduct battles similar to Stadium championships.
+Questa struttura ti permette di disputare lotte simili ai tornei di Stadium.
+This facility holds battles for Pika Cup, Fancy Cup, Poké Cup, and Little Cup. Each cup has its own rules and restrictions.
+Questa struttura ospita lotte per la Coppa Pika, la Coppa Fancy, la Coppa Poké e la Coppa Little.  Ogni coppa ha le proprie regole e restrizioni.
+This facility holds battles for Pika Cup, Fancy Cup, Poké Cup, and Little Cup. Each cup has its own rules and restrictions.
+Questa struttura ospita lotte per la Coppa Pika, la Coppa Fancy, la Coppa Poké e la Coppa Little.  Ogni coppa ha le proprie regole e restrizioni.
+The Pika Cup is open to Pokémon level 15 to 20.
+La Coppa Pika è aperta ai Pokémon dal livello 15 al 20.
+The Pika Cup is open to Pokémon level 15 to 20.
+La Coppa Pika è aperta ai Pokémon dal livello 15 al 20.
+Choose three Pokémon to enter.\n However, the total level of all three can't be higher than 50.
+Scegli tre Pokémon da iscrivere.\n Tuttavia, la somma dei livelli di tutti e tre non può superare 50.
+Choose three Pokémon to enter.\n However, the total level of all three can't be higher than 50.
+Scegli tre Pokémon da iscrivere.\n Tuttavia, la somma dei livelli di tutti e tre non può superare 50.
+Also, certain exotic kinds of Pokémon may not enter.
+Inoltre, alcune specie particolari di Pokémon non possono partecipare.
+Also, certain exotic kinds of Pokémon may not enter.
+Inoltre, alcune specie particolari di Pokémon non possono partecipare.
+The Fancy Cup is open to baby Pokémon level 25 to 30.
+La Coppa Fancy è aperta ai Pokémon baby dal livello 25 al 30.
+The Fancy Cup is open to baby Pokémon level 25 to 30.
+La Coppa Fancy è aperta ai Pokémon baby dal livello 25 al 30.
+Choose three Pokémon to enter.\n However, the total level of all three can't be higher than 80.
+Scegli tre Pokémon da iscrivere.\n Tuttavia, la somma dei livelli di tutti e tre non può superare 80.
+Choose three Pokémon to enter.\n However, the total level of all three can't be higher than 80.
+Scegli tre Pokémon da iscrivere.\n Tuttavia, la somma dei livelli di tutti e tre non può superare 80.
+Also, very huge or very tall Pokémon may not enter the Fancy Cup.
+Inoltre, i Pokémon molto grandi o molto alti non possono partecipare alla Coppa Fancy.
+Also, very huge or very tall Pokémon may not enter the Fancy Cup.
+Inoltre, i Pokémon molto grandi o molto alti non possono partecipare alla Coppa Fancy.
+The height limit is 2 meters, and the weight limit is 20 kilograms for the Fancy Cup.
+Il limite di altezza è 2 metri e il limite di peso è 20 chilogrammi per la Coppa Fancy.
+The Poké Cup is open to Pokémon level 50 to 55.
+La Coppa Poké è aperta ai Pokémon dal livello 50 al 55.
+The Poké Cup is open to Pokémon level 50 to 55.
+La Coppa Poké è aperta ai Pokémon dal livello 50 al 55.
+Choose three Pokémon to enter.\n However, the total level of all three can't be higher than 155.
+Scegli tre Pokémon da iscrivere.\n Tuttavia, il livello totale dei tre non può superare 155.
+Choose three Pokémon to enter.\n However, the total level of all three can't be higher than 155.
+Scegli tre Pokémon da iscrivere.\n Tuttavia, il livello totale dei tre non può superare 155.
+The Little Cup is open to baby Pokémon at level 5 that are capable of evolving.
+La Coppa Little è aperta ai Pokémon baby al livello 5 che possono evolversi.
+The Little Cup is open to baby Pokémon at level 5 that are capable of evolving.
+La Coppa Little è aperta ai Pokémon baby al livello 5 che possono evolversi.
+Choose three Pokémon to enter a single battle, or four for a double battle.
+Scegli tre Pokémon per una lotta in singolo o quattro per una lotta in doppio.
+Choose three Pokémon to enter a single battle, or four for a double battle.
+Scegli tre Pokémon per una lotta in singolo o quattro per una lotta in doppio.
+Also, in the Little Cup, moves that deal a set amount of damage, like Dragon Rage and SonicBoom, will always miss.
+Inoltre, nella Coppa Little, le mosse che infliggono un danno fisso, come Ira di Drago e Sonicboom, falliranno sempre.
+In Stadium Cups, there are several rules to keep in mind.
+Nelle Coppe Stadio ci sono diverse regole da tenere a mente.
+First, two Pokémon in the same team can't be both asleep or both frozen at the same time.
+Primo, due Pokémon della stessa squadra non possono essere entrambi addormentati o entrambi congelati allo stesso tempo.
+First, two Pokémon in the same team can't be both asleep or both frozen at the same time.
+Primo, due Pokémon della stessa squadra non possono essere entrambi addormentati o entrambi congelati allo stesso tempo.
+Also, you can't choose two of the same kind of Pokémon, or two Pokémon holding the same item.
+Inoltre, non puoi scegliere due Pokémon della stessa specie, né due Pokémon che tengono lo stesso strumento.
+Also, you can't choose two of the same kind of Pokémon, or two Pokémon holding the same item.
+Inoltre, non puoi scegliere due Pokémon della stessa specie, né due Pokémon che tengono lo stesso strumento.
+Finally, if a Pokémon uses Selfdestruct or Explosion to make all remaining Pokémon faint at the same time, that Pokémon's trainer loses.
+Infine, se un Pokémon usa Autodistruzione o Esplosione facendo andare KO tutti i Pokémon rimasti nello stesso momento, l'Allenatore di quel Pokémon perde.
+Finally, if a Pokémon uses Selfdestruct or Explosion to make all remaining Pokémon faint at the same time, that Pokémon's trainer loses.
+Infine, se un Pokémon usa Autodistruzione o Esplosione facendo andare KO tutti i Pokémon rimasti nello stesso momento, l'Allenatore di quel Pokémon perde.
+There is no battle recorded.
+Non ci sono lotte registrate.
+\rWelcome to the Battle Tower's Stadium Cup Division.
+\rBenvenuto nella Divisione Coppe Stadio della Torre Lotta.
+\rWould you like to participate in a single battle?
+\rVuoi partecipare a una Lotta in Singolo?
+\rWhich Stadium Cup would you like to enter?\ch[1,5, Pika Cup,Fancy Cup,Poké Cup,Little Cup,Cancel]
+\rA quale Coppa Stadio vorresti partecipare?\ch[1,5, Coppa Pika,Coppa Fancy,Coppa Poké,Coppa Little,Annulla]
+\rWhich Stadium Cup would you like to enter?\ch[1,5, Pika Cup,Fancy Cup,Poké Cup,Little Cup,Cancel]
+\rA quale Coppa Stadio vorresti partecipare?\ch[1,5, Coppa Pika,Coppa Fancy,Coppa Poké,Coppa Little,Annulla]
+\rSorry, you can't participate. You need three different Pokémon level 15 to 20 to enter.
+\rSpiacente, non puoi partecipare. Servono tre Pokémon diversi dal livello 15 al 20.
+\rSorry, you can't participate. You need three different Pokémon level 15 to 20 to enter.
+\rSpiacente, non puoi partecipare. Servono tre Pokémon diversi dal livello 15 al 20.
+\rThey must be of a different species and hold different items.
+\rDevono appartenere a specie diverse e tenere strumenti diversi.
+\rCertain exotic species, as well as eggs, are ineligible.
+\rAlcune specie particolari, così come le Uova, non sono ammesse.
+\rSorry, you can't participate. You need three different Pokémon level 25 to 30 to enter.
+\rSpiacente, non puoi partecipare. Servono tre Pokémon diversi dal livello 25 al 30.
+\rSorry, you can't participate. You need three different Pokémon level 25 to 30 to enter.
+\rSpiacente, non puoi partecipare. Servono tre Pokémon diversi dal livello 25 al 30.
+\rThey also must be baby Pokémon, and can't be too tall or too heavy.
+\rDevono anche essere Pokémon baby, e non possono essere troppo alti o troppo pesanti.
+\rThey also must be baby Pokémon, and can't be too tall or too heavy.
+\rDevono anche essere Pokémon baby, e non possono essere troppo alti o troppo pesanti.
+\rEggs are ineligible.
+\rLe Uova non sono ammesse.
+\rSorry, you can't participate. You need three different Pokémon level 50 to 55 to enter.
+\rSpiacente, non puoi partecipare. Servono tre Pokémon diversi dal livello 50 al 55.
+\rSorry, you can't participate. You need three different Pokémon level 50 to 55 to enter.
+\rSpiacente, non puoi partecipare. Servono tre Pokémon diversi dal livello 50 al 55.
+\rSorry, you can't participate. You need three different baby Pokémon at level 5 to enter.
+\rSpiacente, non puoi partecipare. Servono tre Pokémon baby diversi al livello 5.
+\rSorry, you can't participate. You need three different baby Pokémon at level 5 to enter.
+\rSpiacente, non puoi partecipare. Servono tre Pokémon baby diversi al livello 5.
+\rThey also must be baby Pokémon that are capable of evolving.
+\rDevono anche essere Pokémon baby capaci di evolversi.
+\rThey also must be baby Pokémon that are capable of evolving.
+\rDevono anche essere Pokémon baby capaci di evolversi.
+\rPlease choose the Pokémon that will enter.
+\rScegli il Pokémon che entrerà.
+\rPlease choose the Pokémon that will enter.
+\rScegli il Pokémon che entrerà.
+\rPlease come this way.
+\rPrego, da questa parte.
+\rCome back another time.
+\rTorna un'altra volta.
+\rCongratulations for winning.
+\rComplimenti per la vittoria.
+\rPlease take this prize.
+\rPrendi questo premio, per favore.
+\rYou have no room for it. At least you won, though.
+\rNon hai spazio per prenderlo.  Almeno hai vinto, però.
+\rWould you like to record your last battle?
+\rVuoi registrare l ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+Your results will be recorded.\wtnp[15]
+I tuoi risultati saranno registrati.\wtnp[15]
+\rThanks for playing.
+\rGrazie per aver giocato.
+\rWe've been waiting for you. Please come this way.
+\rTi stavamo aspettando.  Prego, da questa parte.
+\rExcuse me, but you didn't save before finishing your challenge last time.
+\rScusa, ma l'ultima volta non hai salvato prima di terminare la sfida.
+\rSorry, but your challenge has been canceled.
+\rSpiacente, ma la tua sfida è stata annullata.
+\rWould you like to participate in a double battle?
+\rVuoi partecipare a una Lotta in Doppio?
+Yes
+Sì
+No
+No
+Stadium Cup rules
+Regole Coppa Stadium
+Play recorded battle
+Riproduci lotta registrata
+Cancel
+Annulla
+[Map58]
+Check results for which challenge?
+Vuoi controllare i risultati di quale sfida?
+\PN's Battle Palace Level 50 Single Battle results:
+Risultati di \PN al Palazzo Lotta - Singolo Livello 50:
+Last win streak: \v[1]\nRecord win streak: \v[2]
+Ultima serie di vittorie: \v[1]\nRecord serie di vittorie: \v[2]
+\PN's Battle Palace Open Level Single Battle results:
+Risultati di \PN al Palazzo Lotta - Singolo Livello Libero:
+\PN's Battle Palace Level 50 Double Battle results:
+Risultati di \PN al Palazzo Lotta - Doppio Livello 50:
+\PN's Battle Palace Open Level Double Battle results:
+Risultati di \PN al Palazzo Lotta - Doppio Livello Libero:
+Which heading do you want to read?\ch[1,-1, Battle Basics,Pokémon Nature,Pokémon Moves, Underpowered,When in Danger,Exit]
+Quale sezione vuoi leggere?\ch[1,-1, Basi della lotta,Natura dei Pokémon,Mosse dei Pokémon, In svantaggio,In pericolo,Esci]
+Which heading do you want to read?\ch[1,-1, Battle Basics,Pokémon Nature,Pokémon Moves, Underpowered,When in Danger,Exit]
+Quale sezione vuoi leggere?\ch[1,-1, Basi della lotta,Natura dei Pokémon,Mosse dei Pokémon, In svantaggio,In pericolo,Esci]
+In the Battle Palace, Pokémon are required to think by themselves.
+Nel Palazzo Lotta, i Pokémon devono pensare con la propria testa.
+In the Battle Palace, Pokémon are required to think by themselves.
+Nel Palazzo Lotta, i Pokémon devono pensare con la propria testa.
+Unlike in the wild, Pokémon that live with people behave differently depending on their nature.
+A differenza di quelli selvatici, i Pokémon che vivono con le persone si comportano diversamente in base alla loro Natura.
+Unlike in the wild, Pokémon that live with people behave differently depending on their nature.
+A differenza di quelli selvatici, i Pokémon che vivono con le persone si comportano diversamente in base alla loro Natura.
+Depending on its nature, a Pokémon may prefer to attack no matter what.
+In base alla sua Natura, un Pokémon può preferire attaccare a qualsiasi costo.
+Depending on its nature, a Pokémon may prefer to attack no matter what.
+In base alla sua Natura, un Pokémon può preferire attaccare a qualsiasi costo.
+Another Pokémon may prefer to protect itself from harm.
+Un altro Pokémon può preferire proteggersi dai danni.
+Another Pokémon may prefer to protect itself from harm.
+Un altro Pokémon può preferire proteggersi dai danni.
+Yet another may enjoy vexing or confounding its foes.
+Un altro ancora può divertirsi a infastidire o confondere i nemici.
+A Pokémon's nature determines which moves it is good at using, and which moves it has trouble using.
+La Natura di un Pokémon determina quali mosse sa usare bene e quali invece ha difficoltà a usare.
+A Pokémon's nature determines which moves it is good at using, and which moves it has trouble using.
+La Natura di un Pokémon determina quali mosse sa usare bene e quali invece ha difficoltà a usare.
+There are offensive moves that deal direct damage on the foe.
+Ci sono mosse offensive che infliggono danni diretti al nemico.
+There are defensive moves that are used to prepare for enemy attacks or used to heal HP and so on.
+Ci sono mosse difensive usate per prepararsi agli attacchi nemici o per curare i PS e così via.
+And there are other somewhat-odd moves that may enfeeble the foe with status problems including poison and paralysis.
+E ci sono altre mosse un po' particolari che possono indebolire il nemico con problemi di stato come veleno e paralisi.
+Pokémon will consider using moves in these three categories.
+I Pokémon prenderanno in considerazione l'uso di mosse in queste tre categorie.
+Pokémon will consider using moves in these three categories.
+I Pokémon prenderanno in considerazione l'uso di mosse in queste tre categorie.
+When not taking commands from its Trainer, a Pokémon may be unable to effectively use certain kinds of moves.
+Quando non riceve comandi dal proprio Allenatore, un Pokémon può non riuscire a usare efficacemente certi tipi di mosse.
+When not taking commands from its Trainer, a Pokémon may be unable to effectively use certain kinds of moves.
+Quando non riceve comandi dal proprio Allenatore, un Pokémon può non riuscire a usare efficacemente certi tipi di mosse.
+A Pokémon is not good at using any move that it dislikes.
+Un Pokémon non è bravo a usare qualsiasi mossa che non gradisce.
+A Pokémon is not good at using any move that it dislikes.
+Un Pokémon non è bravo a usare qualsiasi mossa che non gradisce.
+If a Pokémon only knows moves that don't conform to its nature, it will often be unable to live up to its potential.
+Se un Pokémon conosce solo mosse non conformi alla sua Natura, spesso non riuscirà a esprimere il proprio potenziale.
+If a Pokémon only knows moves that don't conform to its nature, it will often be unable to live up to its potential.
+Se un Pokémon conosce solo mosse non conformi alla sua Natura, spesso non riuscirà a esprimere il proprio potenziale.
+Depending on its nature, a Pokémon may start using moves that don't match its nature when it is in trouble.
+In base alla sua Natura, un Pokémon può iniziare a usare mosse non adatte alla sua Natura quando è in difficoltà.
+Depending on its nature, a Pokémon may start using moves that don't match its nature when it is in trouble.
+In base alla sua Natura, un Pokémon può iniziare a usare mosse non adatte alla sua Natura quando è in difficoltà.
+If a Pokémon begins behaving oddly in a pinch, watch it carefully.
+Se un Pokémon inizia a comportarsi in modo strano alle strette, osservalo con attenzione.
+If a Pokémon begins behaving oddly in a pinch, watch it carefully.
+Se un Pokémon inizia a comportarsi in modo strano alle strette, osservalo con attenzione.
+There is no battle recorded.
+Non ci sono lotte registrate.
+\bWelcome to the Battle Palace.
+\bBenvenuto al Palazzo Lotta.
+\bWould you like to participate in a single battle?
+\bVorresti partecipare a una lotta in singolo?
+\bDo you want to take the Level 50 challenge, or the Open Level challenge?
+\bVuoi affrontare la sfida di Livello 50 o quella di Livello Libero?
+\bSorry, you can't participate. You need three different Pokémon to enter.
+\bSpiacente, non puoi partecipare. Servono tre Pokémon diversi.
+\bSorry, you can't participate. You need three different Pokémon to enter.
+\bSpiacente, non puoi partecipare. Servono tre Pokémon diversi.
+\bThey must be of a different species and hold different items.
+\bDevono essere di specie diverse e tenere strumenti diversi.
+\bCertain exotic species, as well as eggs, are ineligible.
+\bAlcune specie particolari, così come le Uova, non sono ammesse.
+\bPlease choose the three Pokémon that will enter.
+\bPer favore, scegli i tre Pokémon che parteciperanno.
+\bPlease choose the three Pokémon that will enter.
+\bPer favore, scegli i tre Pokémon che parteciperanno.
+\bPlease come this way.
+\bPassa da questa parte, prego.
+\bCome back another time.
+\bTorna in un altro momento.
+\bCongratulations for winning.
+\bCongratulazioni per la vittoria.
+\bPlease take this prize.
+\bPrendi questo premio, ti prego.
+\bYou have no room for it. At least you won, though.
+\bNon hai spazio per prenderlo. Almeno hai vinto, però.
+\bWould you like to record your last battle?
+\bVuoi registrare la tua ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+Your results will be recorded.\wtnp[15]
+I tuoi risultati saranno registrati.\wtnp[15]
+\bThanks for playing.
+\bGrazie per aver giocato.
+\bWe've been waiting for you. Please come this way.
+\bTi stavamo aspettando. Prego, da questa parte.
+\bExcuse me, but you didn't save before finishing your challenge last time.
+\bScusa, ma l'ultima volta non hai salvato prima di terminare la sfida.
+\bSorry, but your challenge has been canceled.
+\bSpiacente, ma la tua sfida è stata annullata.
+\bWould you like to participate in a double battle?
+\bVorresti partecipare a una lotta in doppio?
+Level 50
+Livello 50
+Open Level
+Livello Libero
+Cancel
+Annulla
+Battle Palace rules
+Regole Palazzo Lotta
+Play recorded battle
+Riproduci lotta registrata
+Yes
+Sì
+No
+No
+[Map59]
+\v[1]
+\v[1]
+\bThanks for playing. Let me heal your party.
+\bGrazie per aver giocato. Lascia che curi la tua squadra.
+\bBattle number \v[1] is next. Are you ready?\ch[2,0,Go on,Rest,Retire,Record]
+\bLa prossima è la lotta numero \v[1]. Sei pronto?\ch[2,0,Avanti,Riposo,Ritirati,Record]
+\bBattle number \v[1] is next. Are you ready?\ch[2,0,Go on,Rest,Retire]
+\bLa prossima è la lotta numero \v[1]. Sei pronto?\ch[2,0,Avanti,Riposo,Ritirati]
+\bWould you like to record your last battle?
+\bVuoi registrare la tua ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+\bAre you sure you want to quit your challenge?
+\bSei sicuro di voler abbandonare la sfida?
+\bWould you like to save the game and continue later?
+\bVorresti salvare il gioco e continuare più tardi?
+Your game has been saved.
+Il gioco e stato salvato.
+Yes
+Sì
+No
+No
+[Map60]
+There is no battle recorded.
+Non ci sono lotte registrate.
+\bWelcome to the Battle Arena.
+\bBenvenuto all'Arena Lotta.
+\bWould you like to participate in a battle?
+\bVuoi partecipare a una lotta?
+\bDo you want to take the Level 50 challenge, or the Open Level challenge?
+\bVuoi affrontare la sfida di Livello 50 o quella di Livello Libero?
+\bSorry, you can't participate. You need three different Pokémon to enter.
+\bSpiacente, non puoi partecipare. Servono tre Pokémon diversi.
+\bSorry, you can't participate. You need three different Pokémon to enter.
+\bSpiacente, non puoi partecipare. Servono tre Pokémon diversi.
+\bThey must be of a different species and hold different items.
+\bDevono essere di specie diverse e tenere strumenti diversi.
+\bCertain exotic species, as well as eggs, are ineligible.
+\bAlcune specie particolari, così come le Uova, non sono ammesse.
+\bPlease choose the three Pokémon that will enter.
+\bPer favore, scegli i tre Pokémon che parteciperanno.
+\bPlease choose the three Pokémon that will enter.
+\bPer favore, scegli i tre Pokémon che parteciperanno.
+\bPlease come this way.
+\bPassa da questa parte, prego.
+\bCome back another time.
+\bTorna in un altro momento.
+\bCongratulations for winning.
+\bCongratulazioni per la vittoria.
+\bPlease take this prize.
+\bPrendi questo premio, ti prego.
+\bYou have no room for it. At least you won, though.
+\bNon hai spazio per prenderlo. Almeno hai vinto, però.
+\bWould you like to record your last battle?
+\bVuoi registrare la tua ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+Your results will be recorded.\wtnp[15]
+I tuoi risultati saranno registrati.\wtnp[15]
+\bThanks for playing.
+\bGrazie per aver giocato.
+\bWe've been waiting for you. Please come this way.
+\bTi stavamo aspettando. Prego, da questa parte.
+\bExcuse me, but you didn't save before finishing your challenge last time.
+\bScusa, ma l'ultima volta non hai salvato prima di terminare la sfida.
+\bSorry, but your challenge has been canceled.
+\bSpiacente, ma la tua sfida è stata annullata.
+Check results for which challenge?
+Vuoi controllare i risultati di quale sfida?
+\PN's Battle Arena Level 50 results:
+Risultati Livello 50 Arena Lotta di \PN:
+Last win streak: \v[1]\nRecord win streak: \v[2]
+Ultima serie di vittorie: \v[1]\nRecord serie di vittorie: \v[2]
+\PN's Battle Arena Open Level results:
+Risultati Livello Libero Arena Lotta di \PN:
+Yes
+Sì
+No
+No
+Level 50
+Livello 50
+Open Level
+Livello Libero
+Cancel
+Annulla
+[Map61]
+\v[1]
+\v[1]
+\bThanks for playing. Let me heal your party.
+\bGrazie per aver giocato. Lascia che curi la tua squadra.
+\bBattle number \v[1] is next. Are you ready?\ch[2,0,Go on,Rest,Retire,Record]
+\bLa prossima è la lotta numero \v[1]. Sei pronto?\ch[2,0,Avanti,Riposo,Ritirati,Record]
+\bBattle number \v[1] is next. Are you ready?\ch[2,0,Go on,Rest,Retire]
+\bLa prossima è la lotta numero \v[1]. Sei pronto?\ch[2,0,Avanti,Riposo,Ritirati]
+\bWould you like to record your last battle?
+\bVuoi registrare la tua ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+\bAre you sure you want to quit your challenge?
+\bSei sicuro di voler abbandonare la sfida?
+\bWould you like to save the game and continue later?
+\bVorresti salvare il gioco e continuare più tardi?
+Your game has been saved.
+Il gioco e stato salvato.
+Yes
+Sì
+No
+No
+[Map62]
+\bWelcome to the Battle Factory.
+\bBenvenuto alla Fabbrica Lotta.
+\bWould you like to participate in a double battle?
+\bVorresti partecipare a una lotta in doppio?
+\bPlease come this way.
+\bPassa da questa parte, prego.
+\bCome back another time.
+\bTorna in un altro momento.
+\bCongratulations for winning.
+\bCongratulazioni per la vittoria.
+\bI will take your rental Pokémon back and return your own Pokémon.
+\bRiprenderò i tuoi Pokémon a noleggio e ti restituirò i tuoi Pokémon.
+\bI will take your rental Pokémon back and return your own Pokémon.
+\bRiprenderò i tuoi Pokémon a noleggio e ti restituirò i tuoi Pokémon.
+\bPlease take this prize.
+\bPrendi questo premio, ti prego.
+\bYou have no room for it. At least you won, though.
+\bNon hai spazio per prenderlo. Almeno hai vinto, però.
+\bWould you like to record your last battle?
+\bVuoi registrare la tua ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+Your results will be recorded.\wtnp[15]
+I tuoi risultati saranno registrati.\wtnp[15]
+\bThanks for playing.
+\bGrazie per aver giocato.
+\bWe've been waiting for you. Please come this way.
+\bTi stavamo aspettando. Prego, da questa parte.
+\bExcuse me, but you didn't save before finishing your challenge last time.
+\bScusa, ma l'ultima volta non hai salvato prima di terminare la sfida.
+\bSorry, but your challenge has been canceled.
+\bSpiacente, ma la tua sfida è stata annullata.
+\PN's Battle Factory Single Battle results:
+Risultati Lotta Singola Fabbrica Lotta di \PN:
+Last win streak: \v[1]\nRecord win streak: \v[2]
+Ultima serie di vittorie: \v[1]\nRecord serie di vittorie: \v[2]
+\PN's Battle Factory Double Battle results:
+Risultati Lotta Doppia Fabbrica Lotta di \PN:
+Which heading do you want to read?\ch[1,-1, Basic Rules,Swap: Partner,Swap: Number, Swap: Notes,Exit]
+Quale sezione vuoi leggere?\ch[1,-1, Regole base,Scambio: Partner,Scambio: Numero, Scambio: Note,Esci]
+In a Battle Swap event, you may use only three Pokémon.
+In un evento Scambio Lotta, puoi usare solo tre Pokémon.
+In a Battle Swap event, you may use only three Pokémon.
+In un evento Scambio Lotta, puoi usare solo tre Pokémon.
+Whether you're renting or swapping, your team may not have two or more of the same Pokémon.
+Che tu stia noleggiando o scambiando, la tua squadra non può avere due o più Pokémon uguali.
+Whether you're renting or swapping, your team may not have two or more of the same Pokémon.
+Che tu stia noleggiando o scambiando, la tua squadra non può avere due o più Pokémon uguali.
+You may swap Pokémon only with the Trainer you have just defeated.
+Puoi scambiare Pokémon solo con l'Allenatore che hai appena sconfitto.
+You may swap Pokémon only with the Trainer you have just defeated.
+Puoi scambiare Pokémon solo con l'Allenatore che hai appena sconfitto.
+You may swap for only those Pokémon used by the beaten Trainer.
+Puoi scambiare solo con i Pokémon usati dall'Allenatore sconfitto.
+You may swap for only those Pokémon used by the beaten Trainer.
+Puoi scambiare solo con i Pokémon usati dall'Allenatore sconfitto.
+After every battle you win, you may swap for one of your defeated opponent's Pokémon.
+Dopo ogni lotta vinta, puoi scambiare con uno dei Pokémon dell'avversario sconfitto.
+After every battle you win, you may swap for one of your defeated opponent's Pokémon.
+Dopo ogni lotta vinta, puoi scambiare con uno dei Pokémon dell'avversario sconfitto.
+You will not be able to swap Pokémon with the last Trainer in the event.
+Non potrai scambiare Pokémon con l'ultimo Allenatore della sfida.
+You will not be able to swap Pokémon with the last Trainer in the event.
+Non potrai scambiare Pokémon con l'ultimo Allenatore della sfida.
+There are two key points to be aware of when swapping Pokémon.
+Ci sono due punti chiave da ricordare quando scambi i Pokémon.
+There are two key points to be aware of when swapping Pokémon.
+Ci sono due punti chiave da ricordare quando scambi i Pokémon.
+First, when swapping, you can't check the stats of the Pokémon you are about to receive.
+Primo, durante lo scambio non puoi controllare le statistiche del Pokémon che stai per ricevere.
+First, when swapping, you can't check the stats of the Pokémon you are about to receive.
+Primo, durante lo scambio non puoi controllare le statistiche del Pokémon che stai per ricevere.
+Second, the Pokémon in your team are lined up in sequence, depending on the order in which you rented them.
+Secondo, i Pokémon della tua squadra sono disposti in fila in base all'ordine in cui li hai presi a nolo.
+Second, the Pokémon in your team are lined up in sequence, depending on the order in which you rented them.
+Secondo, i Pokémon della tua squadra sono disposti in fila in base all'ordine in cui li hai presi a nolo.
+This sequence remains unchanged even when swaps are made.
+Questa sequenza resta invariata anche dopo gli scambi.
+There is no battle recorded.
+Non ci sono lotte registrate.
+\bWould you like to participate in a single battle?
+\bVorresti partecipare a una lotta in singolo?
+Yes
+Sì
+No
+No
+Battle Palace rules
+Regole Palazzo Lotta
+Play recorded battle
+Riproduci lotta registrata
+Cancel
+Annulla
+[Map63]
+\bI'll take your party for safekeeping.
+\bPrenderò la tua squadra in custodia.
+\bThen you may choose from our selection of Pokémon.
+\bAllora puoi scegliere tra la nostra selezione di Pokémon.
+\bThen you may choose from our selection of Pokémon.
+\bAllora puoi scegliere tra la nostra selezione di Pokémon.
+\bCome with me.
+\bVieni con me.
+\bBattle number \v[1] is next. Are you ready?\ch[2,0, Go on,Rest,Retire,Record]
+\bLa prossima è la lotta numero \v[1]. Sei pronto?\ch[2,0, Avanti,Riposo,Ritirati,Registra]
+\bBattle number \v[1] is next. Are you ready?\ch[2,0, Go on,Rest,Retire]
+\bLa prossima è la lotta numero \v[1]. Sei pronto?\ch[2,0, Avanti,Riposo,Ritirati]
+\bWould you like to record your last battle?
+\bVuoi registrare la tua ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+\bAre you sure you want to quit your challenge?
+\bSei sicuro di voler abbandonare la sfida?
+\bWould you like to save the game and continue later?
+\bVorresti salvare il gioco e continuare più tardi?
+Your game has been saved.
+Il gioco e stato salvato.
+\bWould you like to swap a Pokémon first?
+\bVuoi scambiare prima un Pokémon?
+\bWould you like to swap a Pokémon first?
+\bVuoi scambiare prima un Pokémon?
+\bOK, the Pokémon swap is complete.
+\bOK, lo scambio del Pokémon è completato.
+\bOK, the Pokémon swap is complete.
+\bOK, lo scambio del Pokémon è completato.
+Yes
+Sì
+No
+No
+[Map64]
+\v[1]
+\v[1]
+[Map65]
+\bThanks for competing.\nLet me heal your party.
+\bGrazie per aver partecipato.\nLascia che curi la tua squadra.
+\bBattle number \v[1] is next. Are you ready?\ch[2,0, Go on,Rest,Retire,Record]
+\bLa prossima è la lotta numero \v[1]. Sei pronto?\ch[2,0, Avanti,Riposo,Ritirati,Registra]
+\bBattle number \v[1] is next. Are you ready?\ch[2,0, Go on,Rest,Retire]
+\bLa prossima è la lotta numero \v[1]. Sei pronto?\ch[2,0, Avanti,Riposo,Ritirati]
+\bWould you like to record your last battle?
+\bVuoi registrare la tua ultima lotta?
+\se[expfull]The battle was recorded.
+\se[expfull]La lotta e stata registrata.
+\bAre you sure you want to quit your challenge?
+\bSei sicuro di voler abbandonare la sfida?
+\bWould you like to save the game and continue later?
+\bVorresti salvare il gioco e continuare più tardi?
+Your game has been saved.
+Il gioco e stato salvato.
+\bWould you like to swap a Pokémon first?
+\bVuoi scambiare prima un Pokémon?
+\bWould you like to swap a Pokémon first?
+\bVuoi scambiare prima un Pokémon?
+\bOK, the Pokémon swap is complete.
+\bOK, lo scambio del Pokémon è completato.
+\bOK, the Pokémon swap is complete.
+\bOK, lo scambio del Pokémon è completato.
+\bCome with me.
+\bVieni con me.
+Yes
+Sì
+No
+No
+[Map67]
+\bWelcome to the Safari Zone!
+\bBenvenuto alla Zona Safari!
+\G\bFor just $500, you can play the Safari Game.
+\G\bPer soli $500, puoi partecipare al Gioco Safari.
+\G\bYou can roam the wide-open safari and catch what you like.
+\G\bPuoi esplorare liberamente la zona safari e catturare ciò che vuoi.
+\G\bWould you like to play?
+\G\bVuoi giocare?
+\G\bSorry, your PC boxes are full.
+\G\bSpiacente, i tuoi Box PC sono pieni.
+\G\bOops!\nNot enough money!
+\G\bOps!\nFondi insufficienti!
+\G\bCome again.
+\G\bTorna a trovarci.
+\G\bThat'll be $500, please!
+\G\bSaranno 500$, prego!
+\G\bWe only use a special kind of Poké Ball here.
+\G\bQui usiamo solo un tipo speciale di Poké Ball.
+\G\bWe only use a special kind of Poké Ball here.
+\G\bQui usiamo solo un tipo speciale di Poké Ball.
+\G\PN received 30 Safari Balls from the attendant. \se[itemlevel]\wtnp[20]
+\G\PN riceve 30 Safari Ball dall'addetto. \se[itemlevel]\wtnp[20]
+\G\bWe'll call you on the PA when you run out of time or Safari Balls.
+\G\bTi chiameremo all'altoparlante quando scadrà il tempo o finirai le Safari Ball.
+\G\bWell, I'll wish you the best of luck!
+\G\bBene, ti auguro tanta fortuna!
+\G\bOkay.\nPlease come again!
+\G\bVa bene.\nTorna a trovarci!
+\bAre you going to leave the Safari Zone early?
+\bVuoi lasciare la Zona Safari in anticipo?
+\bPlease return any Safari Balls you may have left.
+\bRestituisci le Safari Ball che ti sono rimaste.
+\bGood luck!
+\bBuona fortuna!
+\bDid you catch your fair share? Come again!
+\bHai catturato abbastanza Pokémon? Torna presto!
+Yes
+Sì
+No
+No
+[Map69]
+\rI'm a swimming trainer, just like any other trainer!
+\rSono un'allenatrice nuotatrice, proprio come ogni altro allenatore!
+Washed out!
+Spazzato via!
+\rJust make sure swimming trainers don't try to swim over land to get to the player when they spot them.
+\rAssicurati solo che gli allenatori in acqua non provino a nuotare sulla terraferma per raggiungere il giocatore quando lo vedono.
+I'm just swimming around.
+Sto solo nuotando in giro.
+[Map71]
+\bAhoy, there!\nWhere do you want to sail?
+\bSalve, marinai!\nDove vuoi navigare?
+\bThe Tiall Region it is. All aboard!
+\bRegione Tiall. Tutti a bordo!
+\bDaroxy Island it is. All aboard!
+\bIsola Daroxy. Tutti a bordo!
+\bFaraday Island it is. All aboard!
+\bIsola Faraday. Tutti a bordo!
+\bLet me know if you want to set sail.
+\bFammi sapere se vuoi salpare.
+\bHere, have this Aurora Ticket.
+\bTieni, ecco questo Biglietto Aurora.
+\bYou can use that to sail to Daroxy Island.
+\bPuoi usarlo per navigare verso l'Isola Daroxy.
+\bOh, you don't have any space in your Bag for it.
+\bOh, non hai spazio nello Zaino per questo strumento.
+\bI've already given you an Aurora Ticket. Have you gone to Daroxy Island yet?
+\bTi ho già dato un Biglietto Aurora. Sei già andato all'Isola Daroxy?
+\bHere, have this Old Sea Map.
+\bTieni, ecco questa Mappa Stinta.
+\bYou can use that to sail to Faraday Island.
+\bPuoi usarlo per salpare verso l'Isola Faraday.
+\bI've already given you an Old Sea Map. Have you gone to Faraday Island yet?
+\bTi ho già dato una Mappa Stinta. Sei già andato all'Isola Faraday?
+Tiall Region
+Regione Tiall
+Daroxy Island
+Isola Daroxy
+Faraday Island
+Isola Faraday
+Exit
+Esci
+[Map72]
+Deoxys is reacting to the meteor...
+Deoxys sta reagendo al meteorite...
+Would you like to bring the Deoxys in your party closer to the meteor?
+Vuoi avvicinare il Deoxys in squadra al meteorite?
+\v[1] has changed to have superior stats for attacking!
+\v[1] è cambiato e ora ha statistiche superiori in attacco!
+Left the meteor alone.
+Hai lasciato stare il meteorite.
+It's a vicious-looking rock.
+Sembra una roccia feroce.
+\v[1] has changed to have superior stats when defending!
+\v[1] è cambiato e ora ha statistiche superiori in difesa!
+It's a sturdy-looking rock.
+Sembra una roccia solida.
+\v[1] has changed to have increased speed!
+\v[1] ha cambiato forma e ha aumentato la velocità!
+It's a smooth-looking rock.
+Sembra una roccia liscia.
+\v[1] has changed to have balanced stats!
+\v[1] ha cambiato forma e ha statistiche equilibrate!
+It's a regular-looking rock.
+Sembra una roccia normale.
+Yes
+Sì
+No
+No
+[Map74]
+\bSorry, you can't enter Cycle Road without a Bicycle.
+\bMi spiace, non puoi accedere alla Pista Ciclabile senza una Bicicletta.
+\bCycling Road is a great ride.
+\bLa Pista Ciclabile e un ottimo percorso.
+[Map75]
+\bThis is the Tiall Region.
+\bQuesta è la Regione Tiall.
+\bDo you want to go back to the Essen Region?
+\bVuoi tornare nella Regione di Essen?
+\bLet me know if you do.
+\bFammi sapere se lo fai.
+Yes
+Sì
+No
+No
 [1]
 1
 Bulbasaur
@@ -44756,13 +47649,13 @@ Tadpole
 Girino
 63
 Psi
-Psi
+Psico
 64
 Psi
-Psi
+Psico
 65
 Psi
-Psi
+Psico
 66
 Superpower
 Troppoforte
@@ -45470,7 +48363,7 @@ Kitten
 Gattino
 301
 Prim
-Prim
+Finezza
 302
 Darkness
 Oscurità
@@ -45776,7 +48669,7 @@ Cricket
 Grillo
 403
 Flash
-Flash
+Baleno
 404
 Spark
 Scintilla
@@ -45788,7 +48681,7 @@ Bud
 Bocciolo
 407
 Bouquet
-Bouquet
+Floreale
 408
 Head Butt
 Bottintesta
@@ -46079,7 +48972,7 @@ Formidable
 Formidabile
 504
 Scout
-Scout
+Cagnolino
 505
 Lookout
 Sentinella
@@ -46115,7 +49008,7 @@ Spray
 Spruzzo
 516
 Geyser
-Geyser
+Spruzzacqua
 517
 Dream Eater
 Mangiasogni
@@ -46775,7 +49668,7 @@ Stakeout
 Sorveglianza
 736
 Larva
-Larva
+Coleolarva
 737
 Battery
 Batteria
@@ -47039,7 +49932,7 @@ Raven
 Corvo
 824
 Larva
-Larva
+Coleolarva
 825
 Radome
 Radomo
@@ -47240,10 +50133,10 @@ Gigantic
 Gigantesco
 891
 Wushu
-Wushu
+Kung Fu
 892
 Wushu
-Wushu
+Kung Fu
 893
 Rogue Monkey
 Scimmia Canaglia
@@ -47387,7 +50280,7 @@ Legendary
 Leggendario
 940
 Psi
-Psi
+Psico
 941
 Rock
 Roccia
@@ -48422,7 +51315,7 @@ Warrior
 Guerriero
 1285
 Wushu
-Wushu
+Kung Fu
 1286
 High King
 Alto Re
@@ -52462,7 +55355,7 @@ West Sea
 Mare Occidentale
 479
 Rotom
-Rotom
+Forma Rotom
 487
 Altered Forme
 Forma Alterata
@@ -52504,7 +55397,7 @@ Incarnate Forme
 Forma Incarnata
 646
 Kyurem
-Kyurem
+Forma di Kyurem
 647
 Ordinary Form
 Forma Ordinaria
@@ -54074,7 +56967,7 @@ Dynamic Punch
 Dinamipugno
 160
 Flying Press
-Flying Press
+Schiacciatuffo
 161
 Hammer Arm
 Martelpugno
@@ -71479,7 +74372,7 @@ Scientist
 Scienziato
 29
 Super Nerd
-Super Nerd
+Cervellone
 30
 Tamer
 Domatore
@@ -72172,7 +75065,7 @@ Gigantamax Pokémon
 Pokémon Gigamax
 260
 Eternamax
-Eternamax
+Dynamax Infinito
 261
 Gigantamax Pokémon
 Pokémon Gigamax
@@ -73148,13 +76041,13 @@ Silvestro
 Roxie
 Velia
 Cheren
-Cheren
+Komor
 Drayden
 Aristide
 Marlon
 Ciprian
 Viola
-Viola
+Violetta
 Grant
 Lino
 Korrina
@@ -73226,7 +76119,7 @@ Dandel
 Noland
 Savino
 Greta
-Greta
+Valentina
 Tucker
 Tolomeo
 Lucy
@@ -73270,7 +76163,7 @@ Bridget
 Crissy
 Crissy
 Alice & Bob
-Alice & Bob
+Alice e Bob
 Brendan
 Brendon
 Ariel
@@ -73444,7 +76337,7 @@ Paige
 Julia
 Julia
 Eli & Anne
-Eli & Anne
+Eli e Anne
 Johan
 Johan
 Tyron
@@ -73538,7 +76431,7 @@ Kirk
 Shawn
 Shawn
 Nate
-Nate
+Sancho
 Edgar
 Edgar
 Kaiser
@@ -73686,7 +76579,7 @@ Abe
 Wilhomena
 Wilhomena
 Liza
-Liza
+Pat
 Mr. Parker
 Sig. Parker
 Sonrisa
@@ -73768,7 +76661,7 @@ Beverly
 Krise
 Krise
 Mark
-Mark
+Segna
 Benji
 Benji
 Lulu
@@ -73984,7 +76877,7 @@ Cindy
 Rico
 Rico
 Gina & Mia
-Gina & Mia
+Gina e Mia
 Janet
 Janet
 Joshy
@@ -74102,7 +76995,7 @@ Rose
 Wade
 Wade
 Oscar & Andi
-Oscar & Andi
+Oscar e Andi
 Barny
 Barny
 Shane
@@ -74138,11 +77031,11 @@ Jared
 Kyle
 Kyle
 Will
-Will
+Pino
 Clarissa
 Clarissa
 Gabi & Ti
-Gabi & Ti
+Gabi e Ti
 Marcel
 Marcel
 Tsunao
@@ -74152,7 +77045,7 @@ Carlos
 Jenna
 Jenna
 Maddie & Allie
-Maddie & Allie
+Maddie e Allie
 Vanessa
 Vanessa
 Pat
@@ -74204,7 +77097,7 @@ Elisa
 Wikinson
 Wikinson
 Sky
-Sky
+Cielo
 Gordon
 Gordon
 Chelsea
@@ -74230,7 +77123,7 @@ Gilbert
 Vivica
 Vivica
 Jump
-Jump
+Salta
 Dominick
 Dominick
 Kaylee
@@ -74252,7 +77145,7 @@ Vinny
 Lilian
 Lilian
 Rhoda & Rhonda
-Rhoda & Rhonda
+Rhoda e Rhonda
 Mitch
 Mitch
 Braden
@@ -74448,11 +77341,11 @@ Emma & Lil
 Alan
 Alan
 Marble
-Marble
+Biglia
 Ty & Sue
 Ty & Sue
 Ava & Matt
-Ava & Matt
+Ava & Alan
 Teri & Tia
 Teri & Tia
 Stone
@@ -74660,7 +77553,7 @@ Mali
 Roland
 Roland
 Autumn
-Autumn
+Autunno
 Doyle
 Doyle
 Daniela
@@ -74674,7 +77567,7 @@ Adelaide
 Marsha
 Marsha
 Bianca
-Bianca
+Belle
 Shery
 Shery
 Homer
@@ -74690,7 +77583,7 @@ Satomi
 Mayo & May
 Mayo & Vera
 Eva
-Eva
+Elu
 Millie
 Millie
 Irene
@@ -74772,7 +77665,7 @@ Filipe
 Albert
 Albert
 Rock
-Rock
+Roccia
 Felix
 Felix
 Sterling
@@ -74798,7 +77691,7 @@ Naoko
 Orville
 Orville
 Hardy
-Hardy
+Ardita
 Corky
 Corky
 Lumi
@@ -74922,7 +77815,7 @@ Cher
 Chris
 Chris
 Fey & Sue
-Fey & Sue
+Fey e Sue
 Soren
 Soren
 Rocko
@@ -75094,7 +77987,7 @@ Twiggy
 Beatrice
 Beatrice
 White
-White
+Bianco
 Belmondo
 Belmondo
 Aria
@@ -75154,9 +78047,9 @@ Eoin
 Woodward
 Woodward
 Wolf
-Wolf
+Lupo
 Count Pumpka
-Count Pumpka
+Conte Pumpka
 Gabrielle
 Gabrielle
 Kenji
@@ -75192,7 +78085,7 @@ Lilia
 Sera
 Sera
 Coral
-Coral
+Corallo
 Bryony
 Bromelia
 Celosia
@@ -75282,7 +78175,7 @@ Iridio
 Oluolu
 Oluolu
 Isa & Nico
-Isa & Nico
+Isa e Nico
 Yuka
 Yuka
 Cory
@@ -75336,7 +78229,7 @@ Sheri
 Perdy
 Perdy
 Kent & Aimee
-Kent & Aimee
+Kent e Aimee
 Lynn
 Lynn
 Iki
@@ -75358,7 +78251,7 @@ Peren
 Cerah
 Cerah
 Royal
-Royal
+Reale
 Hipp
 Ippopotamo
 Okazaki
@@ -75408,11 +78301,11 @@ Guzman
 Hunter D
 Cacciatore D
 De Rosa
-De Rosa
+De Rina
 Leilani
 Leilani
 Sorano & Sho
-Sorano & Sho
+Sorano e Sho
 Hayden
 Hayden
 Alvaro
@@ -75454,7 +78347,7 @@ Rebecca
 Ren
 Ren
 April
-April
+Aprile
 Faba
 Vicio
 Kukui
@@ -75478,7 +78371,7 @@ Garrett
 Peppy
 Peppy
 Leader
-Leader
+Capopalestra
 Shane Seeker
 Shane Seeker
 Visquez
@@ -75798,11 +78691,11 @@ Sole
 Moon
 Luna
 Janine
-Janine
+Fucsia
 Trace
-Trace
+Traccia
 Leaf
-Leaf
+Foglia
 Oak
 Oak
 Karen
@@ -75810,7 +78703,7 @@ Karen
 Kris
 Krys
 Elm
-Elm
+elm
 Sidney
 Fosco
 Phoebe
@@ -76547,6 +79440,8 @@ ABBY
 ABBY
 GRETEL
 GRETEL
+Mad Magmar
+Mad Magmar
 [15]
 I AM NEVER GOING TO LOSE !
 NON PERDERÒ MAI!
@@ -76779,7 +79674,7 @@ OGNI BATTAGLIA HA UN ODORE
 GOOD ! COME ON !!
 BENE! ANDIAMO!!
 FUFUFU ...
-FUFUFU ...
+FUFUFU...
 HAHAHA ... A KID ...
 AHAHA ... UN BAMBINO ...
 HUH? WHAT IS IT?
@@ -77206,7 +80101,7 @@ QUINDI QUESTO È UN SENTIMENTO DA ADULTI
 MY SUMMER VACATION WILL BE AWESOME
 LE MIE VACANZE ESTIVE SARANNO FANTASTICHE
 OH
-OH
+OH!
 I NEED WATER TO COOL DOWN
 HO BISOGNO DI ACQUA PER RINFRESCARMI
 I WILL GO SURF RIGHT NOW
@@ -77969,7 +80864,7 @@ IL TERRIBILE TANFO DI UNA SCONFITTA
 WHAT ?! BUT HOW ?
 CHE ?! MA COME ?
 HAHAHA ...
-HAHAHA ...
+HAHAHA...
 A TOUGH KID HUH? HUMPH !
 UN RAGAZZO TOSTO, EH? HUMPH!
 OH NO ! WHY NOT ?
@@ -78900,7 +81795,7 @@ Grande Magazzino
 Celadon Gym
 Palestra di Azzurropoli
 Game Corner
-Game Corner
+Casinò
 Safari Zone
 Zona Safari
 Bike Shop
@@ -79196,7 +82091,7 @@ Cedolan City Condo
 Condominio di Cedopoli
 13
 Game Corner
-Game Corner
+Sala Giochi
 14
 Cedolan Dept. 1F
 Centro Commerciale Cedopoli 1F
@@ -82257,7 +85152,7 @@ Cosa?! Com'è possibile??!
 Arggh.
 Argh.
 Hmm.
-Hmm.
+Mhm.
 I feel wonderful after that battle. You did amazing.
 Mi sento meraviglioso dopo quella battaglia. Sei stato fantastico.
 Always good to battle you.
@@ -82289,7 +85184,7 @@ Che peccato.
 I can't believe it. You actually beat me!
 Non ci posso credere. Mi hai davvero battuto!
 Ugh.
-Ugh.
+Uff.
 Amazing. Just what I expected.
 Straordinario. Esattamente quello che mi aspettavo.
 Ha!
@@ -82485,7 +85380,7 @@ Non pensare che ti abbia fatto sconti.
 My babies!!
 I miei piccoli!!
 Hm.
-Hm.
+Mh.
 D-Done.
 F-Fatto.
 Hohoho.
@@ -82743,7 +85638,7 @@ Potrei imparare da questo.
 How did that happen!?
 Come è successo!?
 Aw.
-Aw.
+Oh.
 Fine, you can have it.
 Va bene, puoi averlo.
 Pretty cool.
@@ -82857,7 +85752,7 @@ Va bene, d'accordo.
 I enjoyed myself.
 Mi sono divertito.
 Hmmph.
-Hmmph.
+Uff.
 No way.
 No, no.
 It was all luck.
@@ -82935,7 +85830,7 @@ Forse lo sei.
 I didn't expect that.
 Non me l'aspettavo.
 Ugh!
-Ugh!
+Uff!
 I warned you.
 Te l'avevo detto.
 NO!
@@ -83149,7 +86044,7 @@ Posso ancora volare.
 What a flight!
 Che volo!
 Haha.
-Haha.
+Ahah.
 You threw off my game.
 Mi hai rovinato il gioco.
 All I see is white.
@@ -83255,7 +86150,7 @@ Che cosa?
 How dare you!
 Come osi!
 Um...
-Um...
+Uhm...
 I tried my best.
 Ho fatto del mio meglio.
 So cool!
@@ -83277,7 +86172,7 @@ Vola.
 No luck.
 Niente fortuna.
 Um.
-Um.
+Uhm.
 Well then.
 Beh allora.
 This isn't right...
@@ -83367,7 +86262,7 @@ Non posso aver già finito!
 I can't be done already again!
 Non posso aver già finito di nuovo!
 No no no.
-No no no.
+No, no, no.
 But, how did that happen?
 Ma come è successo?
 What a great battle. Good job.
@@ -83479,7 +86374,7 @@ Mi gira la testa.
 No, you look fine.
 No, stai bene.
 Phew.
-Phew.
+Uff.
 Lucky you.
 Fortunato te.
 The beat is strong.
@@ -83515,7 +86410,7 @@ Il più interessante...
 Cooler...
 Più freddo...
 Hmm...
-Hmm...
+Mmm...
 I was too cautious.
 Sono stato troppo cauto.
 Woah, wait a minute.
@@ -83529,7 +86424,7 @@ Ce l'hai?
 Oh. You moved.
 Oh. Ti sei mosso.
 Er.
-Er.
+Ehi.
 Darn it.
 Accidenti.
 Ugh. Retreat.
@@ -83593,7 +86488,7 @@ Vattene.
 Not yet.
 Non ancora.
 Ugh...
-Ugh...
+Uff...
 I'm unable to battle.
 Non posso combattere.
 You clearly have a reason to be here.
@@ -83675,7 +86570,7 @@ That was rough.
 Wild.
 Selvaggio.
 Geez.
-Geez.
+Accidenti.
 Set.
 Pronto.
 Too tense.
@@ -83969,7 +86864,7 @@ Vola via.
 Not again.
 Non di nuovo.
 Umm.
-Umm.
+Ehm.
 Golbat, no.
 Golbat, no.
 Curtains down.
@@ -84005,7 +86900,7 @@ Mantieni la calma.
 Potential.
 Potenziale.
 Oh...no.
-Oh...no.
+Oh... no.
 Ho-rah
 Urrà
 Hahaha.
@@ -84133,7 +87028,7 @@ Incredibile!!
 Did my bugs lose?
 I miei insetti hanno perso?
 Haha...
-Haha...
+Ahah...
 Clearly not.
 Chiaramente no.
 No way?
@@ -84263,11 +87158,11 @@ Non è giusto!
 You don't!?
 Non lo fai!?
 No no noo.
-No no noo.
+No, no, no.
 Hmm. So that happened.
 Hmm. Quindi è successo.
 Tah dah!
-Tah dah!
+Ta-da!
 Now how in the world?
 Come è possibile?
 Yeah!
@@ -84337,7 +87232,7 @@ Hai fatto bene?
 Ohh.
 Ohh.
 Gasp.
-Gasp.
+Oh!
 How strong are you?
 Quanto sei forte?
 You know what I mean.
@@ -84537,9 +87432,9 @@ Andrai a vederlo?
 No idea what I should do?
 Non hai idea di cosa dovrei fare?
 Ughh.
-Ughh.
+Uff.
 Oww.
-Oww.
+Ahi.
 Is it already over?
 È già finito?
 As dedicated as always.
@@ -84553,7 +87448,7 @@ Meglio del mio.
 I'll make it.
 Ce la farò.
 Ahhhh!
-Ahhhh!
+Aaaaaah!
 That was fast.
 È stato veloce.
 Making a splash.
@@ -84561,7 +87456,7 @@ Facendo un grande effetto.
 Watch out.
 Stai attento.
 Ahh.
-Ahh.
+Ah.
 Too many distractions.
 Troppe distrazioni.
 Absurd.
@@ -84599,17 +87494,17 @@ Haha. Aspetta, cosa?
 I've failed...
 Ho fallito...
 Ughhh.
-Ughhh.
+Uff...
 Ahhahaa.
-Ahhahaa.
+Ah, ah, ah...
 Hsss.
-Hsss.
+Ssss...
 Gahhh.
-Gahhh.
+Argh...
 How? How did this happen?
 Come? Come è successo?
 Haha. Wow.
-Haha. Wow.
+Ah, ah. Wow.
 Nuts.
 Accidenti.
 What have you done?
@@ -84677,7 +87572,7 @@ Distrutto.
 You didn't, did you?
 Non l'hai fatto, vero?
 Boo.
-Boo.
+Buu.
 Just go ahead.
 Vai avanti.
 Scary.
@@ -84711,11 +87606,11 @@ Fantastico!
 Wah.
 Uh.
 No no.
-No no.
+No, no.
 I admit defeat.
 Ammetto la sconfitta.
 Mhmm.
-Mhmm.
+Mh.
 Oh yeah.
 Oh sì.
 Some help would be nice.
@@ -84827,7 +87722,7 @@ Aspetta.
 Stay focused.
 Rimani concentrato.
 Ha...
-Ha...
+Ah...
 I see now.
 Ora vedo.
 You need to leave.
@@ -85389,7 +88284,7 @@ Perfetto! Colpiscila fuori dal parco.
 I gave it my all, and I still lost...
 Ho dato il massimo, e ho comunque perso...
 Oh no no no.
-Oh no no no.
+Oh no, no, no.
 I lost. Not cool!
 Ho perso. Non è bello!
 Got me beated.
@@ -86058,7 +88953,7 @@ La sezione {1} ha un numero dispari di voci (la sezione è stata riconosciuta co
 Expected a number in section {1}, got {2} instead
 Era previsto un numero nella sezione {1}, ma è stato ottenuto {2}
 Bad line syntax (expected syntax like XXX=YYY)<<n>>{1}
-Bad line syntax (expected syntax like XXX=YYY)<<n>>{1}
+Sintassi riga errata (prevista sintassi tipo XXX=YYY)<<n>>{1}
 The method is slated to be
 <<n>>The method is slated to be
 Use "{1}" instead.
@@ -88906,11 +91801,11 @@ Graphics/Pictures/Pokedex/overlay_info
 Number Battled:
 Numero di lotte:
 {1} Pokémon
-{1} Pokémon
+Pokémon {1}
 {1:d}'{2:02d}"
 {1:d}'{2:02d}"
 {1:4.1f} lbs.
-{1:4.1f} lbs.
+{1:4.1f} libbre
 {1:.1f} m
 {1:.1f} m
 {1:.1f} kg
@@ -88918,11 +91813,11 @@ Numero di lotte:
 {1:03d}
 {1:03d}
 ????? Pokémon
-????? Pokémon
+Pokémon?????
 ???'??"
 ???'??"
 ????.? lbs.
-????.? lbs.
+????.? libbre
 ????.? m
 ????.? m
 ????.? kg
@@ -89040,7 +91935,7 @@ N. Pokédex
 Species
 Specie
 OT
-OT
+AO
 ID No.
 N. ID
 RENTAL
@@ -89064,7 +91959,7 @@ Punti Esperienza
 To Next Lv.
 Al Prossimo Liv.
 <c3=404040,B0B0B0>{1} {2}, {3}
-<c3=404040,B0B0B0>{1} {2}, {3}
+<c3=404040,B0B0B0>{1} {2}, {3}<<n>>
 <c3=404040,B0B0B0>A mysterious Pokémon Egg received from <c3=F83820,E09890>{1}<c3=404040,B0B0B0>.
 <c3=404040,B0B0B0>Un misterioso Uovo Pokémon ricevuto da <c3=F83820,E09890>{1}<c3=404040,B0B0B0>.
 <c3=404040,B0B0B0>A mysterious Pokémon Egg.
@@ -89524,7 +92419,7 @@ Esci dallo shopping.
 Money:<<n>><r>{1}
 Money:<<r>><<n>><r>{1}
 In Bag:<r>{1}
-In Bag:<r>{1} 
+Nello Zaino:<r>{1}
 x{1}<r>$ {2}
 x{1}<r>$ {2}
 You don't have enough money.
@@ -89752,13 +92647,13 @@ Eh? {1} ha smesso di evolversi!
 \se[]Congratulations! Your {1} evolved into {2}!\wt[80]
 \se[]Congratulazioni! Il tuo {1} si è evoluto in {2}!\wt[80]
 {1:s}<<n>>ID: {2:05d} OT: {3:s}\wtnp<<[>>0<<]>>
-{1:s}<<n>>ID: {2:05d} OT: {3:s}\wtnp<<[>>0<<]>>
+{1:s}<<n>>ID: {2:05d}   AO: {3:s}\wtnp<<[>>0<<]>>
 For {1}'s {2},<<n>>{3} sends {4}.<<1>>
 In cambio di {2} di {1},<<n>>{3} invia {4}.<<1>>
 {1} bids farewell to {2}.
 {1} saluta {2}.
 {1:s}<<n>>ID: {2:05d} OT: {3:s}<<1>>
-{1:s}<<n>>ID: {2:05d} OT: {3:s}<<1>>
+{1:s}<<n>>ID: {2:05d}   AO: {3:s}<<1>>
 Take good care of {1}.
 Prenditi cura di {1}.
 Species does not exist ({1}).
@@ -89774,7 +92669,7 @@ Pokédex<r>{1}/{2}<br>
 League champion!<<n>>Congratulations!\^
 Campione della Lega!<<n>>Congratulazioni!\^
 No. ???
-No. ???
+N° ???
 No. {1:03d}
 N. {1:03d}
 Lv. {1}
@@ -89830,7 +92725,7 @@ Graphics/Pictures/triad_card_player
 Graphics/Pictures/triad_numbers
 Graphics/Pictures/triad_numbers
 {1} x{2}
-{1} x{2}
+{1}  x{2}
 Choose {1} cards to use for this duel.
 Scegli {1} carte da usare per questo duello.
 {1} cards have been chosen.
@@ -89978,7 +92873,7 @@ Un {1} è stato trovato, ma non hai spazio per esso.
 Graphics/Pictures/Tile Puzzle/cursor
 Graphics/Pictures/Tile Puzzle/cursor
 PA: Ding-dong!<<1>>
-PA: Ding-dong!<<1>>
+PA:  Din-don!<<1>>
 PA: Your safari game is over!
 PA: La tua partita Safari è finita!
 Announcer: You're out of Safari Balls! Game over!
@@ -90480,7 +93375,7 @@ Forma del Pokémon.
 Gender of the Pokémon.
 Genere del Pokémon.
 Shiny
-Shiny
+cromatico
 If set to true, the Pokémon is a different-colored Pokémon.
 Se impostato su true, il Pokémon è un Pokémon di colore diverso.
 SquareShiny
@@ -90748,21 +93643,21 @@ Generazione
 The number of the generation the Pokémon debuted in.
 Il numero della generazione in cui il Pokémon ha debuttato.
 BattlerPlayerX
-BattlerPlayerX
+LottatoreGiocatoreX
 Affects positioning of the Pokémon in battle. This is edited elsewhere.
 Influisce sul posizionamento del Pokémon in battaglia. Questo viene modificato altrove.
 BattlerPlayerY
-BattlerPlayerY
+LottatoreGiocatoreY
 BattlerEnemyX
-BattlerEnemyX
+LottatoreNemicoX
 BattlerEnemyY
-BattlerEnemyY
+LottatoreNemicoY
 BattlerAltitude
-BattlerAltitude
+Altitudine lotta
 BattlerShadowX
-BattlerShadowX
+Ombra lottatore X
 BattlerShadowSize
-BattlerShadowSize
+Dimensione ombra lottatore
 Pokémon species
 Specie Pokémon
 The species was deleted.
@@ -90806,7 +93701,7 @@ Organizzatore Animazioni
 Z+Up/Down: Swap<<n>>Z+Left: Delete<<n>>Z+Right: Insert
 Z+Su/Giù: Scambia<<n>>Z+Sinistra: Elimina<<n>>Z+Destra: Inserisci
 Tileset Editor<<n>>A/S: SCROLL<<n>>Z: MENU
-Tileset Editor<<n>>A/S: SCROLL<<n>>Z: MENU
+Editor Tileset<<n>>A/S: SCORRI<<n>>Z: MENU
 Terrain Tag:
 Tag Terreno:
 Go to bottom
@@ -90824,17 +93719,17 @@ Imposta il tag del terreno.
 D: Help
 D: Aiuto
 A: Add map to canvas
-A: Add map to canvas
+A: Aggiungi mappa alla tela<<n>>
 DEL: Delete map from canvas
-DEL: Delete map from canvas
+CANC: Elimina mappa dalla tela<<n>>
 S: Go to another map
-S: Go to another map
+S: Vai a un'altra mappa<<n>>
 Click to select a map
-Click to select a map
+Clicca per selezionare una mappa<<n>>
 Double-click: Edit map's metadata
-Double-click: Edit map's metadata
+Doppio clic: Modifica metadati mappa<<n>>
 Drag map to move it
-Drag map to move it
+Trascina la mappa per spostarla<<n>>
 Arrow keys/drag canvas: Move around canvas
 Frecce/trascina canvas: Muoviti nel canvas
 D: Help [{1:03d}: {2:s}]
@@ -91896,55 +94791,55 @@ Sei sicuro di voler eliminare questo Pokémon?
 {1}...
 {1}...
 File {1}, section {2}, key {3}<<n>>{4}
-File {1}, section {2}, key {3}<<n>>{4}
+File {1}, sezione {2}, chiave {3}<<n>>{4}<<n>><<n>>
 File {1}, section {2}<<n>>{3}
-File {1}, section {2}<<n>>{3}
+File {1}, sezione {2}<<n>>{3}<<n>><<n>>
 File {1}, line {2}<<n>>{3}
-File {1}, line {2}<<n>>{3}
+File {1}, riga {2}<<n>>{3}<<n>><<n>>
 Expected a section at the beginning of the file. This error may also occur if the file was not saved in UTF-8.<<n>>{1}
-Expected a section at the beginning of the file. This error may also occur if the file was not saved in UTF-8.<<n>>{1}
+Attesa una sezione all'inizio del file. Questo errore può verificarsi anche se il file non è stato salvato in UTF-8.<<n>>{1}
 Processing {1} line {2}
 Elaborazione {1} riga {2}
 Expected a section at the beginning of the file (line {1}). Sections begin with '[name of section]'
 Era prevista una sezione all'inizio del file (riga {1}). Le sezioni iniziano con '[nome della sezione]'
 Invalid quoted field (in: {1})<<n>>{2}
-Invalid quoted field (in: {1})<<n>>{2}
+Campo tra virgolette non valido (in: {1})<<n>>{2}
 Field {1} is not a Boolean value (true, false, 1, 0)<<n>>{2}
 Field {1} non è un valore booleano (true, false, 1, 0)<<n>>{2}
 Field {1} is not an integer<<n>>{2}
-Field {1} is not an integer<<n>>{2}
+Il campo {1} non è un numero intero<<n>>{2}
 Field {1} is not a positive integer<<n>>{2}
-Field {1} is not a positive integer<<n>>{2}
+Il campo {1} non è un numero intero positivo<<n>>{2}
 Field {1} is not a number<<n>>{2}
-Field {1} is not a number<<n>>{2}
+Il campo {1} non è un numero<<n>>{2}
 Undefined value {1} in {2}<<n>>{3}
-Undefined value {1} in {2}<<n>>{3}
+Valore non definito {1} in {2}<<n>>{3}
 Incorrect value {1} in {2}<<n>>{3}
-Incorrect value {1} in {2}<<n>>{3}
+Valore errato {1} in {2}<<n>>{3}
 Undefined value {1} (expected one of: {2})<<n>>{3}
-Undefined value {1} (expected one of: {2})<<n>>{3}
+Valore non definito {1} (previsto uno tra: {2})<<n>>{3}
 Enumeration not defined<<n>>{1}
-Enumeration not defined<<n>>{1}
+Enumerazione non definita<<n>>{1}
 Field '{1}' must be 0 or greater<<n>>{2}
 Field '{1}' deve essere 0 o maggiore<<n>>{2}
 Field '{1}' must be greater than 0<<n>>{2}
-Field '{1}' must be greater than 0<<n>>{2}
+Il campo '{1}' deve essere maggiore di 0<<n>>{2}
 Field '{1}' is not a hexadecimal number<<n>>{2}
-Field '{1}' is not a hexadecimal number<<n>>{2}
+Il campo '{1}' non è un numero esadecimale<<n>>{2}
 Field {1} is not a floating point number<<n>>{2}
-Field {1} is not a floating point number<<n>>{2}
+Il campo {1} non è un numero in virgola mobile<<n>>{2}
 Field '{1}' must contain only letters, digits, and<<n>>underscores and can't begin with a number.<<n>>{2}
-Field '{1}' must contain only letters, digits, and<<n>>underscores and can't begin with a number.<<n>>{2}
+Il campo '{1}' deve contenere solo lettere, cifre e<<n>>underscore e non può iniziare con un numero.<<n>>{2}
 Undefined item constant name: {1}<<n>>Make sure the item is defined in PBS/items.txt.<<n>>{2}
-Undefined item constant name: {1}<<n>>Make sure the item is defined in PBS/items.txt.<<n>>{2}
+Nome costante strumento non definito: {1}<<n>>Assicurati che lo strumento sia definito in PBS/items.txt.<<n>>{2}
 Undefined species constant name: {1}<<n>>Make sure the species is defined in PBS/pokemon.txt.<<n>>{2}
-Undefined species constant name: {1}<<n>>Make sure the species is defined in PBS/pokemon.txt.<<n>>{2}
+Nome costante specie non definito: {1}<<n>>Assicurati che la specie sia definita in PBS/pokemon.txt.<<n>>{2}
 Undefined move constant name: {1}<<n>>Make sure the move is defined in PBS/moves.txt.<<n>>{2}
-Undefined move constant name: {1}<<n>>Make sure the move is defined in PBS/moves.txt.<<n>>{2}
+Nome costante mossa non definito: {1}<<n>>Assicurati che la mossa sia definita in PBS/moves.txt.<<n>>{2}
 Undefined nature constant name: {1}<<n>>Make sure the nature is defined in the scripts.<<n>>{2}
-Undefined nature constant name: {1}<<n>>Make sure the nature is defined in the scripts.<<n>>{2}
+Nome costante natura non definito: {1}<<n>>Assicurati che la natura sia definita negli script.<<n>>{2}
 Undefined Trainer type constant name: {1}<<n>>Make sure the trainer type is defined in PBS/trainertypes.txt.<<n>>{2}
-Undefined Trainer type constant name: {1}<<n>>Make sure the trainer type is defined in PBS/trainertypes.txt.<<n>>{2}
+Nome costante tipo Allenatore non definito: {1}<<n>>Assicurati che il tipo di Allenatore sia definito in PBS/trainertypes.txt.<<n>>{2}
 *** Starting full compile ***
 *** Avvio compilazione completa ***
 Compiling town map data
@@ -92298,9 +95193,9 @@ Graphics/Pictures/Battle/cursor_dynamax
 Graphics/Pictures/Dynamax/raidbattle_num
 Graphics/Pictures/Dynamax/raidbattle_num
 Graphics/Pictures/Dynamax/raidbattle_bar
-Grafica/Immagini/Dynamax/barra_battaglia_raid
+Graphics/Pictures/Dynamax/raidbattle_bar
 Graphics/Pictures/Dynamax/raidbattle_shield
-Grafica/Immagini/Dynamax/scudo_battaglia_raid
+Graphics/Pictures/Dynamax/raidbattle_shield
 {1} is not compatible with {2}!
 {1} non è compatibile con {2}!
 {1}'s {2} energy left its body!
@@ -92674,7 +95569,7 @@ La tempesta sembra essersi calmata un po'...
 Your Dynamax Adventure is over!
 La tua Avventura Dynamax è terminata!
 B#{floor_num}F
-B#{floor_num}F
+S#{floor_num}
 \me[Max Raid Intro]You ventured deeper into the lair...\wt[34] ...\wt[34] ...\wt[60]!\wtnp[8]
 \me[Max Raid Intro]Ti sei addentrato nella tana...\wt[34] ...\wt[34] ...\wt[60]!\wtnp[8]
 There's a strong {1}-type reaction coming from within the den!
@@ -92768,7 +95663,7 @@ Insegnare a {1} la mossa {2}?
 Move on without tutoring any Pokémon?
 Continuare senza insegnare a nessun Pokémon?
 BP: {1}
-BP: {1}
+Punti Lotta: {1}
 AC: {1}
 AC: {1}
 PP: {1}
@@ -92794,7 +95689,7 @@ Piano Raggiunto:
 Pokémon Battled:
 Pokémon Affrontati:
 B#{floor}F
-B#{floor}F
+S#{floor}P
 #{battles}
 #{battles}
 You encountered a Scientist!
@@ -93598,7 +96493,7 @@ RIMOSSO #{buff.name}.
 Can't save the game here!
 Non puoi salvare il gioco qui!
 Bad NumPkmn: {1} (must be 0-6).<<n>>{2}
-Bad NumPkmn: {1} (must be 0-6).<<n>>{2}
+NumPkmn non valido: {1} (deve essere 0-6).<<n>>{2}
 Sync
 Sincronia
 Can't use Rotomi here.
@@ -94553,6 +97448,12 @@ Animation Speed
 Velocità Animazione
 Translations by:
 Traduzioni di:
+{1} is no longer protected by Safeguard!!
+{1} non è più sotto l'effetto di Salvaguardia!
+But it does not have enough HP left to make a substitute!
+Ma non ha abbastanza PS per creare un sostituto!
+You put the {1} away\<<n>>in the <icon=bagPocket{2}>\c<<[>>1<<]>>{3} Pocket\c<<[>>0<<]>>.
+Hai messo {1}\<<n>>nella <icon=bagPocket{2}>\c<<[>>1<<]>>Tasca {3}\c<<[>>0<<]>>.
 [25]
 1
 Cool Ribbon
