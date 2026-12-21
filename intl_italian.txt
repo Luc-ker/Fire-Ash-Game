@@ -991,54 +991,6 @@ Yes
 Sì
 No
 No
-This place...appears to be Pallet Town.
-Questo posto... sembra essere Biancavilla.
-This place...appears to be the Viridian Gym.
-Questo posto... sembra essere la Palestra di Smeraldopoli.
-This place...appears to be the Indigo Plateau.
-Questo posto... sembra essere l'Altopiano Blu.
-This place...appears to be Viridian Forest.
-Questo posto... sembra essere il Bosco Smeraldo.
-This place...appears to be New Bark Town.
-Questo posto... sembra essere Borgo Foglianova.
-This place...appears to be Viridian City.
-Questo posto... sembra essere Smeraldopoli.
-This place...appears to be Ecruteak City.
-Questo posto... sembra essere Amarantopoli.
-This place...appears to be Slateport City.
-Questo posto... sembra essere Porto Selcepoli.
-This place...appears to be Littleroot Town.
-Questo posto... sembra essere Albanova.
-This place...appears to be the Battle Tower.
-Questo posto... sembra essere la Torre Lotta.
-This place...appears to be Iron Island.
-Questo posto... sembra essere l Isola Ferrosa.
-This place...appears to be Pastoria City.
-Questo posto... sembra essere Pratopoli.
-This place...appears to be Mt. Coronet.
-Questo posto... sembra essere il Monte Corona.
-This place...appears to be the Unova Pokémon League.
-Questo posto... sembra essere la Lega Pokémon di Unima.
-This place...appears to be the Unova Pokémon League.
-Questo posto... sembra essere la Lega Pokémon di Unima.
-This place...appears to be Nimbasa City.
-Questo posto... sembra essere Sciroccopoli.
-This place...appears to be Virbank City.
-Questo posto... sembra essere Zondopoli.
-This place...appears to be Aspertia City.
-Questo posto... sembra essere Alisopoli.
-This place...appears to be Geosenge Town.
-Questo posto... sembra essere Cromleburgo.
-This place...appears to be Shalour City.
-Questo posto... sembra essere Yantaropoli.
-This place...appears to be Iki Town.
-Questo posto... sembra essere Lili.
-This place...appears to be Aether Paradise.
-Questo posto... sembra essere Æther Paradise.
-This place...appears to be Tower Summit.
-Questo posto... sembra essere la Vetta della Torre.
-This place...appears to be Slumbering Weald.
-Questo posto... sembra essere il Bosco Assopito.
 [Map76]
 \bBe careful of the grass. Wild Pokémon can jump out.
 \bAttenzione all'erba alta: i Pokémon selvatici possono balzare fuori all'improvviso!
@@ -1384,10 +1336,6 @@ Yes
 Sì
 No
 No
-\bThis path is currently under construction.
-\bQuesto sentiero è attualmente in costruzione.
-\bThis path leads to the Battle Pyramid. Only Trainers who have beat the six other Frontiers may go here.
-\bQuesto sentiero porta alla Piramide Lotta. Solo gli Allenatori che hanno sconfitto gli altri sei Assi del Parco possono passare qui.
 [Map83]
 \rSuzie: Have you battled my big brother yet?
 \rSuzie: C'è già stato un confronto sul campo con mio fratello maggiore?
@@ -3474,8 +3422,6 @@ No! Ma com'è possibile?!
 \bNot many people shop here anymore. It's a real blow to the community.
 \bQuasi nessuno fa più acquisti qui: un duro colpo per tutta la comunità!
 [Map130]
-\bThis path is currently under construction.
-\bQuesto percorso è attualmente in costruzione.
 \bMurkrow
 \bMurkrow
 Fighting Dojo
@@ -3806,7 +3752,7 @@ Pokémon Fan Magazine\n Grande estrazione a premi mensile!
 \rPsy?
 \rPsy?
 \rFree!
-\rLibero!
+\rFree!
 Yes
 Sì
 No
@@ -5457,14 +5403,6 @@ Yes?
 Sì?
 No!
 No!
-\bYou want some general tips? Hmm. Best tip I can give here is to expect the unexpected. They don't play by the meta of the main series game, they play by PoMas's meta.
-\bVuoi qualche consiglio generale? Mmm. Il miglior consiglio che posso darti qui è di aspettarti l'inaspettato. Non giocano secondo il meta dei giochi principali, ma secondo il meta di PoMas.
-\ch[77,,Default Beats,Spring Violin,Summer Flute,Autumn Guitar,Winter Harmonica,Night Piano]
-\ch[77,,Ritmo Predefinito,Violino Primaverile,Flauto Estivo,Chitarra Autunnale,Armonica Invernale,Piano Notturno]
-YOU HAVE \v[80] CREDITS IN YOUR ACCOUNT. PLEASE SELECT AN OPTION.\ch[98,-1,View active buffs,Other options?,Close menu]
-HAI \v[80] CREDITI SUL TUO ACCOUNT. SELEZIONA UN'OPZIONE.\ch[98,-1,Vedi potenziamenti,Altre opzioni?,Chiudi menu]
-The other options have been grayed out. Maybe they can only be accessed before starting a challenge?
-Le altre opzioni sono disattivate. Forse vi si può accedere solo prima di iniziare una sfida?
 [Map152]
 Celadon City Pokémon Gym Leader:\nErika
 Capopalestra di Azzurropoli:\nErika

@@ -1,0 +1,3 @@
+Name      = Localized Graphics
+Version   = 1.0
+Credits   = adarmiento
