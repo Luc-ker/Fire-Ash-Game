@@ -1,0 +1,17 @@
+Map Sections
+[Map196]
+\rThe Kanto Grand Festival has ended. Come back next year.
+
+[Map607]
+\bHello there. My Abra is currently too tired to take you to places. You'll have to go wherever you're going on foot.
+
+[Map891]
+Take Poipole with you?
+
+
+Other Sections
+Section 3 (Pokedex entries)
+600-899
+1290, 1291, 1293
+
+Section 24 (Script Text) needs reviewing but it's a lot and I'd rather someone else does that instead

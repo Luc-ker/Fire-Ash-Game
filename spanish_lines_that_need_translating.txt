@@ -1,0 +1,35 @@
+Map sections
+[Map0]
+Unlucky! You have lost your title of World Champion.
+Unlucky! Better luck next time.
+
+[Map141]
+\bHere's your team in case you need a screenshot for proof of your beating me.
+
+[Map151]
+\bHere's your team in case you need a screenshot for proof of your beating me.
+
+[Map196]
+\rThe Kanto Grand Festival has ended. Come back next year.
+
+[Map214]
+\bHere's your team in case you need a screenshot for proof of your beating me.
+
+[Map550]
+\rOh, you haven't defeated Gardenia? Come back when you have.
+
+[Map607]
+\bHello there. My Abra is currently too tired to take you to places. You'll have to go wherever you're going on foot.
+
+[Map994] - [Map996]
+
+
+
+Other Sections
+
+Section 5 (form descriptions)
+Luc-ker's Regigigas, free from the shackles that bind it.
+
+Section 24 (Script Text) needs reviewing but it's a lot and I'd rather someone else does that instead
+
+

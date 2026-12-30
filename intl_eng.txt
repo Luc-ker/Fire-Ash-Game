@@ -4171,8 +4171,8 @@ No
 \bMorty's Trainer Move gives +1 Defense, Sp. Defense and Crit Rate to his side, as well as setting Tailwind.
 \bOne of Ho-oh's passives gives additional stat boosts to its team if it successfully uses a status move the first time its used in battle.
 \bOne of Ho-oh's passives gives additional stat boosts to its team if it successfully uses a status move the first time its used in battle.
-\bIts other passive then heals the Pokémon on Ho- oh's side when it uses a move in the Sun.
-\bIts other passive then heals the Pokémon on Ho- oh's side when it uses a move in the Sun.
+\bIts other passive then heals the Pokémon on Ho-oh's side when it uses a move in the Sun.
+\bIts other passive then heals the Pokémon on Ho-oh's side when it uses a move in the Sun.
 \bEthan's Trainer Move powers up Lugia's next special move, gives it +1 Accuracy and makes its next move crit.
 \bEthan's Trainer Move powers up Lugia's next special move, gives it +1 Accuracy and makes its next move crit.
 \bLugia has passives which makes its single target attacks hit all opponents as well as restore PP to Ethan's Trainer Move.
@@ -5049,8 +5049,6 @@ Oh dear, looks like you don't have enough Pokémon to battle. Talk to Nurse Joy 
 \rNurse Joy: Good day, \PN! Hope the Duet Challenge is not giving you a tough time!
 \rApologies if you are looking for a heal. This service is not available in the Duet Challenge.
 \rApologies if you are looking for a heal. This service is not available in the Duet Challenge.
-\rNurse Joy: If you wanna get patched up, i am gonna need to charge you $1000000. :D
-\rNurse Joy: If you wanna get patched up, i am gonna need to charge you $1000000. :D
 \rHey! You cant afford my service! Get blacked out and outta here!
 \rHey! You cant afford my service! Get blacked out and outta here!
 \rHmm... what blessings should I use?
@@ -5195,14 +5193,6 @@ Oh dear, looks like you don't have enough Pokémon to battle. Talk to Nurse Joy 
 \rEither these Titans have a ridiculous amount of health and/or defenses, or our damage is being reduced by an insane amount.
 \rWelp. Either way, it sure feels like I'm facing a JRPG boss every time.
 \rWelp. Either way, it sure feels like I'm facing a JRPG boss every time.
-\rHeh. No matter how many times you do this challenge, there are no two identical runs.
-\rHeh. No matter how many times you do this challenge, there are no two identical runs.
-\rWell, ok. Maybe there is, but it's like a 0.000000000000000000000000000000000000001% chance.
-\rWell, ok. Maybe there is, but it's like a 0.000000000000000000000000000000000000001% chance.
-\bLike, seriously. There are so many trainers and their teams might not even be the same each time, even if you face the same trainer.
-\bLike, seriously. There are so many trainers and their teams might not even be the same each time, even if you face the same trainer.
-\rAND it might not even be in the same order or rooms as in the previous run, even if the trainers are the same.
-\rAND it might not even be in the same order or rooms as in the previous run, even if the trainers are the same.
 \bCongrats, you made it through the PRACTICE CHALLENGE!
 \bCongrats, you made it through the PRACTICE CHALLENGE!
 \bDepending on the difficulty selected, here's your reward.
@@ -5251,24 +5241,34 @@ Oh dear, looks like you don't have enough Pokémon to battle. Talk to Nurse Joy 
 \b\v[61] GC Credits have been awarded to you.
 \bCongrats, you made it through the TITAN CHALLENGE!
 \bCongrats, you made it through the TITAN CHALLENGE!
+\rHeh. No matter how many times you do this challenge, there are no two identical runs.
+\rHeh. No matter how many times you do this challenge, there are no two identical runs.
+\rWell, ok. Maybe there is, but it's like a 0.000000000000000000000000000000000000001% chance.
+\rWell, ok. Maybe there is, but it's like a 0.000000000000000000000000000000000000001% chance.
+\bLike, seriously. There are so many trainers and their teams might not even be the same each time, even if you face the same trainer.
+\bLike, seriously. There are so many trainers and their teams might not even be the same each time, even if you face the same trainer.
+\rAND it might not even be in the same order or rooms as in the previous run, even if the trainers are the same.
+\rAND it might not even be in the same order or rooms as in the previous run, even if the trainers are the same.
+\bHow's it going? Bet you're doing great!
+\bHow's it going? Bet you're doing great!
+\bYou will overcome and make your way back here again. Right?
+\bYou will overcome and make your way back here again. Right?
 \bAh, the challenges here are way tougher than expected.
 \bAh, the challenges here are way tougher than expected.
 \bI am kinda bummed about it.
 \bI am kinda bummed about it.
 \bHow about you? Are you up for it?
 \bHow about you? Are you up for it?
-\bHow's it going? Bet you're doing great!
-\bHow's it going? Bet you're doing great!
-\bYou will overcome and make your way back here again. Right?
-\bYou will overcome and make your way back here again. Right?
+\rWow, this is delicious! One more on the go please!
+\rWow, this is delicious! One more on the go please!
 \bHmm. It's so hard to formulate a strategy for each trainer.
 \bHmm. It's so hard to formulate a strategy for each trainer.
 \bThing is, there's no such thing as a "perfect lead". You could lead off with a Ferrothorn and it would do amazing against Marlon, but then it would get one shot from any of Flint's Pokémon.
 \bThing is, there's no such thing as a "perfect lead". You could lead off with a Ferrothorn and it would do amazing against Marlon, but then it would get one shot from any of Flint's Pokémon.
 \bAnd then you'd have to waste items... or even worse, have one less Pokémon for the rest of the battles.
 \bAnd then you'd have to waste items... or even worse, have one less Pokémon for the rest of the battles.
-\rWow, this is delicious! One more on the go please!
-\rWow, this is delicious! One more on the go please!
+\bThis is inhumane. I might call it a day.
+\bThis is inhumane. I might call it a day.
 \rNurse Joy: Good day, \PN! Hope you are taking this chance to grind your Pokemon up to tip-top!
 \rNurse Joy: Good day, \PN! Hope you are taking this chance to grind your Pokemon up to tip-top!
 \r..........hope you are not coming here for a quick heal, yeah?
@@ -5279,22 +5279,24 @@ Oh dear, looks like you don't have enough Pokémon to battle. Talk to Nurse Joy 
 \rDo your very best... alright?
 \rNurse Joy: Great! You go and get those wins, \PN!
 \rNurse Joy: Great! You go and get those wins, \PN!
-\bThis is inhumane. I might call it a day.
-\bThis is inhumane. I might call it a day.
-\bI was fired from my job last month.
-\bI was fired from my job last month.
-\bNow I have nothing better to do than grind this. My longest win streak is 70... healing is a lot less frequent the higher you go.
-\bNow I have nothing better to do than grind this. My longest win streak is 70... healing is a lot less frequent the higher you go.
+\bThis curry dish is just like my challenges in the Club.
+\bThis curry dish is just like my challenges in the Club.
+\bKICKIN' my ass... Sobs.
+\bKICKIN' my ass... Sobs.
 \bHi, this is the entrance for the GAUNTLET CHALLENGE. Your highest win count is \v[93].
 \bHi, this is the entrance for the GAUNTLET CHALLENGE.  Your highest win count is \v[93].
 \bWould you like to enter?
 \bWould you like to enter?
-\bThis curry dish is just like my challenges in the Club.
-\bThis curry dish is just like my challenges in the Club.
-\bKICKIN' my ass... Sobs.
-\bKICKIN' my ass... Sobs.
-\bBwahahahaha. I... am having shivers on this floor.
-\bBwahahahaha. I... am having shivers on this floor.
+\bI was fired from my job last month.
+\bI was fired from my job last month.
+\bNow I have nothing better to do than grind this. My longest win streak is 70... healing is a lot less frequent the higher you go.
+\bNow I have nothing better to do than grind this. My longest win streak is 70... healing is a lot less frequent the higher you go.
+\bHey \PN, I see you've decided to take on the Practice Challenge. Let me explain how it works.
+\bHey \PN, I see you've decided to take on the Practice Challenge. Let me explain how it works.
+\bThe Practice Challenge is essentially an easier version of the Club Challenge so that you can level up your Pokémon in preparation for it. In other words, we designed this challenge for grinding.
+\bThe Practice Challenge is essentially an easier version of the Club Challenge so that you can level up your Pokémon in preparation for it. In other words, we designed this challenge for grinding.
+\bHey \PN, I see you've decided to take on the Practice Challnge. Want some tips?
+\bHey \PN, I see you've decided to take on the Practice Challnge. Want some tips?
 PLEASE INSERT YOUR GC PAD TO ACCESS THE REWARD MENU...
 PLEASE INSERT YOUR GC PAD TO ACCESS THE REWARD MENU...
 WELCOME [\PN]! YOU HAVE \v[80] CREDITS IN YOUR ACCOUNT. PLEASE CHOOSE YOUR REWARD TO REDEEM.
@@ -5325,18 +5327,8 @@ LOUNGE BGM PACK DOWNLOADED INTO GRANDEUR PAD! THANK YOU!
 LOUNGE BGM PACK DOWNLOADED INTO GRANDEUR PAD! THANK YOU!
 \ch[98,-1,1 Credit,2 Credits,3 Credits,5 Credits,8 Credits,10 Credits ]
 \ch[98,-1,1 Credit,2 Credits,3 Credits,5 Credits,8 Credits,10 Credits ]
-\bHey \PN, I see you've decided to take on the Practice Challenge. Let me explain how it works.
-\bHey \PN, I see you've decided to take on the Practice Challenge. Let me explain how it works.
-\bThe Practice Challenge is essentially an easier version of the Club Challenge so that you can level up your Pokémon in preparation for it. In other words, we designed this challenge for grinding.
-\bThe Practice Challenge is essentially an easier version of the Club Challenge so that you can level up your Pokémon in preparation for it. In other words, we designed this challenge for grinding.
-\bHey \PN, I see you've decided to take on the Practice Challnge. Want some tips?
-\bHey \PN, I see you've decided to take on the Practice Challnge. Want some tips?
-\bSorry, you need at least 3 Pokémon that are able to battle for the Sync challenge.
-\bSorry, you need at least 3 Pokémon that are able to battle for the Sync challenge.
-\bHi, this is the entrance for the SYNC CHALLENGE. Would you like to enter?
-\bHi, this is the entrance for the SYNC CHALLENGE. Would you like to enter?
-\bPlease do not disturb me. I need to formulate a strategy for the challenges.
-\bPlease do not disturb me. I need to formulate a strategy for the challenges.
+\bBwahahahaha. I... am having shivers on this floor.
+\bBwahahahaha. I... am having shivers on this floor.
 PLEASE INSERT YOUR GC PAD TO ACCESS YOUR GRANDEUR RECORDS...
 PLEASE INSERT YOUR GC PAD TO ACCESS YOUR GRANDEUR RECORDS...
 WHAT RECORDS WOULD YOU LIKE TO CHECK? \ch[98,-1,Practice,Club]
@@ -5353,12 +5345,18 @@ Your Duet Records is empty.
 Your Duet Records is empty.
 Your Mayhem Records is empty.
 Your Mayhem Records is empty.
-\rNurse Joy: Good day, \PN! Hope you will have a good time in Mayhem Challenge!
-\rNurse Joy: Good day, \PN! Hope you will have a good time in Mayhem Challenge!
+\bPlease do not disturb me. I need to formulate a strategy for the challenges.
+\bPlease do not disturb me. I need to formulate a strategy for the challenges.
+\bSorry, you need at least 3 Pokémon that are able to battle for the Sync challenge.
+\bSorry, you need at least 3 Pokémon that are able to battle for the Sync challenge.
+\bHi, this is the entrance for the SYNC CHALLENGE. Would you like to enter?
+\bHi, this is the entrance for the SYNC CHALLENGE. Would you like to enter?
 \rI heard there are many more challengers from around the world have here.
 \rI heard there are many more challengers from around the world have here.
 \rThis will allow me to know where I stand in my journey to the top!
 \rThis will allow me to know where I stand in my journey to the top!
+\rNurse Joy: Good day, \PN! Hope you will have a good time in Mayhem Challenge!
+\rNurse Joy: Good day, \PN! Hope you will have a good time in Mayhem Challenge!
 Yes
 Yes
 No
@@ -35350,22 +35348,24 @@ Safari Zone\nUnova Edition
 Safari Zone\nKalos Edition
 Safari Zone\nKalos Edition
 [Map884]
+\bDragonite
+\bDragonite
 \rGorebyss is better.
 \rGorebyss is better.
 \rSee what I mean?
 \rSee what I mean?
-\bDragonite
-\bDragonite
 \bWe're so close.
 \bWe're so close.
 \bThe sea needs to disappear.
 \bThe sea needs to disappear.
+\bGyarados
+\bGyarados
 \bHuntail are better.
 \bHuntail are better.
 \bI see your point.
 \bI see your point.
-\bGyarados
-\bGyarados
+\bBeat it.
+\bBeat it.
 \bWhat? It's not easy navigating these waters. I can head back but I'll need time to figure out the path ahead.
 \bWhat? It's not easy navigating these waters. I can head back but I'll need time to figure out the path ahead.
 \bWhatever. Gives me time to think.
@@ -35374,44 +35374,42 @@ Safari Zone\nKalos Edition
 \bI figured out the way forward. Where are we going?
 \bWell fine. I could use a break.
 \bWell fine. I could use a break.
-\bBeat it.
-\bBeat it.
 \bTime to train.
 \bTime to train.
 \bNever stop building muscle.
 \bNever stop building muscle.
-You are about to enter a battle with a legendary that will be unobtainable until the post game if it is not caught here. Save?
-You are about to enter a battle with a legendary that will be unobtainable until the post game if it is not caught here. Save?
 \bDon't get in our way.
 \bDon't get in our way.
+You are about to enter a battle with a legendary that will be unobtainable until the post game if it is not caught here. Save?
+You are about to enter a battle with a legendary that will be unobtainable until the post game if it is not caught here. Save?
 \bDon't ruin this.
 \bDon't ruin this.
 \bThe land needs to disappear.
 \bThe land needs to disappear.
+\bTabitha: You're too late. Groudon is awake and shrinking the sea. Boss Maxie has done his job. Now it's my job to stop you.
+\bTabitha: You're too late. Groudon is awake and shrinking the sea. Boss Maxie has done his job. Now it's my job to stop you.
+\bTabitha: This can't be over. Surely Boss Maxie will do something.
+\bTabitha: This can't be over. Surely Boss Maxie will do something.
 \bLance: You've done it. The Pokémon won't be causing trouble like that again anytime soon.
 \bLance: You've done it. The Pokémon won't be causing trouble like that again anytime soon.
 \bAs for Team Aqua and Magma, I think that's the last we'll see of them. With their plans ruined they should be finished.
 \bAs for Team Aqua and Magma, I think that's the last we'll see of them. With their plans ruined they should be finished.
-\bTabitha: You're too late. Groudon is awake and shrinking the sea. Boss Maxie has done his job. Now it's my job to stop you.
-\bTabitha: You're too late. Groudon is awake and shrinking the sea. Boss Maxie has done his job. Now it's my job to stop you.
-\bTabitha: This can't be over. Surly Boss Maxie will do something.
-\bTabitha: This can't be over. Surly Boss Maxie will do something.
-\bThe sea is everything.
-\bThe sea is everything.
 \bLance: I'll take down Team Aqua.
 \bLance: I'll take down Team Aqua.
+\bThe sea is everything.
+\bThe sea is everything.
+\rShelly: You're too late. Kyogre is awake and flooding the land. Boss Archie has done his job. Now it's my job to stop you.
+\rShelly: You're too late. Kyogre is awake and flooding the land. Boss Archie has done his job. Now it's my job to stop you.
+\rShelly: This can't be over. Surely Boss Archie will do something.
+\rShelly: This can't be over. Surely Boss Archie will do something.
 \bLance: \PN, perfect timing. The last time we met we were working together to take down Team Rocket. Well this time there are two teams.
 \bLance: \PN, perfect timing. The last time we met we were working together to take down Team Rocket.  Well this time there are two teams.
 \bI can take on one by myself. I'm going to trust you to handle the other. Do you want Team Magma or Aqua?
 \bI can take on one by myself. I'm going to trust you to handle the other. Do you want Team Magma or Aqua?
-\rShelly: You're too late. Kyogre is awake and flooding the land. Boss Archie has done his job. Now it's my job to stop you.
-\rShelly: You're too late. Kyogre is awake and flooding the land. Boss Archie has done his job. Now it's my job to stop you.
-\rShelly: This can't be over. Surely Boss Archie will do something.
-\rShelly: This can't be over. Surely Boss Archie will do something.
-\bStay out of the way.
-\bStay out of the way.
 \bLance: I'll take down Team Magma.
 \bLance: I'll take down Team Magma.
+\bStay out of the way.
+\bStay out of the way.
 Lilycove
 Lilycove
 Cancel
@@ -66364,8 +66362,8 @@ A thick and tough scale. Dragon-type Pokémon may be holding this item when caug
 A transparent device filled with all sorts of data. It was produced by Silph Co.
 A transparent device filled with all sorts of data. It was produced by Silph Co.
 205
-A transparent device overflowing with dubious data.  Its producer is unknown.
-A transparent device overflowing with dubious data.  Its producer is unknown.
+A transparent device overflowing with dubious data. Its producer is unknown.
+A transparent device overflowing with dubious data. Its producer is unknown.
 206
 A protective item of some sort. It is extremely stiff and heavy. It is loved by a certain Pokémon.
 A protective item of some sort. It is extremely stiff and heavy. It is loved by a certain Pokémon.

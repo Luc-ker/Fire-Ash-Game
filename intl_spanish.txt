@@ -109,10 +109,12 @@ Based on performance, your rank is now 8. Thank you for competing.
 Según tu rendimiento, ahora tu rango es 8. Gracias por participar.
 You have obtained 5 Keys. You may escape the Mayhem.
 Has obtenido 5 Llaves. Ya puedes escapar del Caos.
-\rHi, would you like to initiate a Wonder Trade? It will cost you 5000 per trade.
-\rHola, ¿te gustaría iniciar un Intercambio Prodigioso? Te costará 5000 por intercambio.
-\rGreat, let's begin!
-\rPerfecto, ¡empecemos!
+\G\rHi, would you like to initiate a Wonder Trade? It will cost you $5,000 per trade.
+\G\rHola, ¿te gustaría iniciar un Intercambio Prodigioso? Te costará $5,000 por intercambio.
+Unlucky! You have lost your title of World Champion.
+Unlucky! You have lost your title of World Champion.
+Unlucky! Better luck next time.
+Unlucky! Better luck next time.
 Evaluate Pokédex
 Evaluar Pokédex
 Quit
@@ -1643,10 +1645,6 @@ No
 No
 [Map32]
 [Map33]
-Rotom Phone: Incoming call from Goh:
-Rotom Phone: Llamada entrante de Goh:
-\bGoh: Hey \PN. Could you meet me at Cerise Park? Thanks.
-\bGoh: Eh, \PN. ¿Podrías reunirte conmigo en el Parque Cerezo? Gracias.
 \bMr. Mime
 \bMr. Mime
 A Mr. Mime is in the way. Would you like to take it with you?
@@ -1667,8 +1665,8 @@ La puerta está cerrada.
 \bEl Profesor Oak centra su investigación en las relaciones entre humanos y Pokémon.
 \bPsst. I've got a sweet deal for you, Orange League Champ.
 \bPsst. Tengo una oferta irresistible para ti, campeón de la Liga Naranja.
-\bFor 50 per piece, these candies will give your Pokémon 10 levels each, trust me!
-\bPor 50 cada uno, estos caramelos subirán 10 niveles a tus Pokémon, ¡créeme!
+\bFor $50 per piece, these candies will give your Pokémon 10 levels each, trust me!
+\bPor $50 cada uno, estos caramelos subirán 10 niveles a tus Pokémon, ¡créeme!
 \bTalk to me again if you'd like some, hehe.
 \bHabla conmigo otra vez si quieres algunos, jeje.
 ...
@@ -1702,7 +1700,7 @@ Casa de Gary
 \bIt's good to have a grandfather in the business, isn't it.\nCatch you later, \PN.
 \bEstá bien tener a tu abuelo metido en esto, ¿verdad?\nNos vemos, \PN.
 \bGary: I heard you beat the Orange League and did something for my grandfather while I was gone.
- \bGary: He oído que venciste en la Liga Naranja e hiciste algo por mi abuelo mientras yo no estaba.
+\bGary: He oído que venciste en la Liga Naranja e hiciste algo por mi abuelo mientras yo no estaba.
 \bI guess you're tough enough to have a battle with me.
 \bSupongo que eres lo bastante fuerte como para combatir conmigo.
 \bGary: Not bad, \PN, though you still have a long way to go.
@@ -2262,10 +2260,6 @@ Rotom!!
 \bOak: \PN, llegas tarde. Ya se han llevado todos los Pokémon iniciales. ...Bueno, queda uno, pero es un poco temerario.
 \bOak: It seems Pikachu doesn't like to stay in its Poké Ball.
 \bOak: Parece que a Pikachu no le gusta quedarse dentro de su Poké Ball.
-\bOak: Charmander, an excellent choice!
-\bOak: Charmander, ¡una elección excelente!
-\bOak: Squirtle, an excellent choice!
-\bOak: Squirtle, ¡una elección excelente!
 \bDon't forget to take your Pokédex before you leave.
 \bNo olvides coger tu Pokédex antes de irte.
 <<[>>SYSTEM ACTIVATING........<<]>>
@@ -2274,51 +2268,51 @@ Rotom!!
 <<[>>¡PELIGRO! ¡PELIGRO!<<]>>
 Teleport?\ch[1,1,Red,Blue,Green,Yellow,Gold,Silver, Crystal,Ruby,Sapphire,Emerald,Diamond,Pearl,Platinum, Black,White,Blake,Whitley,X,Y,Sun,Moon,Henry,Casey,No]
 ¿Teletransportarse?\ch[1,1,Red,Blue,Green,Yellow,Gold,Silver, Crystal,Ruby,Sapphire,Emerald,Diamond,Pearl,Platinum, Black,White,Blake,Whitley,X,Y,Sun,Moon,Henry,Casey,No]
-This place...appears to be Pallet Town.
+This place... appears to be Pallet Town.
 Este lugar... parece ser Pueblo Paleta.
-This place...appears to be the Viridian Gym.
+This place... appears to be the Viridian Gym.
 Este lugar... parece ser el Gimnasio de Ciudad Verde.
-This place...appears to be the Indigo Plateau.
+This place... appears to be the Indigo Plateau.
 Este lugar... parece ser la Meseta Añil.
-This place...appears to be Viridian Forest.
+This place... appears to be Viridian Forest.
 Este lugar... parece ser el Bosque Verde.
-This place...appears to be New Bark Town.
+This place... appears to be New Bark Town.
 Este lugar... parece ser Pueblo Primavera.
-This place...appears to be Viridian City.
+This place... appears to be Viridian City.
 Este lugar... parece ser Ciudad Verde.
-This place...appears to be Ecruteak City.
+This place... appears to be Ecruteak City.
 Este lugar... parece ser Ciudad Iris.
-This place...appears to be Slateport City.
+This place... appears to be Slateport City.
 Este lugar... parece ser Ciudad Portual.
-This place...appears to be Littleroot Town.
+This place... appears to be Littleroot Town.
 Este lugar... parece ser Pueblo Littleroot.
-This place...appears to be the Battle Tower.
+This place... appears to be the Battle Tower.
 Este lugar... parece ser la Torre Batalla.
-This place...appears to be Iron Island.
+This place... appears to be Iron Island.
 Este lugar... parece ser Isla Hierro.
-This place...appears to be Pastoria City.
+This place... appears to be Pastoria City.
 Este lugar... parece ser Ciudad Pradera.
-This place...appears to be Mt. Coronet.
+This place... appears to be Mt. Coronet.
 Este lugar... parece ser el Monte Corona.
-This place...appears to be the Unova Pokémon League.
+This place... appears to be the Unova Pokémon League.
 Este lugar... parece ser la Liga Pokémon de Teselia.
-This place...appears to be Nimbasa City.
+This place... appears to be Nimbasa City.
 Este lugar... parece ser Ciudad Mayólica.
-This place...appears to be Virbank City.
+This place... appears to be Virbank City.
 Este lugar... parece ser Ciudad Hormigón.
-This place...appears to be Aspertia City.
+This place... appears to be Aspertia City.
 Este lugar... parece ser Ciudad Engobe.
-This place...appears to be Geosenge Town.
+This place... appears to be Geosenge Town.
 Este lugar... parece ser Pueblo Petroglifo.
-This place...appears to be Shalour City.
+This place... appears to be Shalour City.
 Este lugar... parece ser Ciudad Yantra.
-This place...appears to be Iki Town.
+This place... appears to be Iki Town.
 Este lugar... parece ser Pueblo Iki.
-This place...appears to be Aether Paradise.
+This place... appears to be Aether Paradise.
 Este lugar... parece ser el Paraíso Æther.
-This place...appears to be Tower Summit.
+This place... appears to be Tower Summit.
 Este lugar... parece ser la Cima de la Torre.
-This place...appears to be Slumbering Weald.
+This place... appears to be Slumbering Weald.
 Este lugar... parece ser el Bosque Oniria.
 \bOak: I'm not sure what else there is for you to do, \PN. I would say you've made huge strides to becoming a Pokémon Master.
 \bOak: No estoy seguro de qué más te queda por hacer, \PN. Yo diría que has dado pasos de gigante para convertirte en Maestro Pokémon.
@@ -3516,10 +3510,6 @@ No
 \b¡Espera un momento! Aún ni siquiera has vencido a Brock.
 \rBesides being a Gym Leader, Brock also takes care of his nine younger siblings.
 \rAdemás de ser Líder de Gimnasio, Brock también cuida de sus nueve hermanos pequeños.
-\bThis path is currently under construction.
-\bEste camino está actualmente en obras.
-\bThis path leads to the Battle Pyramid. Only Trainers who have beat the six other Frontiers may go here.
-\bEste camino lleva a la Pirámide Batalla. Solo pueden pasar por aquí los Entrenadores que hayan vencido en los otros seis recintos del Frente.
 Brock's house
 Casa de Brock
 Pewter Museum of Science
@@ -3646,7 +3636,7 @@ No
 \bCuando Jigglypuff canta, a los Pokémon les entra sueño...
 \bSnore...
 \bRonquido...
-\bJigglypuff:Jig jiggly puff!
+\bJigglypuff: Jig jiggly puff!
 \bJigglypuff: ¡Jig jiggly puff!
 \rHello, and welcome to the Pokémon Center.
 \rHola, y bienvenido al Centro Pokémon.
@@ -3812,8 +3802,6 @@ Mt. Moon\nEntrada al túnel
 \rYou can avoid battles by not letting Trainers see you.
 \rPuedes evitar combates si no dejas que los Entrenadores te vean.
 [Map88]
-\rThis path is currently under construction.
-\rEste camino está actualmente en obras.
 Mt. Moon - Cerulean City
 Monte Moon - Ciudad Celeste
 \rThis area is currently under construction.
@@ -4278,8 +4266,8 @@ Parece que Gengar confía en ti. ¿Te gustaría llevártelo contigo?
 \bMeowth: No tenéis ninguna oportunidad.
 \bJames: Don't even try and resist us.
 \bJames: Ni se os ocurra intentar resistiros.
-\bWobbuffet: Wobbuffet!
-\bWobbuffet: ¡Wobbuffet!
+\bWobbuffet!
+\b¡Wobbuffet!
 \bFarfetch'd
 \bFarfetch'd
 \bCerise: So you and Goh found the rare Pokémon, Lugia. That's quite the achomplishment.
@@ -4792,7 +4780,7 @@ Puerto Carmín
 \bSoy Goh. Mi sueño es capturar a Mew. ¿Cómo te llamas?
 \b\PN. It's nice to meet you, \PN.
 \b\PN. Encantado de conocerte, \PN.
-\bThat was incredible. But...I should probably get back to the lab.
+\bThat was incredible. But... I should probably get back to the lab.
 \bHa sido increíble. Pero... probablemente debería volver al laboratorio.
 \bOh, that's where you're going too? Let's go together then.
 \bOh, ¿tú también vas allí? Entonces vayamos juntos.
@@ -4804,8 +4792,8 @@ Would you like to take Grookey with you?
 \bJames: Estamos ganando muchísimo dinero con estos Squirtle.
 \bMeowth: Not again. Let's get out of here.
 \bMeowth: Otra vez no. Vámonos de aquí.
-\bWobbuffet
-\bWobbuffet
+\bWobbuffet!
+\b¡Wobbuffet!
 Vermilion City Pokémon Gym Leader: \nLt. Surge
 Líder del Gimnasio Pokémon de Ciudad Carmín: \nTeniente Surge
 The Lightning American!
@@ -4894,8 +4882,6 @@ Ciudad Carmín\nEl puerto de los atardeceres exquisitos
 \bJames: ¡Rendíos ahora o preparaos para luchar!
 \bMeowth: Meowth! That's right!
 \bMeowth: ¡Meowth! ¡Así es!
-\bWobbuffet!
-\b¡Wobbuffet!
 \bPrepare to be amazed.
 \bPrepárate para asombrarte.
 \bI bet you were shocked from excitement.
@@ -5464,6 +5450,8 @@ Todo fue suerte.
 \bHagámoslo lo mejor posible, Pikachu.
 \bI love this time of year.
 \bMe encanta esta época del año.
+\bPikachu!
+\b¡Pikachu!
 \rMy grandson was around here somewhere. Have you seen him?
 \rMi nieto estaba por aquí en alguna parte. ¿Lo has visto?
 \bWhat?
@@ -5566,8 +5554,6 @@ No
 \bLárgate de aquí. Estoy intentando capturar algo.
 \bShoot, almost caught it.
 \bRayos, casi lo capturo.
-\bThe Power Plant is not avaliable to the public.
-\bLa Central Energía no está abierta al público.
 \rIf you look out there you can see it is the Butterfree mating season.
 \rSi miras allí fuera, verás que es la época de apareamiento de Butterfree.
 \rIf you would like, I can release your Butterfree into the wild for you.
@@ -5652,8 +5638,6 @@ No! How?
 \bNot many people shop here anymore. It's a real blow to the community.
 \bYa no compra aquí mucha gente. Es un duro golpe para la comunidad.
 [Map130]
-\bThis path is currently under construction.
-\bEste camino está actualmente en obras.
 \bMurkrow
 \bMurkrow
 Fighting Dojo
@@ -5706,6 +5690,8 @@ Edificio de Oficinas de Silph S.A.
 \rOjalá Sabrina mejore.
 \rSabrina's mood has improved a lot.
 \rEl estado de ánimo de Sabrina ha mejorado mucho.
+\rThis path is currently under construction.
+\rEste camino está actualmente en obras.
 \bDown this path is the Battle Arena.
 \bPor este camino se llega a la Arena Batalla.
 \bSilph Co. makes all kinds of neat stuff.
@@ -6105,6 +6091,8 @@ No
 \bEsto no debería ser difícil para ti. ¿De acuerdo?
 \bYou did it. You defeated the BIG BAD. I'm truly proud of you. *sigh*
 \bLo lograste. Derrotaste al GRAN JEFAZO. Estoy realmente orgulloso de ti. *suspiro*
+\bHere's your team in case you need a screenshot for proof of your beating me.
+\bHere's your team in case you need a screenshot for proof of your beating me.
 \bThis is really finally all over for me. Let me bring you back. And I will go back to my spot.
 \bAhora sí que todo ha terminado para mí. Deja que te devuelva. Y yo volveré a mi lugar.
 \bAnd goodbye.
@@ -6317,7 +6305,7 @@ No
 \bBuena suerte, la vas a necesitar.
 \bAnd don't worry if you lose, you'll still get GC Credits for trying! That is, if you don't hit F12 because you're a sore loser or a tryhard.
 \bY no te preocupes si pierdes, ¡seguirás recibiendo Créditos GC por intentarlo! Eso sí, siempre que no pulses F12 porque seas mal perdedor o demasiado tryhard.
-\bYou want some general tips? Hmm. Best tip I can give here is to expect the unexpected. They don't play by the meta of the main series game, they play by PoMas's meta.
+\bYou want some general tips? Hmm. Best tip I can give here is to expect the unexpected. They don't play by the meta of the main series games, they play by PoMas's meta.
 \b¿Quieres algunos consejos generales? Hmm. El mejor consejo que puedo darte aquí es que esperes lo inesperado. No juegan con el meta de la saga principal, juegan con el meta de PoMas.
 \bFor example, they'll buff their stats up by a lot more than they probably should, invent new mechanics, ignore Protect and heal more than they should, just to name a few things.
 \bPor ejemplo, se subirán las estadísticas mucho más de lo que deberían, inventarán mecánicas nuevas, ignorarán Protección y se curarán más de la cuenta, por decir solo algunas cosas.
@@ -6421,7 +6409,7 @@ Habilidad pasiva: básicamente una habilidad extra, pero no puede ser ignorada p
 \bEl Movimiento de Entrenador de Morty da +1 Defensa, Defensa Especial y ratio de crítico a su lado, además de colocar Viento Afín.
 \bOne of Ho-oh's passives gives additional stat boosts to its team if it successfully uses a status move the first time its used in battle.
 \bUna de las pasivas de Ho-Oh da aumentos extra de estadísticas a su equipo si usa con éxito un movimiento de estado la primera vez que lo usa en combate.
-\bIts other passive then heals the Pokémon on Ho- oh's side when it uses a move in the Sun.
+\bIts other passive then heals the Pokémon on Ho-oh's side when it uses a move in the Sun.
 \bSu otra pasiva cura a los Pokémon del lado de Ho-Oh cuando usa un movimiento bajo el sol.
 \bEthan's Trainer Move powers up Lugia's next special move, gives it +1 Accuracy and makes its next move crit.
 \bEl Movimiento de Entrenador de Ethan potencia el siguiente movimiento especial de Lugia, le da +1 Precisión y hace que su siguiente movimiento sea crítico.
@@ -7033,8 +7021,8 @@ WELCOME [\PN]! PLEASE CHOOSE YOUR BGM.
 ¡BIENVENIDO [\PN]! POR FAVOR, ELIGE TU MÚSICA.
 \ch[77,-1,Default Beats]
 \ch[77,-1,Ritmos predeterminados]
-\ch[77,,Default Beats,Spring Violin,Summer Flute,Autumn Guitar,Winter Harmonica,Night Piano]
-\ch[77,,Ritmos predeterminados,Violín primaveral,Flauta veraniega,Guitarra otoñal,Armónica invernal,Piano nocturno]
+\ch[77,-1,Default Beats,Spring Violin,Summer Flute,Autumn Guitar,Winter Harmonica,Night Piano]
+\ch[77,-1,Ritmos predeterminados,Violín primaveral,Flauta veraniega,Guitarra otoñal,Armónica invernal,Piano nocturno]
 \rNurse Joi: This is the Backstage, a place for you to prep up yourself.
 \rEnfermera Joi: Esto es el Backstage, un lugar para prepararte.
 \rHave a break. Grab a cuppa joe. Take a quickie in the loo. Go for it!
@@ -7117,7 +7105,7 @@ Presentador: ¿Vas a retirarte ahora? ¿Seguro?
 \rLo siento si buscabas curación. Este servicio no está disponible en el Desafío Club.
 \rNurse Joy: Good day, \PN. Your Pokemon looks really roughed up.
 \rEnfermera Joy: Buenos días, \PN. Tus Pokémon parecen estar bastante maltrechos.
-\rNurse Joy: If you wanna get patched up, i am gonna need to charge you $1000000. :D
+\rNurse Joy: If you wanna get patched up, I am gonna need to charge you $1000000. :D
 \rEnfermera Joy: Si quieres que te los arregle, voy a tener que cobrarte $1000000. :D
 \rHehe, desperate yea? Alrighty!
 \rJeje, ¿desesperado, eh? ¡Muy bien!
@@ -7173,6 +7161,8 @@ Presentador: ¿Vas a retirarte ahora? ¿Seguro?
 \b¡Déjame enseñarte a qué me refiero!
 \bNot too bad, maybe you do have some skills after all.
 \bNada mal. Quizá sí tengas algo de talento, después de todo.
+\bHere's your team in case you need a screenshot for proof of your beating me.
+\bHere's your team in case you need a screenshot for proof of your beating me.
 \bNow scram and make sure I don't catch you sneaking around here again!
 \bAhora lárgate y procura que no vuelva a pillarte merodeando por aquí.
 \bBut maybe leave a resume on your way out. We might need someone of your talent in the future.
@@ -7435,10 +7425,6 @@ Vaya, parece que no tienes suficientes Pokémon para combatir. Habla con la Enfe
 \r¡Ya está todo perfecto! Sal ahí fuera y da lo mejor de ti, ¿vale?
 \rHehe, desperate yea? I could heal you up with the unit behind me, but it is still not ready yet.
 \rJeje, ¿desesperado, eh? Podría curarte con la unidad que tengo detrás, pero todavía no está lista.
-YOU HAVE \v[80] CREDITS IN YOUR ACCOUNT. PLEASE SELECT AN OPTION.\ch[98,-1,View active buffs,Other options?,Close menu]
-TIENES \v[80] CRÉDITOS EN TU CUENTA. POR FAVOR, SELECCIONA UNA OPCIÓN.\ch[98,-1,Ver mejoras activas,¿Otras opciones?,Cerrar menú]
-The other options have been grayed out. Maybe they can only be accessed before starting a challenge?
-Las otras opciones aparecen desactivadas. ¿Quizá solo puedan usarse antes de empezar un desafío?
 \rSheeeeeeeesh.
 \rUffffffffff.
 \rEither these Titans have a ridiculous amount of health and/or defenses, or our damage is being reduced by an insane amount.
@@ -7603,14 +7589,12 @@ Your Duet Records is empty.
 Tus registros de Dúo están vacíos.
 Your Mayhem Records is empty.
 Tus registros de Mayhem están vacíos.
-\rNurse Joy: Good day, \PN! Hope you will have a good time in Mayhem Challenge!
-\rEnfermera Joy: ¡Buenos días, \PN! ¡Espero que lo pases bien en el Desafío Mayhem!
-\rNurse Joy: If you wanna get patched up, I am gonna need to charge you $1000000. :D
-\rEnfermera Joy: Si quieres que te los arregle, voy a tener que cobrarte $1000000. :D
 \rI heard there are many more challengers from around the world have here.
 \rHe oído que aquí han llegado muchísimos más desafiantes de todo el mundo.
 \rThis will allow me to know where I stand in my journey to the top!
 \r¡Eso me permitirá saber en qué punto estoy en mi camino hacia la cima!
+\rNurse Joy: Good day, \PN! Hope you will have a good time in Mayhem Challenge!
+\rEnfermera Joy: ¡Buenos días, \PN! ¡Espero que lo pases bien en el Desafío Mayhem!
 Yes
 Sí
 No
@@ -8085,7 +8069,7 @@ How could you?
 \rPuede que Erika sea callada, pero por aquí es muy famosa.
 \bErika uses Grass type Pokémon. They are weak against the Bug, Fire, Poison, Flying, and Ice types.
 \bErika usa Pokémon de tipo Planta. Son débiles frente a los tipos Bicho, Fuego, Veneno, Volador y Hielo.
-\bThey are strong against Water, Ground, and Rock. Electirc, Grass, Ground, and Water moves also don't do much damage.
+\bThey are strong against Water, Ground, and Rock. Electric, Grass, Ground, and Water moves also don't do much damage.
 \bSon fuertes contra los tipos Agua, Tierra y Roca. Los movimientos de tipo Eléctrico, Planta, Tierra y Agua tampoco les hacen mucho daño.
 \rYou looked at me!
 \r¡Me has mirado!
@@ -9058,8 +9042,8 @@ No
 [Map180]
 Safari Zone\nKalos Edition
 Zona Safari\nEdición Kalos
-\bWe are currently working on this area. Please come back later.
-\bAhora mismo estamos trabajando en esta zona. Por favor, vuelve más tarde.
+\rWe are currently working on this area. Please come back later.
+\rAhora mismo estamos trabajando en esta zona. Por favor, vuelve más tarde.
 Safari Zone\nAlola Edition
 Zona Safari\nEdición Alola
 Safari Zone\nKanto Edition
@@ -9619,8 +9603,6 @@ No way!
 \rNecesito algo de ayuda. Sígueme la corriente.
 \rThank you.
 \rGracias.
-\rThis path is currently under construction.
-\rEste camino está actualmente en obras.
 \bYou think you're ready to battle this expert Water Trainer?
 \b¿Crees que estás listo para combatir contra esta experta Entrenadora de tipo Agua?
 Maybe I should have diversified.
@@ -9700,6 +9682,8 @@ No
 [Map196]
 \rThe Kanto Grand Festival is going to be held here. Come back later when we are set up.
 \rAquí se celebrará el Gran Festival de Kanto. Vuelve más tarde, cuando ya lo tengamos todo preparado.
+\rThe Kanto Grand Festival has ended. Come back next year.
+\rThe Kanto Grand Festival has ended. Come back next year.
 \bButterfree, this is not the time! Calm down.
 \b¡Butterfree, ahora no es el momento! Cálmate.
 \bI calmed Butterfree down. Just in time for the Grand Festival too.
@@ -9740,8 +9724,8 @@ No
 \rEsa tienda me parece sospechosa.\n¿Qué opinas?
 \rThat shop looks... so empty to me. \nWhat do you think?
 \rEsa tienda me parece... demasiado vacía. \n¿Qué opinas?
-\bThe Indigo League is done. Come back next year.
-\bLa Liga Índigo ya ha terminado. Vuelve el año que viene.
+\rThe Indigo League is done. Come back next year.
+\rLa Liga Índigo ya ha terminado. Vuelve el año que viene.
 \rAll these items are good, but they cost so much...
 \rTodos estos objetos están bien, pero cuestan muchísimo...
 \rFree Free
@@ -11194,8 +11178,8 @@ La puerta está cerrada...
 \rCreo que Lucario quiere combatir contigo. ¿Aceptarías nuestro desafío?
 \rKorrina: Oh! I have been defeated! Alack, alay! Lady Korrina gave a terrible display.
 \rKorrina: ¡Oh! ¡He sido derrotada! ¡Ay, ay! Lady Korrina ha dado un espectáculo terrible.
-\rWhat an explosive display of strength, far exceeding mine.
-\rQué despliegue de fuerza tan explosivo, muy por encima del mío.
+\rWhat an explosive display of strength, far exceeding mine!
+\r¡Qué despliegue de fuerza tan explosivo, muy por encima del mío!
 \bRamos: Ho ho! I may not look it, but I'm the best green fingers yer could meet. If yeh want to know about plants, I'm yer man.
 \bRamos: ¡Jo, jo! Puede que no lo parezca, pero tengo las mejores manos verdes que podrías encontrar. Si quieres saber de plantas, yo soy tu hombre.
 \bSo what'd yer think, whippersnapper? Did yeh enjoy the greenery along your path to being a Champion?
@@ -11286,9 +11270,9 @@ La puerta está cerrada...
 \rDrácena: ¡Ay, tú! ¡Eres demasiado! ¡Tú y tus Pokémon sois sencillamente encantadores!
 \rWith your Pokémon, I'm sure you can beat every last one of us.
 \rCon tus Pokémon, estoy segura de que puedes derrotarnos a todos y cada uno de nosotros.
-\rDiantha: Welcome trainer. Since I’m an actress, sometimes people will talk to me because they’re fans of mine!
+\rDiantha: Welcome trainer. Since I'm an actress, sometimes people will talk to me because they're fans of mine!
 \rDianta: Bienvenido, Entrenador. Como soy actriz, a veces la gente se acerca a hablarme porque son fans míos.
-\rOften, they’ll say that watching me act gave them courage or cheered them up! But I also get a lot of energy from my fans when I meet them!
+\rOften, they'll say that watching me act gave them courage or cheered them up! But I also get a lot of energy from my fans when I meet them!
 \rA menudo dicen que verme actuar les dio valor o los animó. ¡Pero yo también recibo muchísima energía de mis fans cuando los conozco!
 \rYou know, I'd really love to learn more about how a strong Trainer like you raises your Pokémon, brimming with hope for the future.
 \r¿Sabes? Me encantaría aprender más sobre cómo un Entrenador fuerte como tú cría a sus Pokémon, llenos de esperanza por el futuro.
@@ -11332,9 +11316,9 @@ La puerta está cerrada...
 \rEres especial. Siento que la amistad que tenemos con nuestros Pokémon nos conecta.
 \rWoohoo! Can't wait to see what we can do! Eeheehee, we're going to get started!
 \r¡Woohoo! ¡No puedo esperar a ver de qué somos capaces! Ejeje, ¡vamos a empezar!
-\rSerena: Everyone has their own good points. That’s true of people and Pokémon alike!
+\rSerena: Everyone has their own good points. That's true of people and Pokémon alike!
 \rSerena: Todo el mundo tiene sus puntos fuertes. ¡Y eso es cierto tanto para las personas como para los Pokémon!
-\rI’ve definitely noticed what your good points are! I’ll bet you anything your Pokémon have noticed, too.
+\rI've definitely noticed what your good points are! I'll bet you anything your Pokémon have noticed, too.
 \r¡Desde luego me he fijado en cuáles son tus puntos fuertes! Y apostaría lo que fuera a que tus Pokémon también se han dado cuenta.
 \bCalem: Hi, I'm Calem. I'm gonna keep pushing forward till I'm the strongest I can be!
 \bCalem: Hola, soy Calem. ¡Voy a seguir avanzando hasta ser lo más fuerte que pueda llegar a ser!
@@ -11400,13 +11384,13 @@ La puerta está cerrada...
 \rAunque creo que no me he presentado. Soy Mina, pintora. Bueno, más o menos... en realidad voy de un lado a otro haciendo mi arte.
 \rMaybe your battling skills will be a masterpiece! Let's get going!
 \r¡Quizá tus habilidades en combate sean una auténtica obra maestra! ¡Vamos allá!
-\rMina: Hrmmm! Bueno, esto es frustrante. No logré sacar de verdad todo mi poder...
+\rMina: Hrmmm! Well, this is frustrating. I failed to really use my full power...
 \rMina: Hrmmm! Bueno, esto es frustrante. No logré sacar de verdad todo mi poder...
 \rI'd like to draw a picture of the way you look when you're battling! Let's have another full-power Pokémon battle again sometime, yeah?
 \r¡Me gustaría dibujar cómo te ves cuando estás combatiendo! ¡Volvamos a tener otro combate Pokémon a plena potencia algún día, sí?
 \rLillie: Nice to meet you! My name's Lillie. Starting the day off with a warm smile and a greeting always puts me in a great mood!
 \rLillie: ¡Encantada de conocerte! Me llamo Lillie. ¡Empezar el día con una cálida sonrisa y un saludo siempre me pone de muy buen humor!
-\rThere are trainers here who come to challenge you to battles, so you can’t let your guard down!
+\rThere are trainers here who come to challenge you to battles, so you can't let your guard down!
 \rAquí hay Entrenadores que vienen a desafiarte a combates, ¡así que no puedes bajar la guardia!
 \rI'll do my best so that no Pokémon have to end up getting hurt!
 \r¡Haré todo lo posible para que ningún Pokémon tenga que acabar herido!
@@ -11418,7 +11402,7 @@ La puerta está cerrada...
 \bNanu: Oye, tú. ¿Quieres ocupar mi puesto? Me gustaría irme a casa. Solo quiero tomarme las cosas con calma, ¿sabes?
 \bYou're here to challenge me? What a hassle, crud. This is bad news. Well, I can't just ignore something like this.
 \b¿Has venido a desafiarme? Qué fastidio, demonios. Esto son malas noticias. Bueno, no puedo ignorar algo así sin más.
-\bDon't take it too serious now. You’ll tire yourself out if you’re always in a rush.
+\bDon't take it too serious now. You'll tire yourself out if you're always in a rush.
 \bNo te lo tomes demasiado en serio. Te agotarás si siempre vas con tanta prisa.
 \bNanu: I'm an old man. I try not to have dreams anymore. As long as young kids like you enjoy yourselves, that's all I can ask for.
 \bNanu: Soy un viejo. Procuro no tener sueños ya. Mientras chavales como tú disfrutéis, no puedo pedir nada más.
@@ -11456,9 +11440,9 @@ La puerta está cerrada...
 \rOh, ¿también te interesa el golf? Podrías tener talento. Estaría encantada de enseñarte.
 \bMolayne: Hi, I was observing the stars until you came up... yawn... I'm still super sleepy.
 \bMolayne: Hola, estaba observando las estrellas hasta que apareciste tú... *bostezo*... sigo teniendo muchísimo sueño.
-\bIt’s been a while since I’ve walked around in a new place and met so many new people. It’s a nice feeling.
+\bIt's been a while since I've walked around in a new place and met so many new people. It's a nice feeling.
 \bHacía tiempo que no paseaba por un lugar nuevo y conocía a tanta gente nueva. Es una sensación agradable.
-\bNow I’ve got to do what I can to keep up with the others. Let's battle!
+\bNow I've got to do what I can to keep up with the others. Let's battle!
 \bAhora tengo que hacer lo que pueda para mantenerme al nivel de los demás. ¡Combatamos!
 \bMolayne: In every situation, you pick the best moves and items. So I too have to rack my brain in battle...
 \bMolayne: En cada situación eliges los mejores movimientos y objetos. Así que yo también tengo que estrujarme el cerebro en combate...
@@ -11476,7 +11460,7 @@ La puerta está cerrada...
 \r¡Espero que podamos seguir haciendo cosas divertidas juntos! ¡Ahí fuera hay todo un mundo de cosas emocionantes para hacer!
 \bHala: Dooot doo doo, just a kahuna on a stroll. Oh, a rare visitor! Hi, I'm Hala.
 \bHala: Dooot doo doo, solo un Kahuna dando un paseo. Oh, ¡un visitante poco común! Hola, soy Hala.
-\bYou’ll meet people and Pokémon... and may sometimes encounter some things that can’t be seen.
+\bYou'll meet people and Pokémon... and may sometimes encounter some things that can't be seen.
 \bConocerás personas y Pokémon... y a veces quizá te topes con cosas que no pueden verse.
 \bThe more you think about these things, the stronger your mind and body will become! Let's clash!
 \bCuanto más reflexiones sobre estas cosas, ¡más fuertes se volverán tu mente y tu cuerpo! ¡Choquemos!
@@ -11504,9 +11488,9 @@ La puerta está cerrada...
 \bGladion: No te vencí, pero aun así valió la pena...
 \bAt the very least, I can appreciate your strength a lot more now than I could've before. Thanks. You've helped make us stronger.
 \bComo mínimo, ahora puedo apreciar tu fuerza mucho más que antes. Gracias. Nos has ayudado a hacernos más fuertes.
-\rSelene: Alola! I’m Selene, there's been nonstop excitement ever since I arrived here!
+\rSelene: Alola! I'm Selene, there's been nonstop excitement ever since I arrived here!
 \rSelene: ¡Alola! Soy Selene. ¡Desde que llegué aquí no ha dejado de haber emoción!
-\rLet’s be so energized today that we shine even brighter than the sun and the moon!
+\rLet's be so energized today that we shine even brighter than the sun and the moon!
 \r¡Llenémonos hoy de tanta energía que brillemos incluso más que el sol y la luna!
 \rI'm fired up to the max! Bring it on!
 \r¡Estoy al máximo de energía! ¡Adelante!
@@ -11514,11 +11498,11 @@ La puerta está cerrada...
 \rSelene: Aww, qué pena. ¡Pero tengo suerte de poder vivir una emoción así!
 \rJust thinking about it makes me want to challenge you again!
 \r¡Solo de pensarlo ya me entran ganas de volver a desafiarte!
-\bElio: Alola! My name’s Elio. Isn't it amazing that someone was able to make something this huge?
+\bElio: Alola! My name's Elio. Isn't it amazing that someone was able to make something this huge?
 \bElio: ¡Alola! Me llamo Elio. ¿No es increíble que alguien haya sido capaz de construir algo tan enorme?
 \bThis club is pretty tough, but we make lots of lifelong memories by going through it.
 \bEste club es bastante duro, pero al pasarlo creamos un montón de recuerdos para toda la vida.
-\bI’d be happy to show you what I'm capable of.
+\bI'd be happy to show you what I'm capable of.
 \bEstaré encantado de mostrarte de lo que soy capaz.
 \bElio: Whoa! You're strong. Looking great, buddy!
 \bElio: ¡Guau! Eres fuerte. ¡Tienes muy buen nivel, colega!
@@ -11544,7 +11528,7 @@ La puerta está cerrada...
 \bMientras conserve grandes ambiciones, podré volar tan lejos como quiera. ¡Igual que tú!
 \bBugsy: You seems like a trainer with great knowledge in Pokémon.
 \bBugsy: Pareces un Entrenador con grandes conocimientos sobre los Pokémon.
-\bBut I never lose when it comes to Bug-type Pokémon. My research is going to make me an autoridad expert of them!
+\bBut I never lose when it comes to Bug-type Pokémon. My research is going to make me an authority expert of them!
 \bPero cuando se trata de Pokémon de tipo Bicho, yo nunca pierdo. ¡Mis investigaciones me convertirán en toda una autoridad sobre ellos!
 \bLet me demonstrate what I've learned from my studies.
 \bDéjame demostrarte lo que he aprendido con mis estudios.
@@ -11650,7 +11634,7 @@ La puerta está cerrada...
 \rKaren: No existe eso de Pokémon débiles. Los Entrenadores realmente hábiles ganarían junto a aquellos a quienes aman.
 \rI like your style. You know what's important. Hit me up whenever you are free again.
 \rMe gusta tu estilo. Sabes lo que de verdad importa. Vuelve a buscarme cuando quieras.
-\bRoark: I'm but one Trainer who decided to walk proudly with Rock-type Pokémon. Everyday, we toughen ourselves by digging up Fossils.
+\bRoark: I'm but one Trainer who decided to walk proudly with Rock-type Pokémon. Everyday, we toughened ourselves by digging up Fossils.
 \bRoark: No soy más que un Entrenador que decidió caminar con orgullo junto a los Pokémon de tipo Roca. Cada día nos endurecemos excavando fósiles.
 \bCould I show you how tough we are? I need to see the toughness of the Pokémon that battle with you too!
 \b¿Puedo enseñarte lo duros que somos? ¡Yo también necesito ver la dureza de los Pokémon que combaten contigo!
@@ -11974,7 +11958,7 @@ You got \v[61] credits.
 Has conseguido \v[61] créditos.
 Ding dong!
 ¡Ding dong!
-\bLuc-ker: I made a severe and continuous lapse in my judgement, and I don’t expect to be forgiven. I’m simply here to apologize.
+\bLuc-ker: I made a severe and continuous lapse in my judgement, and I don't expect to be forgiven. I'm simply here to apologize.
 \bLuc-ker: Cometí un error grave y continuado de juicio, y no espero ser perdonado. Estoy aquí simplemente para disculparme.
 \bI recognise how difficult the Titan Challenge is, so I'm going to help you out a little. Pay attention to what's to my left next time in the Titan Challenge.
 \bSé lo difícil que es el Desafío Titán, así que voy a echarte una pequeña mano. La próxima vez en el Desafío Titán, fíjate bien en lo que hay a mi izquierda.
@@ -12768,6 +12752,8 @@ Se te han concedido 25 Créditos GC.
 \bNo te preocupes demasiado por no haber podido derrotarme. ¡Al fin y al cabo, estaba rompiendo múltiples límites del sistema!
 \bBut then again... I did warn you. You should know from the trainers from the Sync challenge, right?
 \bAunque, pensándolo bien... ya te lo advertí. Deberías saberlo por los Entrenadores del Desafío Sync, ¿no?
+\bHere's your team in case you need a screenshot for proof of your beating me.
+\bHere's your team in case you need a screenshot for proof of your beating me.
 \bBut then again... I did warn you. All's fair when it comes to the Grandeur Club, y'know?
 \bAunque, pensándolo bien... ya te lo advertí. En el Grandeur Club todo vale, ¿sabes?
 \bYou also did put up a pretty good fight, and pushed me to limits that no other trainer has before.
@@ -13066,13 +13052,13 @@ La puerta se cierra con llave tras de ti...
 \rAcerola: ¡Quizá nuestro combate sea uno de esos que se cuenten en los libros durante siglos!
 \rHapu: Looks like you are going to make a fine tale for yourself. Time to get serious.
 \rHapu: Parece que vas a labrarte una gran historia. Es hora de ponerse serio.
-\bNanu: Don't take it too serious now. You’ll tire yourself out if you’re always in a rush.
+\bNanu: Don't take it too serious now. You'll tire yourself out if you're always in a rush.
 \bNanu: No te lo tomes demasiado en serio. Te agotarás si siempre vas con tanta prisa.
 \rOlivia: You can count on me, kid. Get ready for your hardest Pokémon battle yet!
 \rOlivia: Puedes contar conmigo, chaval. ¡Prepárate para el combate Pokémon más duro que hayas tenido jamás!
 \rKahili: Let's see how far we can fly. The winds of victory will blow for me and my Pokémon!
 \rKahili: Veamos hasta dónde podemos volar. ¡Los vientos de la victoria soplarán a favor de mis Pokémon y de mí!
-\bMolayne: Now I’ve got to do what I can to keep up with the others. Let's battle!
+\bMolayne: Now I've got to do what I can to keep up with the others. Let's battle!
 \bMolayne: Ahora tengo que hacer lo que pueda para mantenerme al nivel de los demás. ¡Combatamos!
 \bHala: Old Hala here will also be going all out! Let us clash!
 \bHala: ¡El viejo Hala también va a darlo todo! ¡Choquemos!
@@ -13084,7 +13070,7 @@ La puerta se cierra con llave tras de ti...
 \bGladion: Combate conmigo. No aceptaré un no por respuesta.
 \rSelene: I'm fired up to the max! Bring it on!
 \rSelene: ¡Estoy al máximo de energía! ¡Adelante!
-\bElio: I’d be happy to show you what I am capable of.
+\bElio: I'd be happy to show you what I am capable of.
 \bElio: Estaré encantado de mostrarte de lo que soy capaz.
 \bKukui: Now, you wanna go through my trial to make yourself stronger? That's right, put yourself to the test!
 \bKukui: Entonces, ¿quieres pasar por mi prueba para hacerte más fuerte? ¡Eso es, ponte a prueba!
@@ -13138,8 +13124,6 @@ La fría puerta de hierro está cerrada.
 \rYo... soy Marley. Yo... no me gusta hablar... elijo mis palabras con cuidado, pero aun así podrían herir a alguien sin querer...
 \ts[5]Ding dong!
 \ts[5]¡Ding dong!
-\bLuc-ker: I made a severe and continuous lapse in my judgement, and I don't expect to be forgiven. I'm simply here to apologize.
-\bCometí un grave y continuo error de juicio, y no espero ser perdonado. Estoy aquí simplemente para disculparme.
 \bI recognise how difficult the Sync Challenge is, so I'm going to help you out a little. Pay attention to what's to my left next time in the Sync Challenge.
 \bSé lo difícil que es el Desafío Sync, así que voy a echarte una pequeña mano. La próxima vez en el Desafío Sync, fíjate bien en lo que hay a mi izquierda.
 Choose the Pokémon to give Arceus' Blessing to.
@@ -13568,8 +13552,8 @@ Sí
 No
 No
 [Map230]
-\rHi.
-\rHola.
+\bHi.
+\bHola.
 \rWhat is it? I'm very busy with a Snorlax problem right now.
 \r¿Qué pasa? Estoy muy ocupado con un problema relacionado con Snorlax.
 \rA Snorlax is eating all our grapefruit.
@@ -15052,8 +15036,6 @@ No
 \bLeon: Excelente. Los combates no son divertidos si no van en serio. Tengamos nuestro próximo combate ante una multitud en pleno auge de las Series Mundiales de Coronación.
 \bThe new season is starting soon. I'm looking forward to seeing if you'll be a part of it.
 \bLa nueva temporada va a empezar pronto. Tengo ganas de ver si formarás parte de ella.
-\bGoh: Leon seems really strong.
-\bGoh: Leon parece realmente fuerte.
 \rCynthia: Good to see you, \PN. I've seen you grow tremendously since the Sinnoh League.
 \rCynthia: Me alegra verte, \PN. He visto cómo has crecido enormemente desde la Liga Sinnoh.
 \rBut will that be enough to defeat me? Time to find out.
@@ -16631,8 +16613,8 @@ Salir
 \rMi Shellder puede teletransportarte.\ch[1,-1,Ciudad Cerezo,Ciudad Malva,Azalea,Ciudad Trigal,Ciudad Iris,Ciudad Olivo,Pueblo Caoba, Cancelar]
 \rMy Shellder can Teleport you.\ch[1,-1,Cherrygrove, Violet,Azalea,Goldenrod,Ecruteak,Olivine,Mahogany, Blackthorn,Cancel]
 \rMi Shellder puede teletransportarte.\ch[1,-1,Ciudad Cerezo,Ciudad Malva,Azalea,Ciudad Trigal,Ciudad Iris,Ciudad Olivo,Pueblo Caoba, Ciudad Endrino,Cancelar]
-\bShell...der....
-\bShell...der....
+\bShell... der....
+\bShell... der....
 \bShellder
 \bShellder
 \rHello, and welcome to the Pokémon Center.
@@ -18899,8 +18881,8 @@ Cancelar
 \rSolía soñar con los misterios del mar después de ver las exposiciones.
 \bI can't wait to get older and enter some Contests!
 \b¡No puedo esperar a ser mayor para participar en algunos Concursos!
-\bBa..gon
-\bBa..gon
+\bBa... gon
+\bBa... gon
 \bThe sea is just so vast...
 \bEl mar es tan inmenso...
 The endless sea substains all life.\nOceanic Museum
@@ -21140,7 +21122,7 @@ Te está mirando fijamente. Decidiste dejarlo en paz.
 \bPoliwhirl y Slowpoke evolucionan de día llevando una Roca del Rey. Onix de día con un Revestimiento Metálico. Porygon de día con un Mejora.
 \bClamperl at day with a Deep Sea Scale. Feebas at day with a Prism Scale.
 \bClamperl de día con una Escama Marina. Feebas de día con una Escama Bella.
-\bRhydon at day with a Protector. Magmar at day with a Magmatizador. Spritzee at day with a Sachet.
+\bRhydon at day with a Protector. Magmar at day with a Magmarizer. Spritzee at day with a Sachet.
 \bRhydon de día con un Protector. Magmar de día con un Magmatizador. Spritzee de día con un Sachet.
 \bScyther evolves when holding a Metal Coat at night. Seadra at night with a Dragon Scale. Porygon2 at night with a Dubious Disk.
 \bScyther evoluciona de noche llevando un Revestimiento Metálico. Seadra de noche con una Escama Dragón. Porygon2 de noche con un Disco Extraño.
@@ -22709,8 +22691,8 @@ Jeannie
 \bMeowth: Es perfecto. Ni siquiera pueden defenderse. Quién sabe qué bellezas raras habrá dentro.
 \bJames: Oh no. When did they get here?
 \bJames: Oh, no. ¿Cuándo han llegado aquí?
-\bWobbuffet
-\bWobbuffet
+\bWobbuffet!
+\b¡Wobbuffet!
 \bJames: Let's get out of here while we can.
 \bJames: Vámonos de aquí mientras podamos.
 \bVoltorb
@@ -23044,7 +23026,7 @@ Es una roca de aspecto normal.
 \b¿Puedes con esto?
 \bGood luck to you.
 \bBuena suerte.
-\bJames: I can't believe out luck. The boss is going to love us for this.
+\bJames: I can't believe our luck. The boss is going to love us for this.
 \bJames: No me puedo creer la suerte que hemos tenido. Al jefe le va a encantar esto.
 \rJessie: We need to capture it first. Hurry, freeze it more so it can't move.
 \rJessie: Primero tenemos que capturarlo. Rápido, congélalo más para que no pueda moverse.
@@ -24316,8 +24298,8 @@ Dentro hay un fósil de Lileep y otro de Anorith.
 \bUn combate maravilloso.
 Floaroma Pokémon Contest Hall
 Auditorio de Concursos Pokémon de Pueblo Aromaflor
-\bChatot
-\bChatot
+\bCherubi
+\bCherubi
 Floaroma Town\nVivid and Scented
 Pueblo Aromaflor\nVivo y perfumado
 \rFlorges
@@ -24652,8 +24634,8 @@ Darkrai
 \bJames: ...somos el Team Rocket...
 \bMeowth: ...in your face!
 \bMeowth: ...y te lo decimos a la cara!
-\bWobbuffet: Wobuffet!
-\bWobbuffet: ¡Wobbuffet!
+\bWobbuffet!
+\b¡Wobbuffet!
 \rI'm here to overcome my weakness.
 \rEstoy aquí para superar mi debilidad.
 \bWow you were strong.
@@ -24951,7 +24933,7 @@ No
 \rGardenia: Si alguna vez encuentras un tipo Planta raro, ven a enseñármelo.
 \bGardenia uses Grass type Pokémon. They are weak against the Bug, Fire, Poison, Flying, and Ice types.
 \bGardenia usa Pokémon de tipo Planta. Son débiles a los tipos Bicho, Fuego, Veneno, Volador e Hielo.
-\bThey are strong against Water, Ground, and Rock. Electirc, Grass, Ground, and Water moves also don't do much damage.
+\bThey are strong against Water, Ground, and Rock. Electric, Grass, Ground, and Water moves also don't do much damage.
 \bSon fuertes contra Agua, Tierra y Roca. Además, los movimientos de tipo Eléctrico, Planta, Tierra y Agua tampoco les hacen mucho daño.
 \rYou don't stand a chance.
 \rNo tienes ninguna posibilidad.
@@ -25002,6 +24984,8 @@ No
 \rHola. La cueva es peligrosa, así que estoy usando a mi Abra para teletransportar a la gente al otro lado. Si quieres que te ayude, tendrás que demostrar que eres lo bastante fuerte.
 \rWhat a strong Trainer. You deserve this.
 \rQué Entrenador tan fuerte. Te mereces esto.
+\rOh, you haven't defeated Gardenia? Come back when you have.
+\rOh, you haven't defeated Gardenia? Come back when you have.
 \rHello. The cave is dangerous so I'm using my Abra to teleport people past it. Want to be teleported to Hearthome City?
 \rHola. La cueva es peligrosa, así que estoy usando a mi Abra para teletransportar a la gente al otro lado. ¿Quieres que te teletransporte a Ciudad Corazón?
 \rOkay, but I'm still not letting you in.
@@ -27283,6 +27267,8 @@ Sala de Concursos Pokémon de Pueblo Caelestis
 \b¿Te has parado a pensar alguna vez que eres tú quien está equivocada?
 \rWelcome to Celestic Town! May your stay here be informative.
 \r¡Bienvenido a Pueblo Caelestis! Espero que tu estancia aquí sea instructiva.
+\bHello there. My Abra is currently too tired to take you to places. You'll have to go wherever you're going on foot.
+\bHello there. My Abra is currently too tired to take you to places. You'll have to go wherever you're going on foot.
 \bHello there. Want my Abra to take you somewhere?
 \bHola. ¿Quieres que mi Abra te lleve a algún sitio?
 \bIf you ever feel like it.
@@ -27439,8 +27425,6 @@ Puerto de carga\nde Ciudad Canal
 \bFurret
 \bDon't tell me to get out.
 \bNo me digas que me vaya.
-The door is tightly shut. It appears impossible to open.
-La puerta está firmemente cerrada. Parece imposible abrirla.
 \bPurugly
 \bPurugly
 \rNobody hangs out in Marts anymore. People seem in a hurry to keep moving.
@@ -27709,8 +27693,8 @@ Canal
 Exit
 Salir
 [Map619]
-\bA rockslide happened recently. It will be cleared away soon.
-\bHace poco hubo un desprendimiento de rocas. Pronto lo despejarán.
+\rA rockslide happened recently. It will be cleared away soon.
+\rHace poco hubo un desprendimiento de rocas. Pronto lo despejarán.
 \bReady to get shocked?
 \b¿Listo para quedarte en shock?
 \bI wasn't prepared for that.
@@ -29437,7 +29421,7 @@ No
 \r¡Bienvenido al Restaurante de Armonía!
 \bCilan uses Grass type Pokémon. They are weak against the Bug, Fire, Poison, Flying, and Ice types.
 \bMillo usa Pokémon de tipo Planta. Son débiles a los tipos Bicho, Fuego, Veneno, Volador y Hielo.
-\bThey are strong against Water, Ground, and Rock. Electirc, Grass, Ground, and Water moves also don't do much damage.
+\bThey are strong against Water, Ground, and Rock. Electric, Grass, Ground, and Water moves also don't do much damage.
 \bSon fuertes contra Agua, Tierra y Roca. Los movimientos de tipo Eléctrico, Planta, Tierra y Agua tampoco les hacen mucho daño.
 \bCilan: Welcome to the Striaton Gym. Your aroma is marvelous.
 \bMillo: Bienvenido al Gimnasio de Armonía. Tu aroma es maravilloso.
@@ -29561,6 +29545,8 @@ Mejor no entrar ahí.
 \b¿Quieres ir a nadar?
 \bI'll go by myself then.
 \bEntonces iré yo solo.
+\bYamask
+\bYamask
 \rHead south of here and you will see a day care.
 \rVe hacia el sur desde aquí y verás una guardería.
 \rI help out at the day care.
@@ -30808,7 +30794,7 @@ No
 \rGracias por visitar el mercado. Toma esto como agradecimiento de parte de la gerencia.
 \rBe sure to visit the store!
 \r¡Asegúrate de visitar la tienda!
-\bRyuki: They won't let me inside...saying I'm not a real Gym Leader. But I am. I'm the true star of the show. Let me show you.
+\bRyuki: They won't let me inside... saying I'm not a real Gym Leader. But I am. I'm the true star of the show. Let me show you.
 \bLario: No me dejan entrar... dicen que no soy un Líder de Gimnasio de verdad. Pero sí lo soy. Soy la auténtica estrella del espectáculo. Déjame demostrártelo.
 \bRyuki: What a gig. If we play it loud enough I'll be recognized.
 \bLario: Menudo concierto. Si tocamos lo bastante alto, acabarán reconociéndome.
@@ -32345,8 +32331,6 @@ No
 \bNo lo creo.
 \bThe boss won't like this.
 \bAl jefe no le va a gustar esto.
-Meloetta
-Meloetta
 \rJessie: Fortune and fame will be ours.
 \rJessie: La fortuna y la fama serán nuestras.
 \bHaha. This will be easy.
@@ -32615,8 +32599,6 @@ No
 \bPignite and I have this for sure!
 \b¡Pignite y yo tenemos esto asegurado!
 \bThis is where the beginning rounds take place.
-\bAquí se celebran las rondas iniciales.
-\bThis is where the begining rounds take place.
 \bAquí se celebran las rondas iniciales.
 \bAre you ready?
 \b¿Estás listo?
@@ -35387,8 +35369,6 @@ No
 \bThey are strong against Normal, Ice, Dark, Rock, and Steel. They are resistant to Bug, Dark, and Rock.
 \bSon fuertes contra Normal, Hielo, Siniestro, Roca y Acero. Resisten Bicho, Siniestro y Roca.
 [Map827]
-\bSkiddo
-\bSkiddo
 \bA battle, s'il vous plaît.
 \bUn combate, s'il vous plaît.
 \bCome see me at the next Performance.
@@ -35559,7 +35539,7 @@ No
 \rSe suponía que yo iba a ser el campeón. Iba a desafiar a Amaro después de esto...
 \bRamos uses Grass type Pokémon. They are weak against the Bug, Fire, Poison, Flying, and Ice types.
 \bAmaro usa Pokémon de tipo Planta. Son débiles a los tipos Bicho, Fuego, Veneno, Volador y Hielo.
-\bThey are strong against Water, Ground, and Rock. Electirc, Grass, Ground, and Water moves also don't do much damage.
+\bThey are strong against Water, Ground, and Rock. Electric, Grass, Ground, and Water moves also don't do much damage.
 \bSon fuertes contra Agua, Tierra y Roca. Los movimientos de tipo Eléctrico, Planta, Tierra y Agua tampoco les hacen mucho daño.
 \bDidn't think you would challenge me.
 \bNo pensaba que me desafiarías.
@@ -35690,14 +35670,16 @@ Magneton
 \b¿Qué Pokémon quieres que críe por ti?
 \bI can always train one for you.
 \bSiempre puedo entrenarte uno.
-\bCome back another time.
-\bVuelve en otro momento.
+\bIf you leave me that Pokémon, what are you gonna battle with?
+\bSi me dejas a ese Pokémon, ¿con qué vas a combatir?
+\bCome back with some common sense.
+\bVuelve cuando tengas un poco de sentido común.
 \bFine, I'll raise your \v[3] for a while.
 \bDe acuerdo, criaré a tu \v[3] durante un tiempo.
 \bCome back for it later.
 \bVuelve más tarde a por él.
-\bHello \PN. How's it going? Your Pokémon got stronger.
-\bHola, \PN. ¿Qué tal? Tu Pokémon se ha hecho más fuerte.
+\bHey \PN. How's it going? Your Pokémon got stronger.
+\bEh, \PN. ¿Qué tal? Tu Pokémon se ha hecho más fuerte.
 \bBy level, your \v[3] has grown by about \v[4].
 \bPor niveles, tu \v[3] ha subido aproximadamente \v[4].
 \bDo you want your Pokémon back?
@@ -35710,8 +35692,8 @@ Which one do you want back?
 \G\bSi quieres recuperar a \v[3], te costará $\v[4].
 \G\bYou don't have enough money...
 \G\bNo tienes suficiente dinero...
-\G\bWonderful\nHere's your Pokémon.
-\G\bEstupendo\nAquí tienes a tu Pokémon.
+\G\bAwesome\nHere's your Pokémon.
+\G\bEstupendo.\nAquí tienes a tu Pokémon.
 \PN took \v[3] back from Keanan.
 \PN ha recuperado a \v[3] de manos de Keanan.
 \bDo you want to take back the other one, too?
@@ -35934,7 +35916,7 @@ No
 \rHas conseguido la Medalla Hada.
 \rHere, have this TM too.
 \rToma, quédate también esta MT.
-\rTM117 contains Moonblast. It has a chance to lower the opponents special attack.
+\rTM117 contains Moonblast. It has a chance to lower the opponent's Special Attack.
 \rLa MT117 contiene Fuerza Lunar. Tiene una probabilidad de reducir el Ataque Especial del rival.
 \rValerie: I'm going to improve my elegant battle style. Perhaps one day I will be strong enough to face you again.
 \rValeria: Voy a perfeccionar mi elegante estilo de combate. Tal vez algún día sea lo bastante fuerte como para volver a enfrentarme a ti.
@@ -37027,7 +37009,7 @@ No
 \bIntentad luchar y seréis aplastados. Limitaos a esperar tranquilos a que el mundo sea destruido. Eso es todo.
 \bAlain: Of all people I get to battle in the finals, it's you, Monarch \PN. I'm glad we get the chance to battle here again.
 \bAlain: De entre toda la gente posible, me toca enfrentarme a ti en la final, Monarca \PN. Me alegra que tengamos la oportunidad de volver a combatir aquí.
-\bAlain: Unlucky, \PN. Remeber that I've won this league before and was a Masters 8 participant like you.
+\bAlain: Unlucky, \PN. Remember that I've won this league before and was a Masters 8 participant like you.
 \bAlain: Mala suerte, \PN. Recuerda que ya he ganado esta liga antes y que también fui participante del Masters 8 como tú.
 \bAlain: As expected. Stand proud \PN, you're strong.
 \bAlain: Como esperaba. Mantén la cabeza alta, \PN; eres fuerte.
@@ -37644,7 +37626,7 @@ Estás a punto de entrar en combate contra un legendario que será inobtenible h
 \bLa tierra tiene que desaparecer.
 \bTabitha: You're too late. Groudon is awake and shrinking the sea. Boss Maxie has done his job. Now it's my job to stop you.
 \bMarcial: Llegas demasiado tarde. Groudon ha despertado y está reduciendo el mar. El jefe Magno ya ha cumplido con su cometido. Ahora me toca a mí detenerte.
-\bTabitha: This can't be over. Surly Boss Maxie will do something.
+\bTabitha: This can't be over. Surely Boss Maxie will do something.
 \bMarcial: Esto no puede haber terminado. Seguro que el jefe Magno hará algo.
 \bLance: You've done it. The Pokémon won't be causing trouble like that again anytime soon.
 \bLance: Lo has conseguido. Ese Pokémon no volverá a causar problemas así en bastante tiempo.
@@ -40315,8 +40297,6 @@ Game Corner\nThe playground for grown-ups!
 Salón de Juego\n¡El patio de recreo para adultos!
 \rIncin
 \r¡Incin!
-\rMachamp
-\rMachamp
 [Map928]
 \bThe Masked Royal is amazing! He's so hard to beat.
 \b¡El Enmascarado Royale es increíble! Es dificilísimo de vencer.
@@ -40686,8 +40666,6 @@ Dhelmise
 Dhelmise
 \bI'm sure Tapu Fini will pick someone soon.
 \bEstoy seguro de que Tapu Fini elegirá pronto a alguien.
-\bTentacruel
-\bTentacruel
 \rWhat's your hurry? Sit down and relax.
 \r¿A qué tanta prisa? Siéntate y relájate.
 Hau'oli
@@ -41275,7 +41253,7 @@ Es un Naganadel. ¿Te gustaría llevártelo contigo?
 \bMarowak
 \bWobbuffet!
 \b¡Wobbuffet!
-\bHala: Us Kahuna's can handle this.
+\bHala: Us Kahunas can handle this.
 \bHela: Los Kahuna podemos encargarnos de esto.
 \rTsareena
 \rTsareena
@@ -41312,7 +41290,7 @@ Salir
 \bPero ya pensaremos en eso más adelante. Por ahora, volvamos a casa.
 \bWhat if I lose? I spend so much time not preparing.
 \b¿Y si pierdo? Paso demasiado tiempo sin prepararme.
-\bI ended up losing. It's una shame.
+\bI ended up losing. It's a shame.
 \bAl final perdí. Es una pena.
 \rVulpix
 \rVulpix
@@ -42551,7 +42529,7 @@ No
 \rEsta zona está restringida por una misión del Proyecto Mew.
 \bHave you seen anything strange around here?
 \b¿Has visto algo extraño por aquí?
-\bI swear I saw it. I don't know what to pensar.
+\bI swear I saw it. I don't know what to think.
 \bJuro que lo vi. Ya no sé qué pensar.
 [Map984]
 Safari Zone\nGalar Edition
@@ -42912,9 +42890,6 @@ No
 [Map996]
 Congratulations on winning the Pokémon World Championships!
 Congratulations on winning the Pokémon World Championships!
-[Map997]
-[Map998]
-[Map999]
 [1]
 1
 Bulbasaur
@@ -45815,29 +45790,29 @@ Zapdos
 Moltres
 Moltres
 967
-Moltres
-Moltres
+Mewtwo
+Mewtwo
 968
-Moltres
-Moltres
+Mewtwo
+Mewtwo
 969
-Mewtwo
-Mewtwo
+Typhlosion
+Typhlosion
 970
-Mewtwo
-Mewtwo
+Pichu
+Pichu
 971
-Typhlosion
-Typhlosion
+Ampharos
+Ampharos
 972
-Pichu
-Pichu
+Slowking
+Slowking
 973
-Ampharos
-Ampharos
+Unown
+Unown
 974
-Slowking
-Slowking
+Unown
+Unown
 975
 Unown
 Unown
@@ -45914,164 +45889,164 @@ Unown
 Unown
 Unown
 1000
-Unown
-Unown
+Steelix
+Steelix
 1001
-Unown
-Unown
+Qwilfish
+Qwilfish
 1002
-Steelix
-Steelix
+Scizor
+Scizor
 1003
-Qwilfish
-Qwilfish
+Heracross
+Heracross
 1004
-Scizor
-Scizor
+Sneasel
+Sneasel
 1005
-Heracross
-Heracross
+Corsola
+Corsola
 1006
-Sneasel
-Sneasel
+Houndoom
+Houndoom
 1007
-Corsola
-Corsola
+Tyranitar
+Tyranitar
 1008
-Houndoom
-Houndoom
+Sceptile
+Sceptile
 1009
-Tyranitar
-Tyranitar
+Blaziken
+Blaziken
 1010
-Sceptile
-Sceptile
+Swampert
+Swampert
 1011
-Blaziken
-Blaziken
+Zigzagoon
+Zigzagoon
 1012
-Swampert
-Swampert
+Linoone
+Linoone
 1013
-Zigzagoon
-Zigzagoon
+Gardevoir
+Gardevoir
 1014
-Linoone
-Linoone
+Sableye
+Sableye
 1015
-Gardevoir
-Gardevoir
+Mawile
+Mawile
 1016
-Sableye
-Sableye
+Aggron
+Aggron
 1017
-Mawile
-Mawile
+Medicham
+Medicham
 1018
-Aggron
-Aggron
+Manectric
+Manectric
 1019
-Medicham
-Medicham
+Sharpedo
+Sharpedo
 1020
-Manectric
-Manectric
+Camerupt
+Camerupt
 1021
-Sharpedo
-Sharpedo
+Altaria
+Altaria
 1022
-Camerupt
-Camerupt
+Castform
+Castform
 1023
-Altaria
-Altaria
+Castform
+Castform
 1024
 Castform
 Castform
 1025
-Castform
-Castform
+Banette
+Banette
 1026
-Castform
-Castform
+Absol
+Absol
 1027
-Banette
-Banette
+Glalie
+Glalie
 1028
-Absol
-Absol
+Salamence
+Salamence
 1029
-Glalie
-Glalie
+Metagross
+Metagross
 1030
-Salamence
-Salamence
+Latias
+Latias
 1031
-Metagross
-Metagross
+Latios
+Latios
 1032
-Latias
-Latias
+Kyogre
+Kyogre
 1033
-Latios
-Latios
+Groudon
+Groudon
 1034
-Kyogre
-Kyogre
+Rayquaza
+Rayquaza
 1035
-Groudon
-Groudon
+Deoxys
+Deoxys
 1036
-Rayquaza
-Rayquaza
+Deoxys
+Deoxys
 1037
 Deoxys
 Deoxys
 1038
-Deoxys
-Deoxys
+Burmy
+Burmy
 1039
-Deoxys
-Deoxys
+Burmy
+Burmy
 1040
-Burmy
-Burmy
+Wormadam
+Wormadam
 1041
-Burmy
-Burmy
+Wormadam
+Wormadam
 1042
-Wormadam
-Wormadam
+Cherrim
+Cherrim
 1043
-Wormadam
-Wormadam
+Shellos
+Shellos
 1044
-Cherrim
-Cherrim
+Gastrodon
+Gastrodon
 1045
-Shellos
-Shellos
+Lopunny
+Lopunny
 1046
-Gastrodon
-Gastrodon
+Garchomp
+Garchomp
 1047
-Lopunny
-Lopunny
+Lucario
+Lucario
 1048
-Garchomp
-Garchomp
+Lucario
+Lucario
 1049
-Lucario
-Lucario
+Abomasnow
+Abomasnow
 1050
-Lucario
-Lucario
+Gallade
+Gallade
 1051
-Abomasnow
-Abomasnow
+Rotom
+Rotom
 1052
-Gallade
-Gallade
+Rotom
+Rotom
 1053
 Rotom
 Rotom
@@ -46082,26 +46057,26 @@ Rotom
 Rotom
 Rotom
 1056
-Rotom
-Rotom
+Dialga
+Dialga
 1057
-Rotom
-Rotom
+Palkia
+Palkia
 1058
-Dialga
-Dialga
+Giratina
+Giratina
 1059
-Palkia
-Palkia
+Shaymin
+Shaymin
 1060
-Regigigas
-Regigigas
+Arceus
+Arceus
 1061
-Giratina
-Giratina
+Arceus
+Arceus
 1062
-Shaymin
-Shaymin
+Arceus
+Arceus
 1063
 Arceus
 Arceus
@@ -46148,119 +46123,119 @@ Arceus
 Arceus
 Arceus
 1078
-Arceus
-Arceus
+Samurott
+Samurott
 1079
-Arceus
-Arceus
+Audino
+Audino
 1080
-Arceus
-Arceus
+Lilligant
+Lilligant
 1081
-Samurott
-Samurott
+Basculin
+Basculin
 1082
-Audino
-Audino
+Basculin
+Basculin
 1083
-Lilligant
-Lilligant
+Darumaka
+Darumaka
 1084
-Basculin
-Basculin
+Darmanitan
+Darmanitan
 1085
-Basculin
-Basculin
+Darmanitan
+Darmanitan
 1086
-Darumaka
-Darumaka
+Darmanitan
+Darmanitan
 1087
-Darmanitan
-Darmanitan
+Yamask
+Yamask
 1088
-Darmanitan
-Darmanitan
+Zorua
+Zorua
 1089
-Darmanitan
-Darmanitan
+Zoroark
+Zoroark
 1090
-Yamask
-Yamask
+Deerling
+Deerling
 1091
-Zorua
-Zorua
+Deerling
+Deerling
 1092
-Zoroark
-Zoroark
+Deerling
+Deerling
 1093
-Deerling
-Deerling
+Sawsbuck
+Sawsbuck
 1094
-Deerling
-Deerling
+Sawsbuck
+Sawsbuck
 1095
-Deerling
-Deerling
+Sawsbuck
+Sawsbuck
 1096
-Sawsbuck
-Sawsbuck
+Stunfisk
+Stunfisk
 1097
-Sawsbuck
-Sawsbuck
+Braviary
+Braviary
 1098
-Sawsbuck
-Sawsbuck
+Tornadus
+Tornadus
 1099
-Stunfisk
-Stunfisk
+Thundurus
+Thundurus
 1100
-Braviary
-Braviary
+Landorus
+Landorus
 1101
-Tornadus
-Tornadus
+Kyurem
+Kyurem
 1102
-Thundurus
-Thundurus
+Kyurem
+Kyurem
 1103
-Landorus
-Landorus
+Kyurem
+Kyurem
 1104
 Kyurem
 Kyurem
 1105
-Kyurem
-Kyurem
+Keldeo
+Keldeo
 1106
-Kyurem
-Kyurem
+Meloetta
+Meloetta
 1107
-Kyurem
-Kyurem
+Genesect
+Genesect
 1108
-Keldeo
-Keldeo
+Genesect
+Genesect
 1109
-Meloetta
-Meloetta
+Genesect
+Genesect
 1110
 Genesect
 Genesect
 1111
-Genesect
-Genesect
+Greninja
+Greninja
 1112
-Genesect
-Genesect
+Greninja
+Greninja
 1113
-Genesect
-Genesect
+Vivillon
+Vivillon
 1114
-Greninja
-Greninja
+Vivillon
+Vivillon
 1115
-Greninja
-Greninja
+Vivillon
+Vivillon
 1116
 Vivillon
 Vivillon
@@ -46310,26 +46285,26 @@ Vivillon
 Vivillon
 Vivillon
 1132
-Vivillon
-Vivillon
+Flabébé
+Flabébé
 1133
-Vivillon
-Vivillon
+Flabébé
+Flabébé
 1134
-Vivillon
-Vivillon
+Flabébé
+Flabébé
 1135
 Flabébé
 Flabébé
 1136
-Flabébé
-Flabébé
+Floette
+Floette
 1137
-Flabébé
-Flabébé
+Floette
+Floette
 1138
-Flabébé
-Flabébé
+Floette
+Floette
 1139
 Floette
 Floette
@@ -46337,26 +46312,26 @@ Floette
 Floette
 Floette
 1141
-Floette
-Floette
+Florges
+Florges
 1142
-Floette
-Floette
+Florges
+Florges
 1143
-Floette
-Floette
+Florges
+Florges
 1144
 Florges
 Florges
 1145
-Florges
-Florges
+Furfrou
+Furfrou
 1146
-Florges
-Florges
+Furfrou
+Furfrou
 1147
-Florges
-Florges
+Furfrou
+Furfrou
 1148
 Furfrou
 Furfrou
@@ -46376,89 +46351,89 @@ Furfrou
 Furfrou
 Furfrou
 1154
-Furfrou
-Furfrou
+Meowstic
+Meowstic
 1155
-Furfrou
-Furfrou
+Aegislash
+Aegislash
 1156
-Furfrou
-Furfrou
+Sliggoo
+Sliggoo
 1157
-Meowstic
-Meowstic
+Goodra
+Goodra
 1158
-Aegislash
-Aegislash
+Pumpkaboo
+Pumpkaboo
 1159
-Sliggoo
-Sliggoo
+Pumpkaboo
+Pumpkaboo
 1160
-Goodra
-Goodra
+Pumpkaboo
+Pumpkaboo
 1161
-Pumpkaboo
-Pumpkaboo
+Gourgeist
+Gourgeist
 1162
-Pumpkaboo
-Pumpkaboo
+Gourgeist
+Gourgeist
 1163
-Pumpkaboo
-Pumpkaboo
+Gourgeist
+Gourgeist
 1164
-Gourgeist
-Gourgeist
+Avalugg
+Avalugg
 1165
-Gourgeist
-Gourgeist
+Xerneas
+Xerneas
 1166
-Gourgeist
-Gourgeist
+Zygarde
+Zygarde
 1167
-Avalugg
-Avalugg
+Zygarde
+Zygarde
 1168
-Xerneas
-Xerneas
+Zygarde
+Zygarde
 1169
-Zygarde
-Zygarde
+Diancie
+Diancie
 1170
-Zygarde
-Zygarde
+Hoopa
+Hoopa
 1171
-Zygarde
-Zygarde
+Decidueye
+Decidueye
 1172
-Diancie
-Diancie
+Oricorio
+Oricorio
 1173
-Hoopa
-Hoopa
+Oricorio
+Oricorio
 1174
-Decidueye
-Decidueye
+Oricorio
+Oricorio
 1175
-Oricorio
-Oricorio
+Rockruff
+Rockruff
 1176
-Oricorio
-Oricorio
+Lycanroc
+Lycanroc
 1177
-Oricorio
-Oricorio
+Lycanroc
+Lycanroc
 1178
-Rockruff
-Rockruff
+Wishiwashi
+Wishiwashi
 1179
-Lycanroc
-Lycanroc
+Silvally
+Silvally
 1180
-Lycanroc
-Lycanroc
+Silvally
+Silvally
 1181
-Wishiwashi
-Wishiwashi
+Silvally
+Silvally
 1182
 Silvally
 Silvally
@@ -46505,14 +46480,14 @@ Silvally
 Silvally
 Silvally
 1197
-Silvally
-Silvally
+Minior
+Minior
 1198
-Silvally
-Silvally
+Minior
+Minior
 1199
-Silvally
-Silvally
+Minior
+Minior
 1200
 Minior
 Minior
@@ -46526,47 +46501,47 @@ Minior
 Minior
 Minior
 1204
-Minior
-Minior
+Mimikyu
+Mimikyu
 1205
-Minior
-Minior
+Necrozma
+Necrozma
 1206
-Minior
-Minior
+Necrozma
+Necrozma
 1207
-Mimikyu
-Mimikyu
+Necrozma
+Necrozma
 1208
 Necrozma
 Necrozma
 1209
-Necrozma
-Necrozma
+Magearna
+Magearna
 1210
-Necrozma
-Necrozma
+Cramorant
+Cramorant
 1211
-Necrozma
-Necrozma
+Cramorant
+Cramorant
 1212
-Magearna
-Magearna
+Toxtricity
+Toxtricity
 1213
-Cramorant
-Cramorant
+Sinistea
+Sinistea
 1214
-Cramorant
-Cramorant
+Polteageist
+Polteageist
 1215
-Toxtricity
-Toxtricity
+Alcremie
+Alcremie
 1216
-Sinistea
-Sinistea
+Alcremie
+Alcremie
 1217
-Polteageist
-Polteageist
+Alcremie
+Alcremie
 1218
 Alcremie
 Alcremie
@@ -46745,44 +46720,44 @@ Alcremie
 Alcremie
 Alcremie
 1277
-Alcremie
-Alcremie
+Eiscue
+Eiscue
 1278
-Alcremie
-Alcremie
+Indeedee
+Indeedee
 1279
-Alcremie
-Alcremie
+Morpeko
+Morpeko
 1280
-Eiscue
-Eiscue
+Zacian
+Zacian
 1281
-Indeedee
-Indeedee
+Zamazenta
+Zamazenta
 1282
-Morpeko
-Morpeko
+Urshifu
+Urshifu
 1283
-Zacian
-Zacian
+Calyrex
+Calyrex
 1284
-Zamazenta
-Zamazenta
+Calyrex
+Calyrex
 1285
-Urshifu
-Urshifu
+Basculegion
+Basculegion
 1286
-Calyrex
-Calyrex
+Enamorus
+Enamorus
 1287
-Calyrex
-Calyrex
+Regigigas
+Regigigas
 1288
-Basculegion
-Basculegion
+Moltres
+Moltres
 1289
-Enamorus
-Enamorus
+Moltres
+Moltres
 1290
 Sirfetch'd
 Sirfetch'd
@@ -49701,29 +49676,29 @@ Piernas Fuertes
 Malevolent
 Malévolo
 967
-Flame
-Llama
+Genetic
+Genético
 968
-Flame
-Llama
+Genetic
+Genético
 969
-Genetic
-Genético
-970
-Genetic
-Genético
-971
 Ghost Flame
 Llama Fantasma
-972
+970
 Tiny Mouse
 Ratón Diminuto
-973
+971
 Light
 Luz
-974
+972
 Hexpert
 Hexperto
+973
+Symbol
+Símbolo
+974
+Symbol
+Símbolo
 975
 Symbol
 Símbolo
@@ -49800,125 +49775,125 @@ Símbolo
 Symbol
 Símbolo
 1000
-Symbol
-Símbolo
-1001
-Symbol
-Símbolo
-1002
 Iron Snake
 Serpiente Férrea
-1003
+1001
 Balloon
 Globo
-1004
+1002
 Pincer
 Tenaza
-1005
+1003
 Single Horn
 Cuerno Único
-1006
+1004
 Sharp Claw
 Garra Afilada
-1007
+1005
 Coral
 Coral
-1008
+1006
 Dark
 Siniestro
-1009
+1007
 Armor
 Armadura
-1010
+1008
 Forest
 Bosque
-1011
+1009
 Blaze
 Llama
-1012
+1010
 Mud Fish
 Pez Lodo
-1013
+1011
 TinyRaccoon
 Mapachecito
-1014
+1012
 Rushing
 Arremetida
-1015
+1013
 Embrace
 Abrazo
-1016
+1014
 Darkness
 Oscuridad
-1017
+1015
 Deceiver
 Engañoso
-1018
+1016
 Iron Armor
 Coraza Hierro
-1019
+1017
 Meditate
 Meditación
-1020
+1018
 Discharge
 Descarga
-1021
+1019
 Brutal
 Brutal
-1022
+1020
 Eruption
 Erupción
-1023
+1021
 Humming
 Tarareo
+1022
+Weather
+Clima
+1023
+Weather
+Clima
 1024
 Weather
 Clima
 1025
-Weather
-Clima
-1026
-Weather
-Clima
-1027
 Marionette
 Marioneta
-1028
+1026
 Disaster
 Desastre
-1029
+1027
 Face
 Cara
-1030
+1028
 Dragon
 Dragón
-1031
+1029
 Iron Leg
 Pata Hierro
+1030
+Eon
+Eón
+1031
+Eon
+Eón
 1032
-Eon
-Eón
-1033
-Eon
-Eón
-1034
 Sea Basin
 Cuenca Marina
-1035
+1033
 Continent
 Continente
-1036
+1034
 Sky High
 Altos Cielos
+1035
+DNA
+ADN
+1036
+DNA
+ADN
 1037
 DNA
 ADN
 1038
-DNA
-ADN
+Bagworm
+Bicho Bolsa
 1039
-DNA
-ADN
+Bagworm
+Bicho Bolsa
 1040
 Bagworm
 Bicho Bolsa
@@ -49926,38 +49901,38 @@ Bicho Bolsa
 Bagworm
 Bicho Bolsa
 1042
-Bagworm
-Bicho Bolsa
-1043
-Bagworm
-Bicho Bolsa
-1044
 Blossom
 Floración
+1043
+Sea Slug
+Babosa Marina
+1044
+Sea Slug
+Babosa Marina
 1045
-Sea Slug
-Babosa Marina
-1046
-Sea Slug
-Babosa Marina
-1047
 Rabbit
 Conejo
+1046
+Mach
+Mach
+1047
+Aura
+Aura
 1048
-Mach
-Mach
+Aura
+Aura
 1049
-Aura
-Aura
-1050
-Aura
-Aura
-1051
 Frost Tree
 Árbol Helado
-1052
+1050
 Blade
 Cuchilla
+1051
+Plasma
+Plasma
+1052
+Plasma
+Plasma
 1053
 Plasma
 Plasma
@@ -49968,26 +49943,26 @@ Plasma
 Plasma
 Plasma
 1056
-Plasma
-Plasma
+Temporal
+Temporal
 1057
-Plasma
-Plasma
-1058
-Temporal
-Temporal
-1059
 Spatial
 Espacial
-1060
-Colossal
-Colosal
-1061
+1058
 Renegade
 Renegado
-1062
+1059
 Gratitude
 Gratitud
+1060
+Alpha
+Alfa
+1061
+Alpha
+Alfa
+1062
+Alpha
+Alfa
 1063
 Alpha
 Alfa
@@ -50034,50 +50009,50 @@ Alfa
 Alpha
 Alfa
 1078
-Alpha
-Alfa
+Formidable
+Formidable
 1079
-Alpha
-Alfa
-1080
-Alpha
-Alfa
-1081
-Formidable
-Formidable
-1082
 Hearing
 Oído
-1083
+1080
 Spinning
 Giratorio
-1084
+1081
 Hostile
 Hostil
-1085
+1082
 Mellow
 Apacible
+1083
+Zen Charm
+Encanto Zen
+1084
+Zen Charm
+Encanto Zen
+1085
+Blazing
+Ardiente
 1086
 Zen Charm
 Encanto Zen
 1087
-Zen Charm
-Encanto Zen
-1088
-Blazing
-Ardiente
-1089
-Zen Charm
-Encanto Zen
-1090
 Spirit
 Espíritu
-1091
+1088
 Spiteful Fox
 Zorro Rencoroso
-1092
+1089
 Baneful Fox
 Zorro Maldito
+1090
+Season
+Estación
+1091
+Season
+Estación
+1092
+Season
+Estación
 1093
 Season
 Estación
@@ -50088,65 +50063,65 @@ Estación
 Season
 Estación
 1096
-Season
-Estación
-1097
-Season
-Estación
-1098
-Season
-Estación
-1099
 Trap
 Trampa
-1100
+1097
 Battle Cry
 Grito de Guerra
-1101
+1098
 Cyclone
 Ciclón
-1102
+1099
 Bolt Strike
 Golpe Rayo
-1103
+1100
 Abundance
 Abundancia
+1101
+Boundary
+Límite
+1102
+Boundary
+Límite
+1103
+Boundary
+Límite
 1104
 Boundary
 Límite
 1105
-Boundary
-Límite
-1106
-Boundary
-Límite
-1107
-Boundary
-Límite
-1108
 Colt
 Potro
-1109
+1106
 Melody
 Melodía
+1107
+Paleozoic
+Paleozoico
+1108
+Paleozoic
+Paleozoico
+1109
+Paleozoic
+Paleozoico
 1110
 Paleozoic
 Paleozoico
 1111
-Paleozoic
-Paleozoico
+Ninja
+Ninja
 1112
-Paleozoic
-Paleozoico
+Ninja
+Ninja
 1113
-Paleozoic
-Paleozoico
+Scale
+Escama
 1114
-Ninja
-Ninja
+Scale
+Escama
 1115
-Ninja
-Ninja
+Scale
+Escama
 1116
 Scale
 Escama
@@ -50196,14 +50171,14 @@ Escama
 Scale
 Escama
 1132
-Scale
-Escama
+Single Bloom
+Flor Unicolor
 1133
-Scale
-Escama
+Single Bloom
+Flor Unicolor
 1134
-Scale
-Escama
+Single Bloom
+Flor Unicolor
 1135
 Single Bloom
 Flor Unicolor
@@ -50223,26 +50198,26 @@ Flor Unicolor
 Single Bloom
 Flor Unicolor
 1141
-Single Bloom
-Flor Unicolor
+Garden
+Jardín
 1142
-Single Bloom
-Flor Unicolor
+Garden
+Jardín
 1143
-Single Bloom
-Flor Unicolor
+Garden
+Jardín
 1144
 Garden
 Jardín
 1145
-Garden
-Jardín
+Poodle
+Caniche
 1146
-Garden
-Jardín
+Poodle
+Caniche
 1147
-Garden
-Jardín
+Poodle
+Caniche
 1148
 Poodle
 Caniche
@@ -50262,26 +50237,26 @@ Caniche
 Poodle
 Caniche
 1154
-Poodle
-Caniche
-1155
-Poodle
-Caniche
-1156
-Poodle
-Caniche
-1157
 Constraint
 Restricción
-1158
+1155
 Royal Sword
 Espada Real
-1159
+1156
 Snail
 Caracol
-1160
+1157
 Shell Bunker
 Búnker Caparazón
+1158
+Pumpkin
+Calabaza
+1159
+Pumpkin
+Calabaza
+1160
+Pumpkin
+Calabaza
 1161
 Pumpkin
 Calabaza
@@ -50292,59 +50267,59 @@ Calabaza
 Pumpkin
 Calabaza
 1164
-Pumpkin
-Calabaza
+Iceberg
+Iceberg
 1165
-Pumpkin
-Calabaza
-1166
-Pumpkin
-Calabaza
-1167
-Iceberg
-Iceberg
-1168
 Life
 Vida
+1166
+Order
+Orden
+1167
+Order
+Orden
+1168
+Order
+Orden
 1169
-Order
-Orden
-1170
-Order
-Orden
-1171
-Order
-Orden
-1172
 Jewel
 Joya
-1173
+1170
 Mischief
 Travesura
-1174
+1171
 Arrow Quill
 Pluma Flecha
+1172
+Dancing
+Baile
+1173
+Dancing
+Baile
+1174
+Dancing
+Baile
 1175
-Dancing
-Baile
-1176
-Dancing
-Baile
-1177
-Dancing
-Baile
-1178
 Puppy
 Perrito
-1179
+1176
 Wolf
 Lobo
-1180
+1177
 Wolf
 Lobo
-1181
+1178
 Small Fry
 Pececillo
+1179
+Synthetic
+Sintético
+1180
+Synthetic
+Sintético
+1181
+Synthetic
+Sintético
 1182
 Synthetic
 Sintético
@@ -50391,14 +50366,14 @@ Sintético
 Synthetic
 Sintético
 1197
-Synthetic
-Sintético
+Meteor
+Meteorito
 1198
-Synthetic
-Sintético
+Meteor
+Meteorito
 1199
-Synthetic
-Sintético
+Meteor
+Meteorito
 1200
 Meteor
 Meteorito
@@ -50412,47 +50387,47 @@ Meteorito
 Meteor
 Meteorito
 1204
-Meteor
-Meteorito
-1205
-Meteor
-Meteorito
-1206
-Meteor
-Meteorito
-1207
 Disguise
 Disfraz
+1205
+Prism
+Prisma
+1206
+Prism
+Prisma
+1207
+Prism
+Prisma
 1208
 Prism
 Prisma
 1209
-Prism
-Prisma
+Artificial
+Artificial
 1210
-Prism
-Prisma
+Gulp
+Tragón
 1211
-Prism
-Prisma
+Gulp
+Tragón
 1212
-Artificial
-Artificial
+Punk
+Punk
 1213
-Gulp
-Tragón
+Black Tea
+Té Negro
 1214
-Gulp
-Tragón
+Black Tea
+Té Negro
 1215
-Punk
-Punk
+Cream
+Crema
 1216
-Black Tea
-Té Negro
+Cream
+Crema
 1217
-Black Tea
-Té Negro
+Cream
+Crema
 1218
 Cream
 Crema
@@ -50631,44 +50606,44 @@ Crema
 Cream
 Crema
 1277
-Cream
-Crema
-1278
-Cream
-Crema
-1279
-Cream
-Crema
-1280
 Penguin
 Pingüino
-1281
+1278
 Emotion
 Emoción
-1282
+1279
 Two-Sided
 Dos Caras
+1280
+Warrior
+Guerrero
+1281
+Warrior
+Guerrero
+1282
+Wushu
+Wushu
 1283
-Warrior
-Guerrero
+High King
+Gran Rey
 1284
-Warrior
-Guerrero
+High King
+Gran Rey
 1285
-Wushu
-Wushu
-1286
-High King
-Gran Rey
-1287
-High King
-Gran Rey
-1288
 Big Fish
 Gran Pez
-1289
+1286
 Love-Hate
 Amor-Odio
+1287
+Colossal
+Colosal
+1288
+Flame
+Llama
+1289
+Flame
+Llama
 1290
 Wild Duck
 Pato Salvaje
@@ -53587,29 +53562,29 @@ Cuando sus plumas rozan entre sí, producen un crujido parecido a una descarga e
 This Pokémon's sinister, flame-like aura will consume the spirit of any creature it hits. Victims become burned-out shadows of themselves.
 El siniestro aura llameante de este Pokémon consume el espíritu de cualquier ser al que golpea. Las víctimas quedan reducidas a sombras de sí mismas.
 967
-Moltres in its sealed form.
-Moltres en su forma sellada.
-968
-Moltres in its final form.
-Moltres en su forma definitiva.
-969
 Psychic power has augmented its muscles. It has a grip strength of one ton and can sprint a hundred meters in two seconds flat!
 El poder psíquico ha fortalecido su musculatura. Tiene una fuerza de agarre de una tonelada y puede recorrer cien metros en solo dos segundos.
-970
+968
 Despite its diminished size, its mental power has grown phenomenally. With a mere thought, it can smash a skyscraper to smithereens.
 A pesar de su menor tamaño, su poder mental ha crecido de forma fenomenal. Con solo pensarlo, puede hacer añicos un rascacielos.
-971
+969
 Said to purify lost, forsaken souls with its flames and guide them to the afterlife. I believe its form has been influenced by the energy of the sacred mountain towering at Hisui's center.
 Se dice que purifica con sus llamas a las almas perdidas y abandonadas, guiándolas al más allá. Creo que su forma ha sido influida por la energía de la montaña sagrada que se alza en el centro de Hisui.
-972
+970
 Despite its small size, it can zap even adult humans. However, if it does so, it also surprises itself.
 A pesar de su pequeño tamaño, puede electrocutar incluso a humanos adultos. Eso sí, cuando lo hace, también se sobresalta a sí mismo.
-973
+971
 Massive amounts of energy intensely stimulated Ampharos's cells, apparently awakening its long-sleeping dragon's blood.
 Cantidades inmensas de energía estimularon intensamente las células de Ampharos, despertando al parecer la sangre de dragón dormida en su interior.
-974
+972
 Slowking can solve any problem present to it, but no one can understand a thing Slowking says.
 Slowking puede resolver cualquier problema que se le plantee, pero nadie entiende ni una palabra de lo que dice.
+973
+Shaped like ancient writing, it is a huge mystery whether language or Unown came first.
+Con forma de escritura antigua, sigue siendo un gran misterio si apareció antes el lenguaje o Unown.
+974
+Shaped like ancient writing, it is a huge mystery whether language or Unown came first.
+Con forma de escritura antigua, sigue siendo un gran misterio si apareció antes el lenguaje o Unown.
 975
 Shaped like ancient writing, it is a huge mystery whether language or Unown came first.
 Con forma de escritura antigua, sigue siendo un gran misterio si apareció antes el lenguaje o Unown.
@@ -53686,194 +53661,194 @@ Con forma de escritura antigua, sigue siendo un gran misterio si apareció antes
 Shaped like ancient writing, it is a huge mystery whether language or Unown came first.
 Con forma de escritura antigua, sigue siendo un gran misterio si apareció antes el lenguaje o Unown.
 1000
-Shaped like ancient writing, it is a huge mystery whether language or Unown came first.
-Con forma de escritura antigua, sigue siendo un gran misterio si apareció antes el lenguaje o Unown.
-1001
-Shaped like ancient writing, it is a huge mystery whether language or Unown came first.
-Con forma de escritura antigua, sigue siendo un gran misterio si apareció antes el lenguaje o Unown.
-1002
 It is said that if an Onix lives for over 100 years, its composition changes to become diamond-like.
 Se dice que si un Onix vive más de 100 años, su composición cambia y se vuelve parecida al diamante.
-1003
+1001
 Fishers detest this troublesome Pokémon because it sprays poison from its spines, getting it everywhere. A different form of Qwilfish lives in other regions.
 Los pescadores detestan a este molesto Pokémon porque rocía veneno por todas sus púas y lo ensucia todo. En otras regiones existe una forma distinta de Qwilfish.
-1004
+1002
 It's better at beating things than grasping them. When it battles for a long time, the weight of its pincers becomes too much to bear.
 Se le da mejor golpear cosas que sujetarlas. Cuando combate durante mucho tiempo, el peso de sus pinzas acaba resultándole excesivo.
-1005
+1003
 A tremendous influx of energy builds it up, but when Mega Evolution ends, Heracross is bothered by terrible soreness in its muscles.
 Una tremenda afluencia de energía lo fortalece, pero cuando la Megaevolución termina, Heracross sufre una terrible rigidez muscular.
-1006
+1004
 Its sturdy, curved claws are ideal for traversing precipitous cliffs. From the tips of these claws drips a venom that infiltrates the nerves of any prey caught in Sneasel's grasp.
 Sus resistentes garras curvadas son ideales para recorrer acantilados escarpados. De sus puntas gotea un veneno que invade los nervios de cualquier presa atrapada por Sneasel.
-1007
+1005
 Sudden climate change wiped out this ancient kind of Corsola. This Pokémon absorbs others' life-force through its branches.
 Un cambio climático repentino acabó con esta antigua variedad de Corsola. Este Pokémon absorbe la fuerza vital ajena a través de sus ramas.
-1008
+1006
 Its red claws and the tips of its tail are melting from high internal temperatures that are painful to Houndoom itself.
 Sus garras rojas y la punta de su cola se están derritiendo por las altísimas temperaturas internas, algo que resulta doloroso incluso para el propio Houndoom.
-1009
+1007
 Due to the colossal power poured into it, this Pokémon's back split right open. Its destructive instincts are the only thing keeping it moving.
 A causa del colosal poder vertido en él, la espalda de este Pokémon se partió por completo. Sus instintos destructivos son lo único que lo mantiene en movimiento.
-1010
+1008
 The leaves growing on its body are very sharp edged. It is very agile. It leaps all over the branches of trees and jumps on its foe from above or behind.
 Las hojas que le crecen por el cuerpo tienen bordes muy afilados. Es muy ágil. Salta de rama en rama y cae sobre el rival desde arriba o desde atrás.
-1011
+1009
 Blaziken has incredibly strong legs. It can easily clear a 30-story building in one leap. This Pokémon's blazing punches leave its foes scorched and blackened.
 Blaziken tiene unas piernas increíblemente fuertes. Puede superar de un salto un edificio de 30 plantas. Sus puñetazos ardientes dejan a sus rivales chamuscados y ennegrecidos.
-1012
+1010
 It can swim while towing a large ship. It bashes down foes with a swing of its thick arms.
 Puede nadar mientras arrastra un gran barco. Derriba a sus enemigos con un solo movimiento de sus gruesos brazos.
-1013
+1011
 Thought to be the oldest form of Zigzagoon, it moves in zigzags and wreaks havoc upon its surroundings.
 Se cree que es la forma más antigua de Zigzagoon. Se mueve en zigzag y causa estragos a su alrededor.
-1014
+1012
 This very aggressive Pokémon will recklessly challenge opponents stronger than itself.
 Este Pokémon tan agresivo desafía temerariamente a rivales más fuertes que él.
-1015
+1013
 It has the power to predict the future. Its power peaks when it is protecting its Trainer.
 Tiene el poder de predecir el futuro. Su fuerza alcanza su punto máximo cuando protege a su Entrenador.
-1016
+1014
 Supporting a giant heavy jewel, it can't change direction very nimbly and is vulnerable to attack from behind.
 Al sostener una gigantesca y pesada joya, no puede cambiar de dirección con agilidad y es vulnerable a los ataques por la espalda.
-1017
+1015
 Its two sets of jaws thrash about violently as if they each had a will of their own. One gnash from them can turn a boulder to dust.
 Sus dos juegos de mandíbulas se agitan violentamente como si cada uno tuviera voluntad propia. Un solo mordisco suyo puede convertir una roca en polvo.
-1018
+1016
 Long ago, there was a king who wore a helmet meant to resemble the head of an Aggron. He was trying to channel the Pokémon's strength.
 Hace mucho tiempo hubo un rey que llevaba un casco con forma de cabeza de Aggron. Intentaba canalizar la fuerza de este Pokémon.
-1019
+1017
 Through yoga training, it gained the psychic power to predict its foe's next move.
 Gracias al entrenamiento de yoga, adquirió el poder psíquico de predecir el próximo movimiento del rival.
-1020
+1018
 Too much electricity has built up in its body, irritating Manectric. Its explosive speed is equal to that of a lightning bolt.
 Se ha acumulado demasiada electricidad en su cuerpo, lo que irrita a Manectric. Su velocidad explosiva es comparable a la de un rayo.
-1021
+1019
 The yellow patterns it bears are old scars. The energy from Mega Evolution runs through them, causing it sharp pain and suffering.
 Las marcas amarillas que luce son viejas cicatrices. La energía de la Megaevolución recorre esas cicatrices, provocándole un dolor agudo.
-1022
+1020
 If angered, the humps on its back erupt in a shower of molten lava. It lives in the craters of volcanoes.
 Si se enfada, las jorobas de su lomo entran en erupción lanzando lava fundida. Vive en los cráteres de los volcanes.
-1023
+1021
 This Pokémon has a kind disposition, but if it's provoked, it will threaten opponents with shrill cries before attacking them without mercy.
 Este Pokémon tiene un carácter bondadoso, pero si se le provoca, amenaza a sus rivales con chillidos agudos antes de atacarlos sin piedad.
-1024
+1022
 This is the form Castform takes on the brightest of days. Its skin is unexpectedly hot to the touch, so approach with care.
 Esta es la forma que adopta Castform en los días más despejados. Su piel está inesperadamente caliente al tacto, así que conviene acercarse con cuidado.
-1025
+1023
 This is the form Castform takes when soaked with rain. When its body is compressed, water will seep out as if from a sponge.
 Esta es la forma que adopta Castform cuando se empapa con la lluvia. Si se comprime su cuerpo, rezuma agua como si fuera una esponja.
-1026
+1024
 This is the form Castform takes when covered in snow. Its body becomes an ice-like material, with a temperature near -5 degrees Celsius.
 Esta es la forma que adopta Castform cuando queda cubierto de nieve. Su cuerpo se convierte en una sustancia parecida al hielo, a unos -5 grados centígrados.
-1027
+1025
 Extraordinary energy amplifies its cursing power to such an extent that it can't help but curse its own Trainer.
 Una energía extraordinaria amplifica tanto su poder maldito que no puede evitar incluso maldecir a su propio Entrenador.
-1028
+1026
 When this Pokémon whips the winglike fur on its back as though beating its wings, it sends an intimidating aura flying at its opponents.
 Cuando este Pokémon agita el pelaje alado de su lomo como si batiera alas, lanza hacia sus rivales un aura intimidante.
-1029
+1027
 It envelops prey in its mouth, freezing them instantly. But its jaw is dislocated, so it's unable to eat them.
 Envuelve a sus presas con la boca y las congela al instante. Pero su mandíbula está dislocada, así que es incapaz de comérselas.
-1030
+1028
 It puts its forelegs inside its shell to streamline itself for flight. Salamence flies at high speeds over all kinds of topographical features.
 Introduce las patas delanteras en su caparazón para hacer su cuerpo más aerodinámico en vuelo. Salamence surca a gran velocidad todo tipo de terrenos.
-1031
+1029
 Its intellect surpasses its previous level, resulting in battles so cruel, they'll make you want to cover your eyes.
 Su inteligencia supera con creces la que tenía antes, lo que da lugar a combates tan crueles que dan ganas de apartar la vista.
-1032
+1030
 It is highly sensitive to the emotions of people. If it senses any hostility, it ruffles the feathers all over its body and cries shrilly to intimidate the foe.
 Es muy sensible a las emociones de las personas. Si detecta hostilidad, eriza las plumas de todo su cuerpo y lanza un chillido agudo para intimidar al enemigo.
-1033
+1031
 Latios has the ability to make others see an image of what it has seen or imagines in its head. This Pokémon is intelligent and understands human speech.
 Latios tiene la capacidad de hacer que otros vean imágenes de lo que ha visto o imaginado en su mente. Este Pokémon es inteligente y entiende el lenguaje humano.
-1034
+1032
 Kyogre is said to be the personification of the sea itself. Legends tell of its many clashes against Groudon, as each sought to gain the power of nature.
 Se dice que Kyogre es la personificación del mar. Las leyendas cuentan sus numerosos choques con Groudon, pues ambos ansiaban el poder de la naturaleza.
-1035
+1033
 Groudon is said to be the personification of the land itself. Legends tell of its many clashes against Kyogre, as each sought to gain the power of nature.
 Se dice que Groudon es la personificación de la tierra. Las leyendas cuentan sus numerosos choques con Kyogre, pues ambos ansiaban el poder de la naturaleza.
-1036
+1034
 Rayquaza is said to have lived for hundreds of millions of years. Legends remain of how it put to rest the clash between Kyogre and Groudon.
 Se dice que Rayquaza ha vivido durante cientos de millones de años. Aún perduran las leyendas sobre cómo puso fin al conflicto entre Kyogre y Groudon.
+1035
+DNA from a space virus mutated and became a Pokémon. It appears where auroras are seen.
+El ADN de un virus espacial mutó y se convirtió en un Pokémon. Aparece allí donde se ven auroras.
+1036
+DNA from a space virus mutated and became a Pokémon. It appears where auroras are seen.
+El ADN de un virus espacial mutó y se convirtió en un Pokémon. Aparece allí donde se ven auroras.
 1037
 DNA from a space virus mutated and became a Pokémon. It appears where auroras are seen.
 El ADN de un virus espacial mutó y se convirtió en un Pokémon. Aparece allí donde se ven auroras.
 1038
-DNA from a space virus mutated and became a Pokémon. It appears where auroras are seen.
-El ADN de un virus espacial mutó y se convirtió en un Pokémon. Aparece allí donde se ven auroras.
+If its cloak is broken in battle, it quickly remakes the cloak with materials nearby.
+Si su capa se rompe en combate, la rehace rápidamente con materiales que tenga cerca.
 1039
-DNA from a space virus mutated and became a Pokémon. It appears where auroras are seen.
-El ADN de un virus espacial mutó y se convirtió en un Pokémon. Aparece allí donde se ven auroras.
+If its cloak is broken in battle, it quickly remakes the cloak with materials nearby.
+Si su capa se rompe en combate, la rehace rápidamente con materiales que tenga cerca.
 1040
-If its cloak is broken in battle, it quickly remakes the cloak with materials nearby.
-Si su capa se rompe en combate, la rehace rápidamente con materiales que tenga cerca.
+When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.
+Cuando Burmy evolucionó, su capa pasó a formar parte del cuerpo de este Pokémon. Nunca llega a desprenderse de ella.
 1041
-If its cloak is broken in battle, it quickly remakes the cloak with materials nearby.
-Si su capa se rompe en combate, la rehace rápidamente con materiales que tenga cerca.
+When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.
+Cuando Burmy evolucionó, su capa pasó a formar parte del cuerpo de este Pokémon. Nunca llega a desprenderse de ella.
 1042
-When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.
-Cuando Burmy evolucionó, su capa pasó a formar parte del cuerpo de este Pokémon. Nunca llega a desprenderse de ella.
-1043
-When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.
-Cuando Burmy evolucionó, su capa pasó a formar parte del cuerpo de este Pokémon. Nunca llega a desprenderse de ella.
-1044
 After absorbing plenty of sunlight, Cherrim takes this form. It's full of energy while it's like this, and its liveliness will go on until sundown.
 Después de absorber mucha luz solar, Cherrim adopta esta forma. Mientras la mantiene, rebosa energía y vitalidad hasta el anochecer.
-1045
+1043
 Its appearance changes depending on the environment. One theory suggests that living in cold seas causes Shellos to take on this form.
 Su apariencia cambia según el entorno. Una teoría sugiere que vivir en mares fríos hace que Shellos adopte esta forma.
-1046
+1044
 Its search for food sometimes leads it onto land, where it leaves behind a sticky trail of slime as it passes through.
 La búsqueda de comida a veces lo lleva a tierra firme, donde deja tras de sí un rastro pegajoso de baba.
-1047
+1045
 It swings its ears like whips and strikes its enemies with them. It has an intensely combative disposition.
 Blande las orejas como si fueran látigos y golpea a sus enemigos con ellas. Tiene un carácter extremadamente combativo.
-1048
+1046
 Its vaunted wings become scythes, sending it mad with rage. It swings its scythes wildly and slices the ground to pieces.
 Sus afamadas alas se convierten en guadañas, enloqueciéndolo de ira. Las agita salvajemente y despedaza el suelo a su paso.
-1049
+1047
 It readies itself to face its enemies by focusing its mental energies. Its fighting style can be summed up in a single word: heartless.
 Se prepara para enfrentarse a sus enemigos concentrando toda su energía mental. Su estilo de combate puede resumirse en una sola palabra: despiadado.
-1050
+1048
 Achieving enlightenment with its partner, its special attacks are now able to save the world!
 Al alcanzar la iluminación junto a su compañero, ¡sus ataques especiales ahora son capaces de salvar el mundo!
-1051
+1049
 If it sees any packs of Darumaka going after Snover, it chases them off, swinging its sizable arms like hammers.
 Si ve a grupos de Darumaka persiguiendo a Snover, los ahuyenta blandiendo sus enormes brazos como martillos.
-1052
+1050
 True to its honorable-warrior image, it uses the blades on its elbows only in defense of something or someone.
 Fiel a su imagen de guerrero honorable, usa las cuchillas de sus codos únicamente para defender algo o a alguien.
-1053
+1051
 This Rotom has possessed a convection microwave oven that uses a special motor. It also has a flair for manipulating flames.
 Este Rotom ha poseído un horno microondas de convección que usa un motor especial. Además, tiene gran habilidad manipulando llamas.
-1054
+1052
 This Rotom has possessed a washing machine that uses a special motor. It blasts out water to get enemies to back down.
 Este Rotom ha poseído una lavadora que usa un motor especial. Expulsa chorros de agua para hacer retroceder a sus enemigos.
-1055
+1053
 When it's like this, Rotom likes to play pranks that are freezing cold. You may find it's turned the bath you just filled to solid ice!
 Cuando está así, a Rotom le encanta gastar bromas heladas. ¡Puede que descubras que ha convertido tu bañera recién llena en un bloque de hielo!
-1056
+1054
 In this form, Rotom applies its new power over wind to its love of pranks. It will happily blow away any important documents it can find.
 En esta forma, Rotom combina su nuevo poder sobre el viento con su afición a las bromas. Le encanta hacer volar cualquier documento importante que encuentre.
-1057
+1055
 This is Rotom after it's seized control of a lawn mower that has a special motor. As it mows down grass, it scatters the clippings everywhere.
 Este es Rotom tras apoderarse de un cortacésped con un motor especial. Mientras corta la hierba, esparce los recortes por todas partes.
-1058
+1056
 A Pokémon spoken of in legend. It is said that time began moving when Dialga was born.
 Un Pokémon del que hablan las leyendas. Se dice que el tiempo empezó a moverse cuando nació Dialga.
-1059
+1057
 It is said to live in a gap in the spatial dimension parallel to ours. It appears in mythology.
 Se dice que vive en una grieta de la dimensión espacial paralela a la nuestra. Aparece en la mitología.
-1060
-It is said to have made Pokémon that look like itself from a special ice mountain, rocks, and magma.
-Se dice que creó Pokémon parecidos a él a partir de una montaña especial de hielo, rocas y magma.
-1061
+1058
 This Pokémon is said to live in a world on the reverse side of ours, where common knowledge is distorted and strange.
 Se dice que este Pokémon vive en un mundo situado al reverso del nuestro, donde lo habitual se vuelve extraño y retorcido.
-1062
+1059
 The blooming of Gracidea flowers confers the power of flight upon it. Feelings of gratitude are the message it delivers.
 La floración de las Gracídeas le concede el poder del vuelo. El mensaje que transmite son los sentimientos de gratitud.
+1060
+It is told in mythology that this Pokémon was born before the universe even existed.
+La mitología cuenta que este Pokémon nació antes incluso de que existiera el universo.
+1061
+It is told in mythology that this Pokémon was born before the universe even existed.
+La mitología cuenta que este Pokémon nació antes incluso de que existiera el universo.
+1062
+It is told in mythology that this Pokémon was born before the universe even existed.
+La mitología cuenta que este Pokémon nació antes incluso de que existiera el universo.
 1063
 It is told in mythology that this Pokémon was born before the universe even existed.
 La mitología cuenta que este Pokémon nació antes incluso de que existiera el universo.
@@ -53920,119 +53895,119 @@ La mitología cuenta que este Pokémon nació antes incluso de que existiera el 
 It is told in mythology that this Pokémon was born before the universe even existed.
 La mitología cuenta que este Pokémon nació antes incluso de que existiera el universo.
 1078
-It is told in mythology that this Pokémon was born before the universe even existed.
-La mitología cuenta que este Pokémon nació antes incluso de que existiera el universo.
-1079
-It is told in mythology that this Pokémon was born before the universe even existed.
-La mitología cuenta que este Pokémon nació antes incluso de que existiera el universo.
-1080
-It is told in mythology that this Pokémon was born before the universe even existed.
-La mitología cuenta que este Pokémon nació antes incluso de que existiera el universo.
-1081
 Said to purify lost, forsaken souls with its flames and guide them to the afterlife. I believe its form has been influenced by the energy of the sacred mountain towering at Hisui's center.
 Se dice que purifica con sus llamas a las almas perdidas y abandonadas, guiándolas al más allá. Creo que su forma ha sido influida por la energía de la montaña sagrada que se alza en el centro de Hisui.
-1082
+1079
 Audino's sense of hearing is superb. Not even a pebble rolling along over a mile away will escape Audino's ears.
 El oído de Audino es extraordinario. Ni siquiera una piedrecilla rodando a más de un kilómetro escapará a sus oídos.
-1083
+1080
 I suspect that its well-developed legs are the result of a life spent on mountains covered in deep snow. The scent it exudes from its flower crown heartens those in proximity.
 Sospecho que sus patas tan desarrolladas son fruto de una vida pasada en montañas cubiertas de nieve profunda. El aroma que desprende de su corona floral reconforta a quienes tiene cerca.
-1084
+1081
 Known for their violence, these Pokémon have the most fights with schools of red-striped Basculin.
 Conocidos por su violencia, estos Pokémon se enfrentan con frecuencia a bancos de Basculin de la raya roja.
-1085
+1082
 Though it differs from other Basculin in several respects, including demeanor—this one is gentle—I have categorized it as a regional form given the vast array of shared qualities.
 Aunque se diferencia de otros Basculin en varios aspectos, incluido el carácter —este es manso—, lo he clasificado como una forma regional debido a la gran cantidad de rasgos que comparten.
-1086
+1083
 The colder they get, the more energetic they are. They freeze their breath to make snowballs, using them as ammo for playful snowball fights.
 Cuanto más frío hace, más activos se vuelven. Congelan su aliento para formar bolas de nieve, que usan como munición en sus guerras de nieve.
-1087
+1084
 Though it has a gentle disposition, it's also very strong. It will quickly freeze the snowball on its head before going for a headbutt.
 Aunque tiene un carácter apacible, también es muy fuerte. Congela rápidamente la bola de nieve de su cabeza antes de lanzarse a cabezazos.
-1088
+1085
 When wounded, it stops moving. It goes as still as stone to meditate, sharpening its mind and spirit.
 Cuando resulta herido, deja de moverse. Permanece inmóvil como una roca para meditar, agudizando mente y espíritu.
-1089
+1086
 Darmanitan takes this form when enraged. It won't stop spewing flames until its rage has settled, even if its body starts to melt.
 Darmanitan adopta esta forma cuando se enfurece. No dejará de expulsar llamas hasta que se calme, aunque su cuerpo empiece a derretirse.
-1090
+1087
 It's said that this Pokémon was formed when an ancient clay tablet was drawn to a vengeful spirit.
 Se dice que este Pokémon nació cuando una antigua tablilla de arcilla atrajo a un espíritu vengativo.
-1091
+1088
 A once-departed soul, returned to life in Hisui. Derives power from resentment, which rises as energy atop its head and takes on the forms of foes. In this way, Zorua vents lingering malice.
 Un alma que una vez partió y volvió a la vida en Hisui. Extrae poder del resentimiento, que asciende como energía sobre su cabeza y adopta la forma de sus enemigos. Así, Zorua desahoga su rencor persistente.
-1092
+1089
 With its disheveled white fur, it looks like an embodiment of death. Heedless of its own safety, Zoroark attacks its nemeses with a bitter energy so intense, it lacerates Zoroark's own body.
 Con su despeinado pelaje blanco, parece la encarnación misma de la muerte. Sin preocuparse por su propia seguridad, Zoroark ataca a sus enemigos con una energía de rencor tan intensa que lacera su propio cuerpo.
+1090
+The turning of the seasons changes the color and scent of this Pokémon's fur. People use it to mark the seasons.
+El cambio de las estaciones altera el color y el aroma del pelaje de este Pokémon. La gente lo usa para marcar el paso del año.
+1091
+The turning of the seasons changes the color and scent of this Pokémon's fur. People use it to mark the seasons.
+El cambio de las estaciones altera el color y el aroma del pelaje de este Pokémon. La gente lo usa para marcar el paso del año.
+1092
+The turning of the seasons changes the color and scent of this Pokémon's fur. People use it to mark the seasons.
+El cambio de las estaciones altera el color y el aroma del pelaje de este Pokémon. La gente lo usa para marcar el paso del año.
 1093
-The turning of the seasons changes the color and scent of this Pokémon's fur. People use it to mark the seasons.
-El cambio de las estaciones altera el color y el aroma del pelaje de este Pokémon. La gente lo usa para marcar el paso del año.
+They migrate according to the seasons, so some people call Sawsbuck the harbingers of spring.
+Migran siguiendo las estaciones, por eso algunos llaman a Sawsbuck los heraldos de la primavera.
 1094
-The turning of the seasons changes the color and scent of this Pokémon's fur. People use it to mark the seasons.
-El cambio de las estaciones altera el color y el aroma del pelaje de este Pokémon. La gente lo usa para marcar el paso del año.
+They migrate according to the seasons, so some people call Sawsbuck the harbingers of spring.
+Migran siguiendo las estaciones, por eso algunos llaman a Sawsbuck los heraldos de la primavera.
 1095
-The turning of the seasons changes the color and scent of this Pokémon's fur. People use it to mark the seasons.
-El cambio de las estaciones altera el color y el aroma del pelaje de este Pokémon. La gente lo usa para marcar el paso del año.
+They migrate according to the seasons, so some people call Sawsbuck the harbingers of spring.
+Migran siguiendo las estaciones, por eso algunos llaman a Sawsbuck los heraldos de la primavera.
 1096
-They migrate according to the seasons, so some people call Sawsbuck the harbingers of spring.
-Migran siguiendo las estaciones, por eso algunos llaman a Sawsbuck los heraldos de la primavera.
-1097
-They migrate according to the seasons, so some people call Sawsbuck the harbingers of spring.
-Migran siguiendo las estaciones, por eso algunos llaman a Sawsbuck los heraldos de la primavera.
-1098
-They migrate according to the seasons, so some people call Sawsbuck the harbingers of spring.
-Migran siguiendo las estaciones, por eso algunos llaman a Sawsbuck los heraldos de la primavera.
-1099
 Its conspicuous lips lure prey in as it lies in wait in the mud. When prey gets close, Stunfisk clamps its jagged steel fins down on them.
 Sus llamativos labios atraen a la presa mientras aguarda oculto en el barro. Cuando se acerca, Stunfisk la aprisiona con sus dentadas aletas de acero.
-1100
+1097
 Screaming a bloodcurdling battle cry, this huge and ferocious bird Pokémon goes out on the hunt. It blasts lakes with shock waves, then scoops up any prey that float to the water's surface.
 Lanzando un grito de guerra espeluznante, este enorme y feroz Pokémon pájaro sale de caza. Sacude los lagos con ondas de choque y recoge las presas que flotan a la superficie.
-1101
+1098
 Tornadus expels massive energy from its tail, causing severe storms. Its power is great enough to blow houses away.
 Tornadus expulsa una energía inmensa por la cola, provocando violentas tormentas. Su poder basta para arrastrar casas enteras.
-1102
+1099
 The spikes on its tail discharge immense bolts of lightning. It flies around the Unova region firing off lightning bolts.
 Las púas de su cola descargan inmensos rayos. Vuela por toda la región de Teselia lanzando relámpagos.
-1103
+1100
 Lands visited by Landorus grant such bountiful crops that it has been hailed as "The Guardian of the Fields."
 Las tierras visitadas por Landorus producen cosechas tan abundantes que se le ha llamado “el Guardián de los Campos”.
+1101
+It has foreseen that a world of truth will arrive for people and Pokémon. It strives to protect that future.
+Ha previsto que un mundo de verdad llegará para personas y Pokémon. Se esfuerza por proteger ese futuro.
+1102
+It's said that this Pokémon battles in order to protect the ideal world that will exist in the future for people and Pokémon.
+Se dice que este Pokémon lucha para proteger el mundo ideal que existirá en el futuro para personas y Pokémon.
+1103
+It has foreseen that a world of truth will arrive for people and Pokémon. It strives to protect that future.
+Ha previsto que un mundo de verdad llegará para personas y Pokémon. Se esfuerza por proteger ese futuro.
 1104
-It has foreseen that a world of truth will arrive for people and Pokémon. It strives to protect that future.
-Ha previsto que un mundo de verdad llegará para personas y Pokémon. Se esfuerza por proteger ese futuro.
+It's said that this Pokémon battles in order to protect the ideal world that will exist in the future for people and Pokémon.
+Se dice que este Pokémon lucha para proteger el mundo ideal que existirá en el futuro para personas y Pokémon.
 1105
-It's said that this Pokémon battles in order to protect the ideal world that will exist in the future for people and Pokémon.
-Se dice que este Pokémon lucha para proteger el mundo ideal que existirá en el futuro para personas y Pokémon.
-1106
-It has foreseen that a world of truth will arrive for people and Pokémon. It strives to protect that future.
-Ha previsto que un mundo de verdad llegará para personas y Pokémon. Se esfuerza por proteger ese futuro.
-1107
-It's said that this Pokémon battles in order to protect the ideal world that will exist in the future for people and Pokémon.
-Se dice que este Pokémon lucha para proteger el mundo ideal que existirá en el futuro para personas y Pokémon.
-1108
 The power that lay hidden in its body now covers its horn, turning it into a sword that can slice through anything.
 El poder oculto en su cuerpo ahora recubre su cuerno, convirtiéndolo en una espada capaz de cortar cualquier cosa.
-1109
+1106
 Its melodies are sung with a special vocalization method that can control the feelings of those who hear it.
 Sus melodías se interpretan con una técnica vocal especial capaz de controlar los sentimientos de quienes las escuchan.
+1107
+This Pokémon existed 300 million years ago. Team Plasma altered it and attached a cannon to its back.
+Este Pokémon existió hace 300 millones de años. El Team Plasma lo modificó y le acopló un cañón a la espalda.
+1108
+This Pokémon existed 300 million years ago. Team Plasma altered it and attached a cannon to its back.
+Este Pokémon existió hace 300 millones de años. El Team Plasma lo modificó y le acopló un cañón a la espalda.
+1109
+This Pokémon existed 300 million years ago. Team Plasma altered it and attached a cannon to its back.
+Este Pokémon existió hace 300 millones de años. El Team Plasma lo modificó y le acopló un cañón a la espalda.
 1110
 This Pokémon existed 300 million years ago. Team Plasma altered it and attached a cannon to its back.
 Este Pokémon existió hace 300 millones de años. El Team Plasma lo modificó y le acopló un cañón a la espalda.
 1111
-This Pokémon existed 300 million years ago. Team Plasma altered it and attached a cannon to its back.
-Este Pokémon existió hace 300 millones de años. El Team Plasma lo modificó y le acopló un cañón a la espalda.
+It appears and vanishes with a ninja's grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.
+Aparece y desaparece con la gracia de un ninja. Juega con sus enemigos usando rápidos movimientos, mientras los corta con afiladísimos shuriken de agua.
 1112
-This Pokémon existed 300 million years ago. Team Plasma altered it and attached a cannon to its back.
-Este Pokémon existió hace 300 millones de años. El Team Plasma lo modificó y le acopló un cañón a la espalda.
+It appears and vanishes with a ninja's grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.
+Aparece y desaparece con la gracia de un ninja. Juega con sus enemigos usando rápidos movimientos, mientras los corta con afiladísimos shuriken de agua.
 1113
-This Pokémon existed 300 million years ago. Team Plasma altered it and attached a cannon to its back.
-Este Pokémon existió hace 300 millones de años. El Team Plasma lo modificó y le acopló un cañón a la espalda.
+The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.
+Los dibujos de las alas de este Pokémon dependen del clima y el relieve de su hábitat. Esparce coloridas escamas.
 1114
-It appears and vanishes with a ninja's grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.
-Aparece y desaparece con la gracia de un ninja. Juega con sus enemigos usando rápidos movimientos, mientras los corta con afiladísimos shuriken de agua.
+The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.
+Los dibujos de las alas de este Pokémon dependen del clima y el relieve de su hábitat. Esparce coloridas escamas.
 1115
-It appears and vanishes with a ninja's grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.
-Aparece y desaparece con la gracia de un ninja. Juega con sus enemigos usando rápidos movimientos, mientras los corta con afiladísimos shuriken de agua.
+The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.
+Los dibujos de las alas de este Pokémon dependen del clima y el relieve de su hábitat. Esparce coloridas escamas.
 1116
 The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.
 Los dibujos de las alas de este Pokémon dependen del clima y el relieve de su hábitat. Esparce coloridas escamas.
@@ -54082,53 +54057,53 @@ Los dibujos de las alas de este Pokémon dependen del clima y el relieve de su h
 The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.
 Los dibujos de las alas de este Pokémon dependen del clima y el relieve de su hábitat. Esparce coloridas escamas.
 1132
-The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.
-Los dibujos de las alas de este Pokémon dependen del clima y el relieve de su hábitat. Esparce coloridas escamas.
+When it finds a flower it likes, it dwells on that flower its whole life long. It floats in the wind's embrace with an untroubled heart.
+Cuando encuentra una flor que le gusta, vive en ella toda su vida. Flota abrazado por el viento con el corazón en calma.
 1133
-The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.
-Los dibujos de las alas de este Pokémon dependen del clima y el relieve de su hábitat. Esparce coloridas escamas.
+When it finds a flower it likes, it dwells on that flower its whole life long. It floats in the wind's embrace with an untroubled heart.
+Cuando encuentra una flor que le gusta, vive en ella toda su vida. Flota abrazado por el viento con el corazón en calma.
 1134
-The patterns on this Pokémon's wings depend on the climate and topography of its habitat. It scatters colorful scales.
-Los dibujos de las alas de este Pokémon dependen del clima y el relieve de su hábitat. Esparce coloridas escamas.
+When it finds a flower it likes, it dwells on that flower its whole life long. It floats in the wind's embrace with an untroubled heart.
+Cuando encuentra una flor que le gusta, vive en ella toda su vida. Flota abrazado por el viento con el corazón en calma.
 1135
 When it finds a flower it likes, it dwells on that flower its whole life long. It floats in the wind's embrace with an untroubled heart.
 Cuando encuentra una flor que le gusta, vive en ella toda su vida. Flota abrazado por el viento con el corazón en calma.
 1136
-When it finds a flower it likes, it dwells on that flower its whole life long. It floats in the wind's embrace with an untroubled heart.
-Cuando encuentra una flor que le gusta, vive en ella toda su vida. Flota abrazado por el viento con el corazón en calma.
+When the flowers of a well-tended flower bed bloom, it appears and celebrates with an elegant dance.
+Cuando florecen las flores de un jardín bien cuidado, aparece y lo celebra con una elegante danza.
 1137
-When it finds a flower it likes, it dwells on that flower its whole life long. It floats in the wind's embrace with an untroubled heart.
-Cuando encuentra una flor que le gusta, vive en ella toda su vida. Flota abrazado por el viento con el corazón en calma.
+When the flowers of a well-tended flower bed bloom, it appears and celebrates with an elegant dance.
+Cuando florecen las flores de un jardín bien cuidado, aparece y lo celebra con una elegante danza.
 1138
-When it finds a flower it likes, it dwells on that flower its whole life long. It floats in the wind's embrace with an untroubled heart.
-Cuando encuentra una flor que le gusta, vive en ella toda su vida. Flota abrazado por el viento con el corazón en calma.
+When the flowers of a well-tended flower bed bloom, it appears and celebrates with an elegant dance.
+Cuando florecen las flores de un jardín bien cuidado, aparece y lo celebra con una elegante danza.
 1139
 When the flowers of a well-tended flower bed bloom, it appears and celebrates with an elegant dance.
 Cuando florecen las flores de un jardín bien cuidado, aparece y lo celebra con una elegante danza.
 1140
-When the flowers of a well-tended flower bed bloom, it appears and celebrates with an elegant dance.
-Cuando florecen las flores de un jardín bien cuidado, aparece y lo celebra con una elegante danza.
-1141
-When the flowers of a well-tended flower bed bloom, it appears and celebrates with an elegant dance.
-Cuando florecen las flores de un jardín bien cuidado, aparece y lo celebra con una elegante danza.
-1142
-When the flowers of a well-tended flower bed bloom, it appears and celebrates with an elegant dance.
-Cuando florecen las flores de un jardín bien cuidado, aparece y lo celebra con una elegante danza.
-1143
 The flower it's holding can no longer be found blooming anywhere. It's also thought to contain terrifying power.
 La flor que sostiene ya no puede encontrarse floreciendo en ningún lugar. También se cree que encierra un poder aterrador.
+1141
+In times long past, governors of castles would invite Florges to create flower gardens to embellish the castle domains.
+Hace mucho tiempo, los gobernadores de los castillos invitaban a Florges a crear jardines de flores para embellecer sus dominios.
+1142
+In times long past, governors of castles would invite Florges to create flower gardens to embellish the castle domains.
+Hace mucho tiempo, los gobernadores de los castillos invitaban a Florges a crear jardines de flores para embellecer sus dominios.
+1143
+In times long past, governors of castles would invite Florges to create flower gardens to embellish the castle domains.
+Hace mucho tiempo, los gobernadores de los castillos invitaban a Florges a crear jardines de flores para embellecer sus dominios.
 1144
 In times long past, governors of castles would invite Florges to create flower gardens to embellish the castle domains.
 Hace mucho tiempo, los gobernadores de los castillos invitaban a Florges a crear jardines de flores para embellecer sus dominios.
 1145
-In times long past, governors of castles would invite Florges to create flower gardens to embellish the castle domains.
-Hace mucho tiempo, los gobernadores de los castillos invitaban a Florges a crear jardines de flores para embellecer sus dominios.
+Historically, in the Kalos region, these Pokémon were the designated guardians of the king.
+Históricamente, en la región de Kalos, estos Pokémon eran los guardianes designados del rey.
 1146
-In times long past, governors of castles would invite Florges to create flower gardens to embellish the castle domains.
-Hace mucho tiempo, los gobernadores de los castillos invitaban a Florges a crear jardines de flores para embellecer sus dominios.
+Historically, in the Kalos region, these Pokémon were the designated guardians of the king.
+Históricamente, en la región de Kalos, estos Pokémon eran los guardianes designados del rey.
 1147
-In times long past, governors of castles would invite Florges to create flower gardens to embellish the castle domains.
-Hace mucho tiempo, los gobernadores de los castillos invitaban a Florges a crear jardines de flores para embellecer sus dominios.
+Historically, in the Kalos region, these Pokémon were the designated guardians of the king.
+Históricamente, en la región de Kalos, estos Pokémon eran los guardianes designados del rey.
 1148
 Historically, in the Kalos region, these Pokémon were the designated guardians of the king.
 Históricamente, en la región de Kalos, estos Pokémon eran los guardianes designados del rey.
@@ -54148,143 +54123,143 @@ Históricamente, en la región de Kalos, estos Pokémon eran los guardianes desi
 Historically, in the Kalos region, these Pokémon were the designated guardians of the king.
 Históricamente, en la región de Kalos, estos Pokémon eran los guardianes designados del rey.
 1154
-Historically, in the Kalos region, these Pokémon were the designated guardians of the king.
-Históricamente, en la región de Kalos, estos Pokémon eran los guardianes designados del rey.
-1155
-Historically, in the Kalos region, these Pokémon were the designated guardians of the king.
-Históricamente, en la región de Kalos, estos Pokémon eran los guardianes designados del rey.
-1156
-Historically, in the Kalos region, these Pokémon were the designated guardians of the king.
-Históricamente, en la región de Kalos, estos Pokémon eran los guardianes designados del rey.
-1157
 Females are a bit more selfish and aggressive than males. If they don't get what they want, they will torment you with their psychic abilities.
 Las hembras son algo más egoístas y agresivas que los machos. Si no consiguen lo que quieren, te atormentarán con sus poderes psíquicos.
-1158
+1155
 Once upon a time, a king with an Aegislash reigned over the land. His Pokémon eventually drained him of life, and his kingdom fell with him.
 Hubo una vez un rey que gobernó esta tierra con un Aegislash. Al final su Pokémon le absorbió la vida, y su reino cayó con él.
-1159
+1156
 A creature given to melancholy. I suspect its metallic shell developed as a result of the mucus on its skin reacting with the iron in Hisui's water.
 Una criatura propensa a la melancolía. Sospecho que su concha metálica se desarrolló por la reacción entre la mucosidad de su piel y el hierro presente en las aguas de Hisui.
-1160
+1157
 Able to freely control the hardness of its metallic shell. It loathes solitude and is extremely clingy—it will fume and run riot if those dearest to it ever leave its side.
 Capaz de controlar libremente la dureza de su concha metálica. Detesta la soledad y es extremadamente apegado: si quienes más quiere se alejan, se enfurece y arrasa con todo.
-1161
+1158
 The light that streams out from the holes in the pumpkin can hypnotize and control the people and Pokémon that see it.
 La luz que sale por los agujeros de la calabaza puede hipnotizar y controlar a las personas y Pokémon que la contemplan.
-1162
+1159
 When taking spirits to the afterlife, large Pumpkaboo prefer the spirits of adults to those of children.
 Cuando llevan espíritus al más allá, los Pumpkaboo grandes prefieren las almas de los adultos a las de los niños.
-1163
+1160
 Supersized Pumpkaboo are very partial to the spirits of people who were of similarly superior proportions.
 Los Pumpkaboo de tamaño descomunal sienten especial predilección por los espíritus de personas de corpulencia semejante.
-1164
+1161
 In the darkness of a new-moon night, Gourgeist will come knocking. Whoever answers the door will be swept off to the afterlife.
 En la oscuridad de una noche de luna nueva, Gourgeist llamará a tu puerta. Quien le abra será arrastrado al más allá.
-1165
+1162
 A large-sized Pumpkaboo evolves into a large-sized Gourgeist. Its bodily proportions also get passed on to its descendants.
 Un Pumpkaboo grande evoluciona a un Gourgeist grande. Sus proporciones corporales también se transmiten a sus descendientes.
-1166
+1163
 A supersized Pumpkaboo evolves into a supersized Gourgeist. Its bodily proportions also get passed on to its descendants.
 Un Pumpkaboo extragrande evoluciona a un Gourgeist extragrande. Sus proporciones corporales también se transmiten a sus descendientes.
-1167
+1164
 The armor of ice covering its lower jaw puts steel to shame and can shatter rocks with ease. This Pokémon barrels along steep mountain paths, cleaving through the deep snow.
 La armadura de hielo que cubre su mandíbula inferior deja en ridículo al acero y hace añicos rocas con facilidad. Este Pokémon avanza por senderos montañosos cortando la nieve profunda.
-1168
+1165
 When the horns on its head shine in seven colors, it is said to be sharing everlasting life.
 Cuando los cuernos de su cabeza brillan con siete colores, se dice que está compartiendo vida eterna.
-1169
+1166
 This is Zygarde when about 10% of its pieces have been assembled. It leaps at its opponent's chest and sinks its sharp fangs into them.
 Este es Zygarde cuando se ha reunido aproximadamente el 10% de sus fragmentos. Salta al pecho de sus rivales y les hunde sus afilados colmillos.
-1170
+1167
 This is Zygarde's perfected form. From the orifice on its chest, it radiates high-powered energy that eliminates everything.
 Esta es la forma perfecta de Zygarde. Desde la abertura de su pecho irradia una energía de enorme potencia que aniquila todo a su paso.
-1171
+1168
 Some say it can change to an even more powerful form when battling those who threaten the ecosystem.
 Algunos dicen que puede transformarse en una forma todavía más poderosa al combatir contra quienes amenazan el ecosistema.
-1172
+1169
 It can instantly create many diamonds by compressing the carbon in the air between its hands.
 Puede crear instantáneamente muchos diamantes comprimiendo el carbono del aire entre sus manos.
-1173
+1170
 It gathers things it likes and passes them through its loop to teleport them to a secret place.
 Reúne las cosas que le gustan y las hace pasar por su aro para teletransportarlas a un lugar secreto.
-1174
+1171
 The air stored inside the rachises of Decidueye's feathers insulates the Pokémon against Hisui's extreme cold. This is firm proof that evolution can be influenced by environment.
 El aire almacenado dentro del raquis de las plumas de Decidueye aísla al Pokémon del frío extremo de Hisui. Esto demuestra claramente que el entorno puede influir en la evolución.
-1175
+1172
 It creates an electric charge by rubbing its feathers together. It dances over to its enemies and delivers shocking electrical punches.
 Crea carga eléctrica al frotar sus plumas entre sí. Baila alrededor de sus enemigos y les propina impactantes puñetazos eléctricos.
-1176
+1173
 This Oricorio relaxes by swaying gently. This increases its psychic energy, which it then fires at its enemies.
 Este Oricorio se relaja balanceándose suavemente. Eso aumenta su energía psíquica, que después lanza contra sus enemigos.
-1177
+1174
 It summons the dead with its dreamy dancing. From their malice, it draws power with which to curse its enemies.
 Invoca a los muertos con su danza soñadora. Extrae poder de su malicia para maldecir a sus enemigos.
-1178
+1175
 This Pokémon intimidates opponents by striking the ground with the rocks on its neck. The moment an opponent flinches, Rockruff attacks.
 Este Pokémon intimida a sus rivales golpeando el suelo con las rocas de su cuello. En cuanto el enemigo vacila, Rockruff ataca.
-1179
+1176
 It's invigorated by powerful opponents, the stronger the better. A full-force headbutt from one of these Lycanroc can shatter giant boulders.
 Le animan los oponentes poderosos, cuanto más fuertes mejor. Un cabezazo a plena potencia de uno de estos Lycanroc puede hacer añicos rocas gigantes.
-1180
+1177
 These Pokémon have both calm and ferocious qualities. Their temperamental nature makes them a difficult species to raise.
 Estos Pokémon poseen cualidades tanto calmadas como feroces. Su naturaleza temperamental hace que sean una especie difícil de criar.
-1181
+1178
 When facing tough opponents, they get into formation. But if they get wounded in battle, they'll scatter and become solitary again.
 Cuando se enfrentan a rivales duros, se ponen en formación. Pero si resultan heridos en combate, se dispersan y vuelven a la soledad.
-1182
+1179
 Thanks to its awakened powers, it can change to the Fighting type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Lucha para adaptarse a la memoria que lleva equipada.
-1183
+1180
 Thanks to its awakened powers, it can change to the Flying type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Volador para adaptarse a la memoria que lleva equipada.
-1184
+1181
 Thanks to its awakened powers, it can change to the Poison type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Veneno para adaptarse a la memoria que lleva equipada.
-1185
+1182
 Thanks to its awakened powers, it can change to the Ground type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Tierra para adaptarse a la memoria que lleva equipada.
-1186
+1183
 Thanks to its awakened powers, it can change to the Rock type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Roca para adaptarse a la memoria que lleva equipada.
-1187
+1184
 Thanks to its awakened powers, it can change to the Bug type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Bicho para adaptarse a la memoria que lleva equipada.
-1188
+1185
 Thanks to its awakened powers, it can change to the Ghost type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Fantasma para adaptarse a la memoria que lleva equipada.
-1189
+1186
 Thanks to its awakened powers, it can change to the Steel type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Acero para adaptarse a la memoria que lleva equipada.
-1190
+1187
 Thanks to its awakened powers, it can change to the ??? type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo ??? para adaptarse a la memoria que lleva equipada.
-1191
+1188
 Thanks to its awakened powers, it can change to the Fire type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Fuego para adaptarse a la memoria que lleva equipada.
-1192
+1189
 Thanks to its awakened powers, it can change to the Water type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Agua para adaptarse a la memoria que lleva equipada.
-1193
+1190
 Thanks to its awakened powers, it can change to the Grass type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Planta para adaptarse a la memoria que lleva equipada.
-1194
+1191
 Thanks to its awakened powers, it can change to the Electric type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Eléctrico para adaptarse a la memoria que lleva equipada.
-1195
+1192
 Thanks to its awakened powers, it can change to the Psychic type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Psíquico para adaptarse a la memoria que lleva equipada.
-1196
+1193
 Thanks to its awakened powers, it can change to the Ice type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Hielo para adaptarse a la memoria que lleva equipada.
-1197
+1194
 Thanks to its awakened powers, it can change to the Dragon type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Dragón para adaptarse a la memoria que lleva equipada.
-1198
+1195
 Thanks to its awakened powers, it can change to the Dark type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Siniestro para adaptarse a la memoria que lleva equipada.
-1199
+1196
 Thanks to its awakened powers, it can change to the Fairy type to match the memory it has equipped.
 Gracias al despertar de sus poderes, puede cambiar al tipo Hada para adaptarse a la memoria que lleva equipada.
+1197
+If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
+Si su núcleo permanece expuesto, morirá pronto. Es posible que sobreviva si se le mete en una Poké Ball lo bastante rápido.
+1198
+If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
+Si su núcleo permanece expuesto, morirá pronto. Es posible que sobreviva si se le mete en una Poké Ball lo bastante rápido.
+1199
+If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
+Si su núcleo permanece expuesto, morirá pronto. Es posible que sobreviva si se le mete en una Poké Ball lo bastante rápido.
 1200
 If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
 Si su núcleo permanece expuesto, morirá pronto. Es posible que sobreviva si se le mete en una Poké Ball lo bastante rápido.
@@ -54298,47 +54273,47 @@ Si su núcleo permanece expuesto, morirá pronto. Es posible que sobreviva si se
 If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
 Si su núcleo permanece expuesto, morirá pronto. Es posible que sobreviva si se le mete en una Poké Ball lo bastante rápido.
 1204
-If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
-Si su núcleo permanece expuesto, morirá pronto. Es posible que sobreviva si se le mete en una Poké Ball lo bastante rápido.
-1205
-If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
-Si su núcleo permanece expuesto, morirá pronto. Es posible que sobreviva si se le mete en una Poké Ball lo bastante rápido.
-1206
-If its core stays exposed, it will soon die off. It's possible that it may survive if it's put into a Poké Ball quickly enough.
-Si su núcleo permanece expuesto, morirá pronto. Es posible que sobreviva si se le mete en una Poké Ball lo bastante rápido.
-1207
 Its disguise made from an old rag allowed it to avoid an attack, but the impact broke the neck of the disguise. Now everyone knows it's a Mimikyu.
 El disfraz hecho con un viejo trapo le permitió evitar un ataque, pero el impacto le rompió el cuello al muñeco. Ahora todo el mundo sabe que es un Mimikyu.
-1208
+1205
 This is Necrozma's form while it's absorbing the power of Solgaleo, making it extremely ferocious and impossible to control.
 Esta es la forma que adopta Necrozma mientras absorbe el poder de Solgaleo, volviéndose extremadamente feroz e imposible de controlar.
-1209
+1206
 Lunala no longer has a will of its own. Now under the control of Necrozma, it continuously expels all of its energy.
 Lunala ya no tiene voluntad propia. Bajo el control de Necrozma, expulsa continuamente toda su energía.
-1210
+1207
 The light pouring out from all over its body affects living things and nature, impacting them in various ways.
 La luz que brota de todo su cuerpo afecta a los seres vivos y a la naturaleza, alterándolos de diversas formas.
-1211
+1208
 It looks somehow pained as it rages around in search of light, which serves as its energy. It's apparently from another world.
 Parece estar sufriendo mientras vaga enfurecido en busca de la luz que le sirve de energía. Al parecer, procede de otro mundo.
-1212
+1209
 This gorgeous Magearna looks as it did at the time of its invention. Its luxurious decoration pleased the king's daughter.
 Este precioso Magearna tiene el aspecto que lucía en el momento de su creación. Su lujosa decoración complació a la hija del rey.
-1213
+1210
 The slightest shock is sometimes enough to get this Pokémon to spit out the Arrokuda lodged in its throat.
 A veces basta la más mínima sacudida para que este Pokémon escupa al Arrokuda que tiene atascado en la garganta.
-1214
+1211
 The half-swallowed Pikachu is so startled that it isn't struggling yet, but it's still looking for a chance to strike back.
 El Pikachu medio tragado está tan sobresaltado que todavía no forcejea, pero sigue esperando una oportunidad para contraatacar.
-1215
+1212
 It has an electrical organ on its chest. While generating electricity, it fills its surroundings with what sounds like the strumming of a bass guitar.
 Tiene un órgano eléctrico en el pecho. Mientras genera electricidad, llena el entorno con un sonido parecido al rasgueo de un bajo.
-1216
+1213
 It absorbs the life-force of those who drink it. It waits patiently, but opportunities are fleeting. It tastes so bad that it gets spat out immediately.
 Absorbe la fuerza vital de quien lo bebe. Espera con paciencia, pero las oportunidades son efímeras. Tiene un sabor tan horrible que lo escupen enseguida.
-1217
+1214
 Trainers Polteageist trusts will be allowed to experience its distinctive flavor and aroma firsthand by sampling just a tiny bit of its tea.
 Los Entrenadores en los que Polteageist confía podrán disfrutar en persona de su sabor y aroma únicos probando una diminuta cantidad de su té.
+1215
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+1216
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+1217
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1218
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54349,8 +54324,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1221
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+The cells that compose its cream fluctuated suddenly during evolution, giving the cream a sweet and tart flavor.
+Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor dulce y ácido.
 1222
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54358,8 +54333,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1224
-The cells that compose its cream fluctuated suddenly during evolution, giving the cream a sweet and tart flavor.
-Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor dulce y ácido.
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1225
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54370,8 +54345,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1228
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+The cells that compose its cream fluctuated suddenly during evolution, giving the cream an aromatic flavor.
+Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor aromático.
 1229
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54379,8 +54354,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1231
-The cells that compose its cream fluctuated suddenly during evolution, giving the cream an aromatic flavor.
-Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor aromático.
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1232
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54391,8 +54366,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1235
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+The cells that compose its cream fluctuated suddenly during evolution, giving the cream a refreshing flavor.
+Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor refrescante.
 1236
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54400,8 +54375,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1238
-The cells that compose its cream fluctuated suddenly during evolution, giving the cream a refreshing flavor.
-Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor refrescante.
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1239
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54412,8 +54387,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1242
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+The cells that compose its cream fluctuated suddenly during evolution, giving the cream a sour flavor.
+Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor agrio.
 1243
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54421,8 +54396,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1245
-The cells that compose its cream fluctuated suddenly during evolution, giving the cream a sour flavor.
-Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor agrio.
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1246
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54433,8 +54408,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1249
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+The cells that compose its cream fluctuated suddenly during evolution, giving the cream a salty flavor.
+Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor salado.
 1250
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54442,8 +54417,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1252
-The cells that compose its cream fluctuated suddenly during evolution, giving the cream a salty flavor.
-Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor salado.
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1253
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54454,8 +54429,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1256
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+The cells that compose its cream fluctuated suddenly during evolution, giving the cream a mixed flavor.
+Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor mezclado.
 1257
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54463,8 +54438,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1259
-The cells that compose its cream fluctuated suddenly during evolution, giving the cream a mixed flavor.
-Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor mezclado.
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1260
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54475,8 +54450,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1263
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+The cells that compose its cream fluctuated suddenly during evolution, giving the cream a bitter flavor.
+Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor amargo.
 1264
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54484,8 +54459,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1266
-The cells that compose its cream fluctuated suddenly during evolution, giving the cream a bitter flavor.
-Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor amargo.
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1267
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54496,8 +54471,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1270
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
+The cells that compose its cream fluctuated suddenly during evolution, giving the cream a complex flavor.
+Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor complejo.
 1271
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54505,8 +54480,8 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1273
-The cells that compose its cream fluctuated suddenly during evolution, giving the cream a complex flavor.
-Las células que forman su crema fluctuaron de repente durante la evolución, dándole un sabor complejo.
+When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
+Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1274
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
@@ -54517,55 +54492,55 @@ Cuando Alcremie está contento, la crema que segrega por las manos se vuelve má
 When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
 Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
 1277
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
-1278
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
-1279
-When Alcremie is content, the cream it secretes from its hands becomes sweeter and richer.
-Cuando Alcremie está contento, la crema que segrega por las manos se vuelve más dulce y sabrosa.
-1280
 The hair on its head connects to the surface of its brain. When this Pokémon has something on its mind, its hair chills the air around it.
 El pelo de su cabeza está conectado a la superficie de su cerebro. Cuando este Pokémon tiene algo en mente, su cabello enfría el aire a su alrededor.
-1281
+1278
 They diligently serve people and Pokémon so they can gather feelings of gratitude. The females are particularly good at babysitting.
 Sirven diligentemente a personas y Pokémon para reunir sentimientos de gratitud. Las hembras son especialmente buenas cuidando de los pequeños.
-1282
+1279
 Hunger hormones affect its temperament. Until its hunger is appeased, it gets up to all manner of evil deeds.
 Las hormonas del hambre afectan a su temperamento. Hasta que sacia su apetito, puede entregarse a toda clase de malas acciones.
-1283
+1280
 Able to cut down anything with a single strike, it became known as the Fairy King's Sword, and it inspired awe in friend and foe alike.
 Capaz de cortar cualquier cosa de un solo golpe, llegó a ser conocida como la Espada del Rey de las Hadas, e inspiraba asombro tanto en aliados como en enemigos.
-1284
+1281
 Now that it's equipped with its shield, it can shrug off impressive blows, including the attacks of Dynamax Pokémon.
 Ahora que está equipado con su escudo, puede soportar golpes impresionantes, incluso ataques de Pokémon Dinamax.
-1285
+1282
 This form of Urshifu is a strong believer in defeating foes by raining many blows down on them. Its strikes are nonstop, flowing like a river.
 Esta forma de Urshifu cree firmemente en vencer al rival a base de una lluvia de golpes. Sus ataques no se detienen, fluyen como un río.
-1286
+1283
 It's said that this Pokémon once moved a large forest,and all the Pokémon living there, to a new location overnight.
 Se dice que este Pokémon movió una vez un gran bosque, junto con todos los Pokémon que vivían en él, a un nuevo lugar en una sola noche.
-1287
+1284
 Legend says that by using its power to see all events from past to future, this Pokémon saved the creatures of a forest from a meteorite strike.
 La leyenda cuenta que, usando su poder para contemplar todos los acontecimientos del pasado y del futuro, este Pokémon salvó a las criaturas de un bosque del impacto de un meteorito.
-1288
+1285
 Clads itself in the souls of comrades that perished before fulfilling their goals of journeying upstream. No other species throughout all Hisui's rivers is Basculegion's equal.
 Se reviste con las almas de compañeros que murieron antes de completar su viaje río arriba. Ninguna otra especie de todos los ríos de Hisui iguala a Basculegion.
-1289
+1286
 When it flies to this land from across the sea, the bitter winter comes to an end. According to legend, this Pokémon's love gives rise to the budding of fresh life across Hisui.
 Cuando vuela hasta esta tierra desde allende el mar, el duro invierno llega a su fin. Según la leyenda, el amor de este Pokémon hace brotar nueva vida por todo Hisui.
+1287
+Luc-ker's Regigigas, free from the shackles that bind it.
+Luc-ker's Regigigas, free from the shackles that bind it.
+1288
+Luc-ker's Moltres in its sealed form.
+Moltres de Luc-ker en su forma sellada.
+1289
+Luc-ker's Moltres in its final form.
+Moltres de Luc-ker en su forma definitiva.
 1290
-Hitsukid's Sirfetch'd, embodiment of War, hungry for battles.
-Sirfetch'd de Hitsukid, encarnación de la Guerra, hambriento de combates.
+Hitsukid's Sirfetch'd, an embodiment of War. Hungry for battles.
+Sirfetch'd de Hitsukid, la encarnación de la Guerra. Hambriento de combates.
 1291
-Hitsukid's Muk, insatiable hunger makes this dangerous to contain.
-Muk de Hitsukid, su hambre insaciable hace peligrosa su contención.
+Hitsukid's Muk, with insatiable hunger that makes this dangerous to contain.
+Muk de Hitsukid, con un hambre insaciable que hace que sea peligroso mantenerlo contenido.
 1292
 Hitsukid's Mewtwo, formed out of true despair.
 Mewtwo de Hitsukid, formado a partir de la verdadera desesperación.
 1293
-Hitsukid's Tyranitar, destruction and chaos pursues closely.
+Hitsukid's Tyranitar, destruction and chaos pursues its target closely.
 Tyranitar de Hitsukid, destrucción y caos lo siguen de cerca.
 1294
 Hitsukid's Charizard, the sign of suffering and depression.
@@ -55022,224 +54997,224 @@ Galar
 Galarian
 Galar
 967
-Sphere Mode
-Modo Esfera
+Mega Mewtwo X
+Mega Mewtwo X
 968
-Immortal Phoenix
-Fénix Inmortal
+Mega Mewtwo Y
+Mega Mewtwo Y
 969
-Mega Mewtwo X
-Mega Mewtwo X
-970
-Mega Mewtwo Y
-Mega Mewtwo Y
-971
 Hisuian
 Hisui
-972
+970
 Spiky-Eared
 Oreja Picuda
+971
+Mega Ampharos
+Mega Ampharos
+972
+Galarian
+Galar
 973
-Mega Ampharos
-Mega Ampharos
+B
+B
 974
-Galarian
-Galar
+C
+C
 975
-B
-B
+D
+D
 976
-C
-C
+E
+E
 977
-D
-D
+F
+F
 978
-E
-E
+G
+G
 979
-F
-F
+H
+H
 980
-G
-G
+I
+I
 981
-H
-H
+J
+J
 982
-I
-I
+K
+K
 983
-J
-J
+L
+L
 984
-K
-K
+M
+M
 985
-L
-L
+N
+N
 986
-M
-M
+O
+O
 987
-N
-N
+P
+P
 988
-O
-O
+Q
+Q
 989
-P
-P
+R
+R
 990
-Q
-Q
+S
+S
 991
-R
-R
+T
+T
 992
-S
-S
+U
+U
 993
-T
-T
+V
+V
 994
-U
-U
+W
+W
 995
-V
-V
+X
+X
 996
-W
-W
+Y
+Y
 997
-X
-X
+Z
+Z
 998
-Y
-Y
+?
+?
 999
-Z
-Z
+!
+!
 1000
-?
-?
+Mega Steelix
+Mega Steelix
 1001
-!
-!
+Hisuian
+Hisui
 1002
-Mega Steelix
-Mega Steelix
+Mega Scizor
+Mega Scizor
 1003
-Hisuian
-Hisui
+Mega Heracross
+Mega Heracross
 1004
-Mega Scizor
-Mega Scizor
-1005
-Mega Heracross
-Mega Heracross
-1006
 Hisuian
 Hisui
+1005
+Galarian
+Galar
+1006
+Mega Houndoom
+Mega Houndoom
 1007
-Galarian
-Galar
+Mega Tyranitar
+Mega Tyranitar
 1008
-Mega Houndoom
-Mega Houndoom
+Mega Sceptile
+Mega Sceptile
 1009
-Mega Tyranitar
-Mega Tyranitar
+Mega Blaziken
+Mega Blaziken
 1010
-Mega Sceptile
-Mega Sceptile
+Mega Swampert
+Mega Swampert
 1011
-Mega Blaziken
-Mega Blaziken
+Galarian
+Galar
 1012
-Mega Swampert
-Mega Swampert
+Galarian
+Galar
 1013
-Galarian
-Galar
+Mega Gardevoir
+Mega Gardevoir
 1014
-Galarian
-Galar
+Mega Sableye
+Mega Sableye
 1015
-Mega Gardevoir
-Mega Gardevoir
+Mega Mawile
+Mega Mawile
 1016
-Mega Sableye
-Mega Sableye
+Mega Aggron
+Mega Aggron
 1017
-Mega Mawile
-Mega Mawile
+Mega Medicham
+Mega Medicham
 1018
-Mega Aggron
-Mega Aggron
+Mega Manectric
+Mega Manectric
 1019
-Mega Medicham
-Mega Medicham
+Mega Sharpedo
+Mega Sharpedo
 1020
-Mega Manectric
-Mega Manectric
+Mega Camerupt
+Mega Camerupt
 1021
-Mega Sharpedo
-Mega Sharpedo
+Mega Altaria
+Mega Altaria
 1022
-Mega Camerupt
-Mega Camerupt
-1023
-Mega Altaria
-Mega Altaria
-1024
 Sunny Form
 Forma Sol
-1025
+1023
 Rainy Form
 Forma Lluvia
-1026
+1024
 Snowy Form
 Forma Nieve
+1025
+Mega Banette
+Mega Banette
+1026
+Mega Absol
+Mega Absol
 1027
-Mega Banette
-Mega Banette
+Mega Glalie
+Mega Glalie
 1028
-Mega Absol
-Mega Absol
+Mega Salamence
+Mega Salamence
 1029
-Mega Glalie
-Mega Glalie
+Mega Metagross
+Mega Metagross
 1030
-Mega Salamence
-Mega Salamence
+Mega Latias
+Mega Latias
 1031
-Mega Metagross
-Mega Metagross
+Mega Latios
+Mega Latios
 1032
-Mega Latias
-Mega Latias
-1033
-Mega Latios
-Mega Latios
-1034
 Primal Kyogre
 Kyogre Primigenio
-1035
+1033
 Primal Groudon
 Groudon Primigenio
-1036
+1034
 Mega Rayquaza
 Mega Rayquaza
-1037
+1035
 Attack Forme
 Forma Ataque
-1038
+1036
 Defense Forme
 Forma Defensa
-1039
+1037
 Speed Forme
 Forma Velocidad
+1038
+Sandy Cloak
+Capa Arena
+1039
+Trash Cloak
+Capa Basura
 1040
 Sandy Cloak
 Capa Arena
@@ -55247,158 +55222,158 @@ Capa Arena
 Trash Cloak
 Capa Basura
 1042
-Sandy Cloak
-Capa Arena
-1043
-Trash Cloak
-Capa Basura
-1044
 Sunshine Form
 Forma Sol
+1043
+East Sea
+Mar Este
+1044
+East Sea
+Mar Este
 1045
-East Sea
-Mar Este
+Mega Lopunny
+Mega Lopunny
 1046
-East Sea
-Mar Este
+Mega Garchomp
+Mega Garchomp
 1047
-Mega Lopunny
-Mega Lopunny
+Mega Lucario
+Mega Lucario
 1048
-Mega Garchomp
-Mega Garchomp
-1049
-Mega Lucario
-Mega Lucario
-1050
 Luc-ker's Lucario
 Lucario de Luc-ker
+1049
+Mega Abomasnow
+Mega Abomasnow
+1050
+Mega Gallade
+Mega Gallade
 1051
-Mega Abomasnow
-Mega Abomasnow
-1052
-Mega Gallade
-Mega Gallade
-1053
 Heat Rotom
 Rotom Calor
-1054
+1052
 Wash Rotom
 Rotom Lavado
-1055
+1053
 Frost Rotom
 Rotom Frío
-1056
+1054
 Fan Rotom
 Rotom Ventilador
-1057
+1055
 Mow Rotom
 Rotom Corte
+1056
+Origin Forme
+Forma Origen
+1057
+Origin Forme
+Forma Origen
 1058
 Origin Forme
 Forma Origen
 1059
-Origin Forme
-Forma Origen
-1060
-Luc-ker's Regigigas
-Regigigas de Luc-ker
-1061
-Origin Forme
-Forma Origen
-1062
 Sky Forme
 Forma Cielo
-1063
+1060
 Fighting Type
 Tipo Lucha
-1064
+1061
 Flying Type
 Tipo Volador
-1065
+1062
 Poison Type
 Tipo Veneno
-1066
+1063
 Ground Type
 Tipo Tierra
-1067
+1064
 Rock Type
 Tipo Roca
-1068
+1065
 Bug Type
 Tipo Bicho
-1069
+1066
 Ghost Type
 Tipo Fantasma
-1070
+1067
 Steel Type
 Tipo Acero
-1071
+1068
 Unknown Type
 Tipo Desconocido
-1072
+1069
 Fire Type
 Tipo Fuego
-1073
+1070
 Water Type
 Tipo Agua
-1074
+1071
 Grass Type
 Tipo Planta
-1075
+1072
 Electric Type
 Tipo Eléctrico
-1076
+1073
 Psychic Type
 Tipo Psíquico
-1077
+1074
 Ice Type
 Tipo Hielo
-1078
+1075
 Dragon Type
 Tipo Dragón
-1079
+1076
 Dark Type
 Tipo Siniestro
-1080
+1077
 Fairy Type
 Tipo Hada
+1078
+Hisuian
+Hisui
+1079
+Mega Audino
+Mega Audino
+1080
+Hisuian
+Hisui
 1081
-Hisuian
-Hisui
-1082
-Mega Audino
-Mega Audino
-1083
-Hisuian
-Hisui
-1084
 Blue-Striped
 Raya Azul
-1085
+1082
 White-Striped
 Raya Blanca
-1086
+1083
 Galarian
 Galar
-1087
+1084
 Galarian Standard Mode
 Modo Normal de Galar
-1088
+1085
 Unovan Zen Mode
 Modo Daruma de Teselia
-1089
+1086
 Galarian Zen Mode
 Modo Daruma de Galar
-1090
+1087
 Galarian
 Galar
+1088
+Hisuian
+Hisui
+1089
+Hisuian
+Hisui
+1090
+Summer Form
+Forma Verano
 1091
-Hisuian
-Hisui
+Autumn Form
+Forma Otoño
 1092
-Hisuian
-Hisui
+Winter Form
+Forma Invierno
 1093
 Summer Form
 Forma Verano
@@ -55409,191 +55384,191 @@ Forma Otoño
 Winter Form
 Forma Invierno
 1096
-Summer Form
-Forma Verano
-1097
-Autumn Form
-Forma Otoño
-1098
-Winter Form
-Forma Invierno
-1099
 Galarian
 Galar
-1100
+1097
 Hisuian
 Hisui
+1098
+Therian Forme
+Forma Tótem
+1099
+Therian Forme
+Forma Tótem
+1100
+Therian Forme
+Forma Tótem
 1101
-Therian Forme
-Forma Tótem
-1102
-Therian Forme
-Forma Tótem
-1103
-Therian Forme
-Forma Tótem
-1104
 White Kyurem
 Kyurem Blanco
-1105
+1102
 Black Kyurem
 Kyurem Negro
-1108
+1105
 Resolute Form
 Forma Brío
-1109
+1106
 Pirouette Forme
 Forma Danza
-1110
+1107
 Shock Drive
 PiroROM
-1111
+1108
 Burn Drive
 TecnoROM
-1112
+1109
 Chill Drive
 CriogenROM
-1113
+1110
 Douse Drive
 HidroROM
-1115
+1112
 Ash-Greninja
 Greninja Ash
-1116
+1113
 Archipelago Pattern
 Patrón Archipiélago
-1117
+1114
 Continental Pattern
 Patrón Continental
-1118
+1115
 Elegant Pattern
 Patrón Elegante
-1119
+1116
 Garden Pattern
 Patrón Floral
-1120
+1117
 High Plains Pattern
 Patrón Altiplano
-1121
+1118
 Icy Snow Pattern
 Patrón Nevada
-1122
+1119
 Jungle Pattern
 Patrón Jungla
-1123
+1120
 Marine Pattern
 Patrón Marino
-1124
+1121
 Modern Pattern
 Patrón Moderno
-1125
+1122
 Monsoon Pattern
 Patrón Monzón
-1126
+1123
 Ocean Pattern
 Patrón Océano
-1127
+1124
 Polar Pattern
 Patrón Polar
-1128
+1125
 River Pattern
 Patrón Río
-1129
+1126
 Sandstorm Pattern
 Patrón Tormenta Arena
-1130
+1127
 Savanna Pattern
 Patrón Sabana
-1131
+1128
 Sun Pattern
 Patrón Solar
-1132
+1129
 Tundra Pattern
 Patrón Tundra
-1133
+1130
 Fancy Pattern
 Patrón Fantasía
-1134
+1131
 Poké Ball Pattern
 Patrón Poké Ball
+1132
+Yellow Flower
+Flor Amarilla
+1133
+Orange Flower
+Flor Naranja
+1134
+Blue Flower
+Flor Azul
 1135
-Yellow Flower
-Flor Amarilla
+White Flower
+Flor Blanca
 1136
-Orange Flower
-Flor Naranja
-1137
-Blue Flower
-Flor Azul
-1138
-White Flower
-Flor Blanca
-1139
 Yellow Flower
 Flor Amarilla
-1140
+1137
 Orange Flower
 Flor Naranja
-1141
+1138
 Blue Flower
 Flor Azul
-1142
+1139
 White Flower
 Flor Blanca
-1143
+1140
 Eternal Flower
 Flor Eterna
-1144
+1141
 Yellow Flower
 Flor Amarilla
-1145
+1142
 Orange Flower
 Flor Naranja
-1146
+1143
 Blue Flower
 Flor Azul
-1147
+1144
 White Flower
 Flor Blanca
-1148
+1145
 Heart Trim
 Corte Corazón
-1149
+1146
 Star Trim
 Corte Estrella
-1150
+1147
 Diamond Trim
 Corte Diamante
-1151
+1148
 Debutante Trim
 Corte Debutante
-1152
+1149
 Matron Trim
 Corte Señora
-1153
+1150
 Dandy Trim
 Corte Caballero
-1154
+1151
 La Reine Trim
 Corte Reina
-1155
+1152
 Kabuki Trim
 Corte Kabuki
-1156
+1153
 Pharaoh Trim
 Corte Faraón
-1157
+1154
 Female
 Hembra
-1158
+1155
 Blade Forme
 Forma Filo
+1156
+Hisuian
+Hisui
+1157
+Hisuian
+Hisui
+1158
+Average Size
+Tamaño Mediano
 1159
-Hisuian
-Hisui
+Large Size
+Tamaño Grande
 1160
-Hisuian
-Hisui
+Super Size
+Tamaño Extra Grande
 1161
 Average Size
 Tamaño Mediano
@@ -55604,212 +55579,212 @@ Tamaño Grande
 Super Size
 Tamaño Extra Grande
 1164
-Average Size
-Tamaño Mediano
-1165
-Large Size
-Tamaño Grande
-1166
-Super Size
-Tamaño Extra Grande
-1167
 Hisuian
 Hisui
-1168
+1165
 Active Mode
 Modo Activo
-1169
+1166
 10% Forme
 Forma 10%
-1170
+1167
 Complete Forme
 Forma Completa
-1172
+1169
 Mega Diancie
 Mega Diancie
-1173
+1170
 Hoopa Unbound
 Hoopa Desatado
-1174
+1171
 Hisuian
 Hisui
-1175
+1172
 Pom-Pom Style
 Estilo Animado
-1176
+1173
 Pa'u Style
 Estilo Plácido
-1177
+1174
 Sensu Style
 Estilo Refinado
-1179
+1176
 Midnight Form
 Forma Nocturna
-1180
+1177
 Dusk Form
 Forma Crepuscular
-1181
+1178
 School Form
 Forma Banco
-1182
+1179
 Type: Fighting
 Tipo: Lucha
-1183
+1180
 Type: Flying
 Tipo: Volador
-1184
+1181
 Type: Poison
 Tipo: Veneno
-1185
+1182
 Type: Ground
 Tipo: Tierra
-1186
+1183
 Type: Rock
 Tipo: Roca
-1187
+1184
 Type: Bug
 Tipo: Bicho
-1188
+1185
 Type: Ghost
 Tipo: Fantasma
-1189
+1186
 Type: Steel
 Tipo: Acero
-1190
+1187
 Type: Unknown
 Tipo: Desconocido
-1191
+1188
 Type: Fire
 Tipo: Fuego
-1192
+1189
 Type: Water
 Tipo: Agua
-1193
+1190
 Type: Grass
 Tipo: Planta
-1194
+1191
 Type: Electric
 Tipo: Eléctrico
-1195
+1192
 Type: Psychic
 Tipo: Psíquico
-1196
+1193
 Type: Ice
 Tipo: Hielo
-1197
+1194
 Type: Dragon
 Tipo: Dragón
-1198
+1195
 Type: Dark
 Tipo: Siniestro
-1199
+1196
 Type: Fairy
 Tipo: Hada
-1200
+1197
 Red Core
 Núcleo Rojo
-1201
+1198
 Orange Core
 Núcleo Naranja
-1202
+1199
 Yellow Core
 Núcleo Amarillo
-1203
+1200
 Green Core
 Núcleo Verde
-1204
+1201
 Blue Core
 Núcleo Azul
-1205
+1202
 Indigo Core
 Núcleo Índigo
-1206
+1203
 Violet Core
 Núcleo Violeta
-1207
+1204
 Busted Form
 Forma Descubierta
-1208
+1205
 Dusk Mane
 Melena Crepuscular
-1209
+1206
 Dawn Wings
 Alas del Alba
-1210
+1207
 Ultra Necrozma
 Ultra-Necrozma
-1212
+1209
 Original Color
 Color Original
-1213
+1210
 Gulping Form
 Forma Engullida
-1214
+1211
 Gorging Form
 Forma Atragantada
-1215
+1212
 Low Key Form
 Forma Grave
-1216
+1213
 Antique Form
 Forma Auténtica
-1217
+1214
 Antique Form
 Forma Auténtica
-1224
+1221
 Ruby Cream
 Crema de Fresa
-1231
+1228
 Matcha Cream
 Crema Matcha
-1238
+1235
 Mint Cream
 Crema de Menta
-1245
+1242
 Lemon Cream
 Crema de Limón
-1252
+1249
 Salted Cream
 Crema Salada
-1259
+1256
 Ruby Swirl
 Remolino de Fresa
-1266
+1263
 Caramel Swirl
 Remolino de Caramelo
-1273
+1270
 Rainbow Swirl
 Remolino Arcoíris
-1280
+1277
 Noice Face
 Cara Deshielo
-1281
+1278
 Female
 Hembra
-1282
+1279
 Hangry Mode
 Modo Voraz
-1283
+1280
 Crowned Sword
 Espada Suprema
-1284
+1281
 Crowned Shield
 Escudo Supremo
-1285
+1282
 Rapid Strike Style
 Estilo Fluido
-1286
+1283
 Ice Rider
 Jinete Glacial
-1287
+1284
 Shadow Rider
 Jinete Espectral
-1288
+1285
 Female
 Hembra
-1289
+1286
 Therian Forme
 Forma Tótem
+1287
+Luc-ker's Regigigas
+Regigigas de Luc-ker
+1288
+Sphere Mode
+Modo Esfera
+1289
+Immortal Phoenix
+Fénix Inmortal
 1290
 War
 Guerra
@@ -59638,7 +59613,7 @@ El usuario ataca golpeando al objetivo con su cuerpo. El daño aumenta según la
 The user kicks the target with lightning-like movement. It lowers the target's Defense.
 El usuario patea al objetivo con movimientos rápidos como el relámpago. Reduce la Defensa del objetivo.
 201
-The user attacks with a fiery forehead. The user lowers its Defense, Sp. Def, and Speed.
+With a fiery forehead, the user hurls itself at the foe. It lowers the user's Defense, Sp. Def, and Speed.
 El usuario se lanza de cabeza envuelto en llamas. Baja su propia Defensa, Defensa Especial y Velocidad.
 202
 The target is razed by a fiery explosion. The user must rest on the next turn, however.
@@ -59716,7 +59691,7 @@ El usuario ataca al enemigo con una llama explosiva. También daña a los Pokém
 The user bites with flame-cloaked fangs. It may also make the target flinch or leave it burned.
 El usuario muerde con colmillos envueltos en llamas. También puede hacer retroceder o quemar al objetivo.
 227
-The user cloaks itself in flame and charges at the target. It may also leave the target with a burn.
+The user cloaks itself in fire and charges at the target. It may also leave the target with a burn.
 El usuario se envuelve en llamas y embiste al objetivo. También puede dejarlo quemado.
 228
 The user attacks the foe with fire. The target's held Berry becomes burnt up and unusable.
@@ -61264,7 +61239,7 @@ Tras realizar su ataque, el usuario regresa rápidamente para intercambiar su pu
 The user lashes out at the target with ruinous claws. This may also leave the target poisoned, paralyzed, or asleep.
 El usuario arremete contra el objetivo con garras devastadoras. También puede dejarlo envenenado, paralizado o dormido.
 743
-Cloaking itself in psychic energy, the user slams into the target. This also boosts the user’s Defense stat.
+Cloaking itself in psychic energy, the user slams into the target. This also boosts the user's Defense stat.
 Rodeado de energía psíquica, el usuario se lanza contra el objetivo. Esto también aumenta la Defensa del usuario.
 744
 The user swaps its Attack and Defense stats.
@@ -61276,7 +61251,7 @@ El usuario blande sus hachas de piedra contra el objetivo. Las astillas de roca 
 The user attacks by wrapping opposing Pokémon in fierce winds brimming with love and hate. This may also lower their Attack stats.
 El usuario ataca envolviendo a los Pokémon rivales en feroces vientos rebosantes de amor y odio. También puede bajar su Ataque.
 747
-The user attacks by emitting a mysterious power. This also boosts the user’s Sp. Atk stat.
+The user attacks by emitting a mysterious power. This also boosts the user's Sp. Atk stat.
 El usuario ataca emitiendo un poder misterioso. Esto también aumenta el Ataque Especial del usuario.
 748
 The user rampages around spewing flames for two to three turns. The user then becomes confused.
@@ -61294,22 +61269,22 @@ El usuario lanza enormes bloques de hielo al objetivo para causarle daño. Tambi
 The user performs an intense dance to usher in victory, boosting its Attack, Defense, and Speed stats.
 El usuario realiza una danza intensa para abrirse paso hacia la victoria, aumentando su Ataque, Defensa y Velocidad.
 753
-The user smashes into the target in a full-body tackle. This also lowers the user’s Defense and Sp. Def stats.
+The user smashes into the target in a full-body tackle. This also lowers the user's Defense and Sp. Def stats.
 El usuario se estrella contra el objetivo con una carga de cuerpo entero. Esto también baja la Defensa y la Defensa Especial del usuario.
 754
-The user launches countless toxic barbs to inflict damage. This may also poison the target. This move’s power is doubled if the target is already poisoned.
+The user launches countless toxic barbs to inflict damage. This may also poison the target. This move's power is doubled if the target is already poisoned.
 El usuario lanza incontables púas tóxicas para causar daño. También puede envenenar al objetivo. La potencia de este movimiento se duplica si el objetivo ya está envenenado.
 755
 The user slashes the target with aura-enriched wings. This also boosts the user's Speed stat. This move has a heightened chance of landing a critical hit.
 El usuario desgarra al objetivo con alas cargadas de aura. Esto también aumenta la Velocidad del usuario. Este movimiento tiene más probabilidad de asestar un golpe crítico.
 756
-The user attacks the target with spine-chilling resentment. This also lowers the target’s Attack stat.
+The user attacks the target with spine-chilling resentment. This also lowers the target's Attack stat.
 El usuario ataca al objetivo con un rencor escalofriante. Esto también baja el Ataque del objetivo.
 757
 The user makes its skin as hard as an iron shield, sharply boosting its Defense stat.
 El usuario endurece su piel hasta volverla como un escudo de hierro, aumentando mucho su Defensa.
 758
-The user kicks, then fires three arrows. This move has a heightened chance of landing a critical hit and may also lower the target’s Defense stat or make it flinch.
+The user kicks, then fires three arrows. This move has a heightened chance of landing a critical hit and may also lower the target's Defense stat or make it flinch.
 El usuario da una patada y luego dispara tres flechas. Este movimiento tiene más probabilidad de asestar un golpe crítico y también puede bajar la Defensa del objetivo o hacerlo retroceder.
 759
 The user attacks with myriad fireballs. This may also leave the target with a burn. This move's power is doubled if the target has a status condition.
@@ -61342,7 +61317,7 @@ El usuario ataca abalanzándose sobre el objetivo. Esto también baja la Velocid
 The user covers its feet in thin ice and twirls around, slamming into the target. This move's spinning motion also destroys the terrain.
 El usuario cubre sus pies con una fina capa de hielo y gira sobre sí mismo, lanzándose contra el objetivo. El movimiento giratorio de esta técnica también destruye el campo.
 769
-The user attacks the target by showering it with water that’s so cold it saps the target’s power. This also lowers the target’s Attack stat.
+The user attacks the target by showering it with water that's so cold it saps the target's power. This also lowers the target's Attack stat.
 El usuario ataca al objetivo empapándolo con un agua tan fría que le roba fuerzas. Esto también baja el Ataque del objetivo.
 900
 The user attacks the target 5 times.
@@ -68623,7 +68598,7 @@ Una escama gruesa y resistente. Algunos Pokémon de tipo Dragón pueden llevar e
 A transparent device filled with all sorts of data. It was produced by Silph Co.
 Un dispositivo transparente lleno de toda clase de datos. Fue fabricado por Silph S.A.
 205
-A transparent device overflowing with dubious data.  Its producer is unknown.
+A transparent device overflowing with dubious data. Its producer is unknown.
 Un dispositivo transparente rebosante de datos dudosos. Su fabricante es desconocido.
 206
 A protective item of some sort. It is extremely stiff and heavy. It is loved by a certain Pokémon.
@@ -70015,7 +69990,7 @@ Un caramelo repleto de energía. Al consumirlo, otorga a un solo Pokémon una ca
 A patch that allows a Pokémon with a regular Ability to have a rare Ability.
 Un parche que permite que un Pokémon con una habilidad común pase a tener una habilidad rara.
 669
-Pewter City’s famous crunchy snack. They can be used to heal all status conditions of a single Pokémon.
+Pewter City's famous crunchy snack. They can be used to heal all status conditions of a single Pokémon.
 El famoso tentempié crujiente de Ciudad Plateada. Puede usarse para curar todos los problemas de estado de un solo Pokémon.
 670
 Honey produced by Dynamax Vespiquen. Revives and fully restores the HP of fainted Pokémon.
@@ -71105,8 +71080,8 @@ Vista Lince
 Hyper Cutter
 Corte Fuerte
 53
-Recogida
 Pickup
+Recogida
 54
 Truant
 Ausente
@@ -72059,7 +72034,7 @@ Crecimiento de Erika
 Red's Destiny
 Destino de Rojo
 564
-Red’s Fighting Spirit
+Red's Fighting Spirit
 Espíritu de Lucha de Rojo
 565
 Blue's Triumph
@@ -73110,7 +73085,7 @@ Los movimientos pueden usarse sin importar las habilidades.
 Boosts the likelihood of added effects appearing.
 Aumenta la probabilidad de que se activen efectos adicionales.
 400
-A body of pure, solid gold gives the Pokémon full immunity to other Pokémon’s status moves.
+A body of pure, solid gold gives the Pokémon full immunity to other Pokémon's status moves.
 Un cuerpo de oro puro y macizo otorga al Pokémon inmunidad total a los movimientos de estado de otros Pokémon.
 401
 Reduces all special damage by 80%, but can't be KOed by a physical attack.
@@ -74348,8 +74323,8 @@ del Team Rocket
 Team Rocket's
 del Team Rocket
 241
-Pokémon Trainer
-Entrenador Pokémon
+Baseball Fan
+Aficionado al Béisbol
 242
 Pokémon Trainer
 Entrenador Pokémon
@@ -74357,50 +74332,44 @@ Entrenador Pokémon
 Pokémon Trainer
 Entrenador Pokémon
 244
-Baseball Fan
-Aficionado al Béisbol
+Pokémon Trainer
+Entrenador Pokémon
 245
 Pokémon Trainer
 Entrenador Pokémon
 246
-Legendary Pokémon
-Pokémon Legendario
+Aether Branch Chief
+Director de la sucursal de la Fundación Æther
 247
-Legendary Pokémon
-Pokémon Legendario
+Golfer
+Golfista
 248
-Legendary Pokémon
-Pokémon Legendario
+Pokémon Trainer
+Entrenador Pokémon
 249
-Legendary Pokémon
-Pokémon Legendario
+Pokémon Trainer
+Entrenador Pokémon
 250
-Legendary Pokémon
-Pokémon Legendario
+Pokémon Trainer
+Entrenador Pokémon
 251
+Pokémon Trainer
+Entrenador Pokémon
+252
 Legendary Pokémon
 Pokémon Legendario
-252
-Gigantamax Pokémon
-Pokémon Gigamax
 253
-Gigantamax Pokémon
-Pokémon Gigamax
+Legendary Pokémon
+Pokémon Legendario
 254
-Gigantamax Pokémon
-Pokémon Gigamax
+Legendary Pokémon
+Pokémon Legendario
 255
 Dynamax Pokémon
 Pokémon Dinamax
 256
-Gigantamax Pokémon
-Pokémon Gigamax
-257
 Eternamax
 Eternamax
-258
-Gigantamax Pokémon
-Pokémon Gigamax
 300
 Roaring Fighter
 Luchador Rugiente
@@ -80699,7 +80668,7 @@ Route 38
 Ruta 38
 Goldenrod City
 Ciudad Trigal
-Pokemon Swap Meet
+Pokémon Swap Meet
 Mercadillo Pokémon
 Route 35
 Ruta 35
@@ -80833,7 +80802,7 @@ Sootopolis City
 Arrecípolis
 Pacifidlog Town
 Pueblo Oromar
-Hoenn Pokemon League
+Hoenn Pokémon League
 Liga Pokémon de Hoenn
 Ever Grande Conference
 Conferencia Verdegal
@@ -80923,8 +80892,8 @@ Route 222
 Ruta 222
 Sunnyshore City
 Ciudad Marina
-Sinnoh Pokémon League
-Liga Pokémon de Sinnoh
+Lily of the Valley Island
+Isla Lirio del Valle
 Route 229
 Ruta 229
 Resort Area
@@ -80949,8 +80918,12 @@ Castelia City
 Ciudad Porcelana
 Club Battle
 Club de Combate
+Desert Resort
+Desierto Resort
 Nimbasa City
 Ciudad Mayólica
+Driftveil Drawbridge
+Puente Levadizo de Ciudad Fayenza
 Driftveil City
 Ciudad Fayenza
 Milos Island
@@ -80971,6 +80944,8 @@ Twist Mountain
 Monte Tuerca
 Icirrus City
 Ciudad Teja
+Icirrus Cave
+Cueva Teja
 Route 9
 Ruta 9
 Virbank City
@@ -80983,16 +80958,16 @@ Opelucid City
 Ciudad Caolín
 Vetress City
 Ciudad Vetusta
+Pledge Grove
+Arboleda Juramento
 Aspertia City
 Ciudad Engobe
 White Ruins
 Ruinas Blancas
-Pledge Grove
-Arboleda Juramento
-Icirrus Cave
-Cueva Teja
 Lumiose City
 Ciudad Luminalia
+Lumiose Gate
+Puerta de Ciudad Luminalia
 Santalune City
 Ciudad Novarte
 Camphrier Town
@@ -81029,8 +81004,6 @@ Snowbelle City
 Ciudad Fractal
 Melemele Forest
 Bosque de Melemele
-Melemele Meadow
-Pradera de Melemele
 Iki Town
 Pueblo Lilii
 Hau'oli City
@@ -81047,10 +81020,10 @@ Paniola Ranch
 Rancho Ohana
 Brooklet Hill
 Colina Saltagua
-Lush Jungle
-Jungla Umbría
 Wela Volcano Park
 Parque Volcán Wela
+Lush Jungle
+Jungla Umbría
 Royal Avenue
 Avenida Royal
 Ruins of Life
@@ -81065,14 +81038,14 @@ Ruins of Abundance
 Ruinas de la Abundancia
 Malie City
 Ciudad Malíe
-Mount Hokulani
-Monte Hokulani
-Hokulani Observatory
-Observatorio Hokulani
 Mount Lanakila
 Monte Lanakila
 Mount Lanakila Cave
 Cueva del Monte Lanakila
+Mount Hokulani
+Monte Hokulani
+Hokulani Observatory
+Observatorio Hokulani
 Seafolk Village
 Aldea Marina
 Poni Wilds
@@ -81083,14 +81056,12 @@ Poni Breaker Coast
 Costa Escarpada de Poni
 Ruins of Hope
 Ruinas de la Esperanza
-Manalo Stadium
-Estadio de Manalo
 Vast Poni Canyon
 Cañón de Poni
 Altar of the Sunne
 Altar de la Luna
-Thrifty Megamart
-Supermercado Echaganga
+Manalo Stadium
+Estadio de Manalo
 [20]
 Indigo League
 Liga Índigo
@@ -81106,7 +81077,7 @@ Blimp Service
 Servicio de Dirigible
 Burned Mansion
 Mansión Quemada
-Pokemon Lab
+Pokémon Lab
 Laboratorio Pokémon
 Cinnabar Gym
 Gimnasio de Isla Canela
@@ -81192,8 +81163,8 @@ Dewford Gym
 Gimnasio de Pueblo Azuliza
 Contest Hall
 Sala de Concursos
-Slateport Museum
-Museo de Portual
+Oceanic Museum
+Museo Oceánico
 Slateport Market
 Mercado de Portual
 Mirage Kingdom
@@ -81216,12 +81187,10 @@ Izabe Cave
 Cueva Izabe
 Sootopolis Gym
 Gimnasio de Arrecípolis
-Hoenn Pokemon League
+Hoenn Pokémon League
 Liga Pokémon de Hoenn
 Flute Cup
 Copa Flauta
-Pokémon Lab
-Laboratorio Pokémon
 Oreburgh Gate
 Puerta Pirita
 Oreburgh Gym
@@ -81262,102 +81231,140 @@ Sunnyshore Gym
 Gimnasio de Ciudad Marina
 Sunnyshore Lighthouse
 Faro de Ciudad Marina
-Dreamyard
-Solar de los Sueños
-Wellspring Cave
-Cueva Manantial
+Sinnoh Pokémon League
+Liga Pokémon de Sinnoh
+Striaton Gym
+Gimnasio de Ciudad Gres
 Nacrene Gym
 Gimnasio de Ciudad Esmalte
 Castelia Gym
 Gimnasio de Ciudad Porcelana
-Club Battle
-Club de Combate
+Poké Ball Factory
+Fábrica de Poké Balls
+Flower Shop
+Floristería
+Art Gallery
+Galería
+Colossus Ruins
+Ruinas Coloso
+Battle Stadiums
+Estadios de Combate
+Musical Theater
+Teatro Musical
 Battle Subway
 Metro Batalla
+Nimbasa Gym
+Gimnasio de Ciudad Mayólica
+Driftveil Drawbridge
+Puente Levadizo de Ciudad Fayenza
+Driftveil Gym
+Gimnasio de Ciudad Fayenza
+Driftveil Market
+Mercado de Ciudad Fayenza
 Driftveil Battle House
 Casa Batalla de Ciudad Fayenza
-Mistralton Cave
-Cueva Loza
 Mistralton Gym
 Gimnasio de Ciudad Loza
-Mistralton Tower
-Torre Loza
+Twist Mountain
+Monte Tuerca
 Icirrus Cave
 Cueva Teja
 Virbank Ferry
 Ferri de Ciudad Hormigón
 Shopping Mall Nine
 Centro Comercial R9
+Gem Shop
+Tienda de Gemas
 Virbank Gym
 Gimnasio de Ciudad Hormigón
-Undella Bay
-Bahía Arenisca
-Unova Pokemon League
+Cynthia's Villa
+Villa de Cintia
+Junior Cup
+Copa Júnior
+Abyssal Ruins
+Templo Submarino
+Opelucid Gym
+Gimnasio de Ciudad Caolín
+Unova Pokémon League
 Liga Pokémon de Teselia
-Pledge Grove
-Arboleda Juramento
 Aspertia Gym
 Gimnasio de Ciudad Engobe
+Kalos Pokémon League
+Liga Pokémon de Kalos
+Lysandre Café
+Café Lysandre
+Herb Shop
+Herboristería
 Lumiose Gym
 Gimnasio de Ciudad Luminalia
+Poké Ball Shop
+Tienda de Poké Balls
+Professor Sycamore's Lab
+Laboratorio del Profesor Ciprés
+Lumiose Pokémon Center
+Centro Pokémon de Ciudad Luminalia
+Lumiose Gate
+Puerta de Ciudad Luminalia
 Santalune Gym
 Gimnasio de Ciudad Novarte
+Santalune Pokémon Center
+Centro Pokémon de Ciudad Novarte
+Camphrier Pokémon Center
+Centro Pokémon de Pueblo Vánitas
+Battle Chateau
+Bastión Batalla
+Cyllage Pokémon Center
+Centro Pokémon de Ciudad Relieve
 Cyllage Gym
 Gimnasio de Ciudad Relieve
-Reflection Cave
-Cueva Reflejo
+Geosenge Pokémon Center
+Centro Pokémon de Pueblo Petroglifo
 Shalour Gym
 Gimnasio de Ciudad Yantra
+Battle Festival
+Festival de Combate
+Shalour Pokémon Center
+Centro Pokémon de Ciudad Yantra
 Coumarine Gym
 Gimnasio de Ciudad Romantis
 Laverre Gym
 Gimnasio de Ciudad Fresco
+Dendemille Pokémon Center
+Centro Pokémon de Pueblo Tempera
 Frost Cavern
 Caverna Helada
 Anistar Gym
 Gimnasio de Ciudad Fluxus
 Greninja Master
 Maestro Greninja
-Terminus Cave
-Cueva Desenlace
+Couriway Pokémon Center
+Centro Pokémon de Pueblo Cromlech
 Snowbelle Gym
 Gimnasio de Ciudad Fractal
+Snowbelle Pokémon Center
+Centro Pokémon de Ciudad Fractal
 Trainer's School
 Escuela de Entrenadores
 Kukui's House
 Casa de Kukui
+Melemele Forest
+Bosque de Melemele
 Melemele Meadow
 Pradera de Melemele
 Shopping Mall
 Centro Comercial
-Verdant Cavern
-Cueva Sotobosque
-Paniola Ranch
-Rancho Ohana
-Brooklet Hill
-Colina Saltagua
 Lush Jungle
 Jungla Umbría
-Wela Volcano Park
-Parque Volcán Wela
 Battle Royal Dome
 Cúpula Royal
-Ruins of Abundance
-Ruinas de la Abundancia
+Thrifty Megamart
+Supermercado Echaganga
 Kantonian Gym
 Gimnasio Kantoniano
 Hokulani Observatory
 Observatorio Hokulani
-Mount Lanakila Cave
-Cueva del Monte Lanakila
-Ruins of Hope
-Ruinas de la Esperanza
-Alola Pokemon League
+Alola Pokémon League
 Liga Pokémon de Alola
-Altar of the Sunne
-Altar de la Luna
-Thrifty Megamart
-Supermercado Echaganga
 [21]
 1
 Intro
@@ -83502,7 +83509,7 @@ Ruta 7
 Clubsplosion
 Club Explosion
 715
-Clubsplosion  Room
+Clubsplosion Room
 Sala del Club Explosion
 716
 Mistralton Tower 1F
@@ -83673,53 +83680,53 @@ Gimnasio de Ciudad Engobe
 White Ruins
 Ruinas Blancas
 772
-Pallet Town-Red
-Pueblo Paleta-Rojo
+Pallet Town - Red
+Pueblo Paleta - Rojo
 773
-Viridian Gym-Blue
-Gimnasio de Ciudad Verde-Azul
+Viridian Gym - Blue
+Gimnasio de Ciudad Verde - Azul
 774
 Mt. Coronet
 Monte Corona
 775
-Indigo Plateau-Green
-Meseta Añil-Verde
+Indigo Plateau - Green
+Meseta Añil - Verde
 776
-Viridian Forest-Yellow
-Bosque Verde-Amarillo
+Viridian Forest - Yellow
+Bosque Verde - Amarillo
 777
-New Bark Town-Gold
-Pueblo Primavera-Oro
+New Bark Town - Gold
+Pueblo Primavera - Oro
 778
-Viridian City-Silver
-Ciudad Verde-Plata
+Viridian City - Silver
+Ciudad Verde - Plata
 779
-Ecruteak City-Crystal
-Ciudad Iris-Cristal
+Ecruteak City - Crystal
+Ciudad Iris - Cristal
 780
-Slateport City-Ruby
-Ciudad Portual-Rubí
+Slateport City - Ruby
+Ciudad Portual - Rubí
 781
-Littleroot Town-Sapphire
-Pueblo Littleroot-Zafiro
+Littleroot Town - Sapphire
+Pueblo Littleroot - Zafiro
 782
-Battle Tower-Emerald
-Torre Batalla-Esmeralda
+Battle Tower - Emerald
+Torre Batalla - Esmeralda
 783
-Iron Island-Diamond
-Isla Hierro-Diamante
+Iron Island - Diamond
+Isla Hierro - Diamante
 784
-Pastoria City-Pearl
-Ciudad Pradera-Perla
+Pastoria City - Pearl
+Ciudad Pradera - Perla
 785
-Mt. Coronet-Platinum
-Monte Corona-Platino
+Mt. Coronet - Platinum
+Monte Corona - Platino
 786
-Unova Pokemon League-Black
-Liga Pokémon de Teselia-Negro
+Unova Pokemon League - Black
+Liga Pokémon de Teselia - Negro
 787
-Nimbasa City-White
-Ciudad Mayólica-Blanco
+Nimbasa City - White
+Ciudad Mayólica - Blanco
 788
 Route 19 House
 Casa de la Ruta 19
@@ -83730,11 +83737,11 @@ Kalos
 Kalos
 Kalos
 791
-Aspertia City-Whitley
-Ciudad Engobe-Whitley
+Aspertia City - Whitley
+Ciudad Engobe - Whitley
 792
-Virbank City-Blake
-Ciudad Hormigón-Blake
+Virbank City - Blake
+Ciudad Hormigón - Blake
 793
 Lumiose City
 Ciudad Luminalia
@@ -83994,11 +84001,11 @@ Gimnasio de Ciudad Luminalia
 Prism Tower
 Torre Prisma
 879
-Geosenge Town-X
-Pueblo Petroglifo-X
+Geosenge Town - X
+Pueblo Petroglifo - X
 880
-Shalour City-Y
-Ciudad Yantra-Y
+Shalour City - Y
+Ciudad Yantra - Y
 881
 Driftveil Battle House
 Casa Batalla de Ciudad Fayenza
@@ -84132,11 +84139,11 @@ Ultraespacio
 Mount Lanakila
 Monte Lanakila
 925
-Iki Town-Sun
-Pueblo Lilii-Sol
+Iki Town - Sun
+Pueblo Lilii - Sol
 926
-Aether Paradise-Moon
-Paraíso Æther-Luna
+Aether Paradise - Moon
+Paraíso Æther - Luna
 927
 Royal Avenue
 Avenida Royal
@@ -84276,11 +84283,11 @@ Tienda Pokémon
 Stow-on-Side Stadium
 Estadio de Pueblo Ladera
 973
-Tower Summit-Henry
-Cima de la Torre-Henry
+Tower Summit - Henry
+Cima de la Torre - Henry
 974
-Slumbering Weald-Casey
-Bosque Oniria-Casey
+Slumbering Weald - Casey
+Bosque Oniria - Casey
 975
 Route 7
 Ruta 7
@@ -84335,6 +84342,18 @@ Ruta 20
 992
 Route 20 Cave
 Cueva de la Ruta 20
+993
+Alternate Universe
+Universo Alternativo
+994
+Wyndon?
+Ciudad Puntera
+995
+Wyndon Stadium?
+¿Estadio de Ciudad Puntera?
+996
+Stadium
+Estadio
 [22]
 How are your Pokémon doing?\mMy \TP's really energetic. It's a handful!\mOh yeah, I managed to beat a tough \TE.\mI need to make my party stronger.
 ¿Cómo están tus Pokémon?\mMi \TP está de lo más animado. ¡Es todo un trasto!\mAh, y logré vencer a un \TE bastante duro.\mTengo que hacer más fuerte a mi equipo.
@@ -84981,7 +85000,7 @@ I had a good run.
 No estuvo mal mientras duró.
 No more from me.
 No tengo nada más que decir.
-I’ve pollen in love with it.
+I've pollen in love with it.
 Me he enamorado hasta el polen.
 A very good battle, indeed.
 Ha sido un combate muy bueno, desde luego.
@@ -87205,11 +87224,11 @@ Did I do well?
 ¿Lo hice bien?
 You've impressed me.
 Me has impresionado.
-Ummm did I go too hard?
+Ummm, did I try too hard?
 Mmm... ¿me pasé un poco?
 Hmph. I'll get better.
 Hmph. Mejoraré.
-This won't cost me anything will it?
+This won't cost me anything, will it?
 Esto no me costará nada, ¿verdad?
 I should try a more scientific approach.
 Debería probar un enfoque más científico.
@@ -87481,7 +87500,7 @@ I couldn't beat you...
 No pude vencerte...
 Oh wow, something new?
 Oh, vaya, ¿algo nuevo?
-And i am discouraged.
+And I am discouraged.
 Y yo estoy desanimado.
 Hmm... I may have been mistaken...
 Hmm... puede que me equivocara...
@@ -87493,7 +87512,7 @@ Is it over?
 ¿Se acabó?
 Got us tight in grasp!
 ¡Nos atrapaste por completo!
-You got me, i admit.
+You got me, I admit.
 Me has vencido, lo admito.
 We got... burned.
 Nos han... abrasado.
@@ -87809,7 +87828,7 @@ Darn!
 ¡Maldita sea!
 Gwah! Hahahaha!
 ¡Gwah! ¡Jajajaja!
-That's it! You’ve done great! You've worked hard for this!
+That's it! You've done great! You've worked hard for this!
 ¡Eso es! ¡Lo has hecho genial! ¡Te has esforzado mucho para lograrlo!
 That's it! You've done it! You kept working for this!
 ¡Eso es! ¡Lo has conseguido! ¡Has seguido esforzándote para ello!
@@ -88153,7 +88172,7 @@ That was a Champion Time!
 ¡Eso sí que fue un momento de Campeón!
 Your love for Pokémon is greater than mine.
 Tu amor por los Pokémon es mayor que el mío.
-Ours hearts will keep growing stronger.
+Our hearts will keep growing stronger.
 Nuestros corazones seguirán fortaleciéndose.
 We'll soar even higher next time.
 La próxima vez volaremos aún más alto.
@@ -97206,10 +97225,10 @@ Eternamax Eternatus
 892
 G-Max Single Strike Urshifu
 Urshifu Gigamax Estilo Brusco
-1215
+1212
 Gigantamax Toxtricity
 Gigamax Toxtricity
-1285
+1282
 G-Max Rapid Strike Urshifu
 Urshifu Gigamax Estilo Fluido
 [101]
@@ -97312,9 +97331,9 @@ Cantidades infinitas de energía brotan del núcleo agrandado de este Pokémon, 
 892
 The energy released by this Pokémon's fists forms shock waves that can blow away Dynamax Pokémon in just one hit.
 La energía liberada por los puños de este Pokémon forma ondas de choque capaces de hacer volar a un Pokémon Dinamax de un solo golpe.
-1215
+1212
 Out of control after its own poison penetrated its brain, it tears across the land in a rampage, contaminating the earth with toxic sweat.
 Fuera de control después de que su propio veneno penetrara en su cerebro, arrasa la tierra en un frenesí, contaminando el suelo con su sudor tóxico.
-1285
+1282
 As it waits for the right moment to unleash its Gigantamax power, this Pokémon maintains a perfect one-legged stance. It won't even twitch.
 Mientras espera el momento preciso para desatar su poder Gigamax, este Pokémon mantiene una postura perfecta sobre una sola pierna. Ni siquiera se inmuta.
