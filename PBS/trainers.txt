@@ -52455,7 +52455,7 @@ Pokemon = DREDNAW,100
 #-------------------------------
 [SECRET_Kabu,Kabu]
 Items = HYPERPOTION,FULLHEAL
-LoseText = “That was a white-hot match!”
+LoseText = "That was a white-hot match!"
 Pokemon = TORKOAL,75
     Moves = STEALTHROCK,OVERHEAT,SMOKESCREEN,GYROBALL
     Gender = male
@@ -52501,7 +52501,7 @@ Pokemon = CENTISKORCH,90
     Happiness = 255
 #-------------------------------
 [SECRET_Kabu,Kabu,2]
-LoseText = “That was a white-hot match!”
+LoseText = "That was a white-hot match!"
 Pokemon = TORKOAL,100
     Moves = STEALTHROCK,OVERHEAT,SMOKESCREEN,GYROBALL
     Gender = male
@@ -52621,7 +52621,7 @@ Pokemon = CENTISKORCH,100
     Happiness = 255
 #-------------------------------
 [SECRET_Kabu,Kabu,4]
-LoseText = “That was a white-hot match!”
+LoseText = "That was a white-hot match!"
 Pokemon = TORKOAL,100
     Moves = STEALTHROCK,HEATCRASH,SMOKESCREEN,AMNESIA
     Gender = male

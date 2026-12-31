@@ -48,7 +48,7 @@
 46,MULTIABILITY,Multi Ability Ribbon,"A Ribbon awarded for defeating the Pike Queen at the Battle Frontier."
 47,PAIRABILITY,Pair Ability Ribbon,"A Ribbon awarded for defeating the Dome Ace at the Battle Frontier."
 48,WORLDABILITY,World Ability Ribbon,"A Ribbon awarded for defeating the Palace Maven at the Battle Frontier."
-49,CHAMPION,Champion Ribbon,"Ribbon for clearing the Pokémon League and entering the Hall of Fame in another region. "
+49,CHAMPION,Champion Ribbon,"Ribbon for clearing the Pokémon League and entering the Hall of Fame in another region."
 50,SINNOHCHAMP,Sinnoh Champ Ribbon,"Ribbon awarded for beating the Sinnoh Champion and entering the Hall of Fame."
 51,RECORD,Record Ribbon,"A Ribbon awarded by Professor Sycamore for defeating Team Flare."
 52,EVENT,Event Ribbon,"Pokémon Event Participation Ribbon."

@@ -1020,8 +1020,8 @@ class MaxLairEventScene
       [_INTL("Adventure Record"),xpos,ypos-132,2,BASE,SHADOW],
       [_INTL("Floor Reached:"),xpos-95,ypos+58,0,BASE,SHADOW],
       [_INTL("Pokémon Battled:"),xpos-95,ypos+87,0,BASE,SHADOW],
-      [_INTL("B#{floor}F"),xpos+65,ypos+58,0,BASE,SHADOW],
-      [_INTL("#{battles}"),xpos+65,ypos+87,0,BASE,SHADOW]
+      [_INTL("B{1}F", floor),xpos+65,ypos+58,0,BASE,SHADOW],
+      [_INTL("{1}", battles),xpos+65,ypos+87,0,BASE,SHADOW]
     ]
     offset = 25*@size
     for i in 0...@size

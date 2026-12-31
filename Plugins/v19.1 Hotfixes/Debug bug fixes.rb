@@ -100,8 +100,7 @@ def pbSetTextMessages
         end
       end
     end
-    # Must add messages because this code is used by both game system and Editor
-    MessageTypes.addMessagesAsHash(MessageTypes::ScriptTexts,texts)
+    MessageTypes.setMessagesAsHash(MessageTypes::ScriptTexts,texts)
     commonevents = load_data("Data/CommonEvents.rxdata")
     items=[]
     choices=[]

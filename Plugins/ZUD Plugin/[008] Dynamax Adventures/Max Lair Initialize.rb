@@ -309,7 +309,7 @@ class LairMapScene
   #-----------------------------------------------------------------------------
   def pbUpdateLairFloor
     floor_num = pbDynAdventureState.lairfloor
-    @sprites["floorwindow"] = Window_AdvancedTextPokemon.new(_INTL("B#{floor_num}F"))
+    @sprites["floorwindow"] = Window_AdvancedTextPokemon.new(_INTL("B{1}F", floor_num))
     @sprites["floorwindow"].setSkin("Graphics/Windowskins/goldskin")
     @sprites["floorwindow"].resizeToFit(@sprites["floorwindow"].text,Graphics.width)
     @sprites["floorwindow"].x = Graphics.width-(@sprites["floorwindow"].width+4)

@@ -850,7 +850,7 @@
 850,ABILITYSYMBOL,Ability Symbol,Ability Symbols,6,0,"A symbol from the Battle Tower that proves you beat it. You obtained it from Anabel.",0,0,6,
 851,BRAVESYMBOL,Brave Symbol,Brave Symbols,6,0,"A symbol from the Battle Pyramid that proves you beat it. You obtained it from Brandon.",0,0,6,
 852,ROCKETBALL,Rocket Ball,Rocket Balls,3,300,"A purple Poké Ball that has been specially branded with the Team Rocket insignia.",0,2,4,
-853,ZRING,Z-Ring,Z-Rings,8,0,"A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal. ",0,0,6,
+853,ZRING,Z-Ring,Z-Rings,8,0,"A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal.",0,0,6,
 854,ZPOWERRING,Z-Power Ring,Z-Power Rings,8,0,"A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal.",0,0,6,
 855,DYNAMAXBAND,Dynamax Band,Dynamax Bands,8,0,"A Wishing Star has been affixed to it. It lets out light that allows Pokémon to Dynamax when at a Power Spot.",0,0,6,
 856,NORMALIUMZ,Normalium Z,,8,0,"It converts Z-Power into crystals that upgrade Normal-type moves to Normal-type Z-Moves.",5,0,14,

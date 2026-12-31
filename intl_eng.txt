@@ -56170,8 +56170,8 @@ Guardian of Alola
 Soul-Stealing 7-Star Strike
 Soul-Stealing 7-Star Strike
 1028
-10,000,000 Volt Tunderbolt
-10,000,000 Volt Tunderbolt
+10,000,000 Volt Thunderbolt
+10,000,000 Volt Thunderbolt
 1029
 Clangorous Soulblaze
 Clangorous Soulblaze
@@ -58538,8 +58538,8 @@ A cloud of poison gas is sprayed in the face of opposing Pokémon. It may poison
 The user scatters a cloud of poisonous dust on the target. It may poison the target.
 The user scatters a cloud of poisonous dust on the target. It may poison the target.
 588
-The user heals the target's status condition. If so, it also restores the user's own HP. 
-The user heals the target's status condition. If so, it also restores the user's own HP. 
+The user heals the target's status condition. If so, it also restores the user's own HP.
+The user heals the target's status condition. If so, it also restores the user's own HP.
 589
 A move that leaves the target badly poisoned. Its poison damage worsens every turn.
 A move that leaves the target badly poisoned. Its poison damage worsens every turn.
@@ -68306,8 +68306,8 @@ A symbol from the Battle Pyramid that proves you beat it. You obtained it from B
 A purple Poké Ball that has been specially branded with the Team Rocket insignia.
 A purple Poké Ball that has been specially branded with the Team Rocket insignia.
 853
-A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal. 
-A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal. 
+A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal.
+A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal.
 854
 A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal.
 A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal.
@@ -70792,11 +70792,11 @@ Boosts Attack after knocking out any Pokémon.
 Boosts Sp. Atk after knocking out any Pokémon.
 Boosts Sp. Atk after knocking out any Pokémon.
 266
-Possesses 2 abilities, Unnerve and Chilling Neigh
-Possesses 2 abilities, Unnerve and Chilling Neigh
+Possesses 2 abilities, Unnerve and Chilling Neigh.
+Possesses 2 abilities, Unnerve and Chilling Neigh.
 267
-Possesses 2 abilities, Unnerve and Grim Neigh
-Possesses 2 abilities, Unnerve and Grim Neigh
+Possesses 2 abilities, Unnerve and Grim Neigh.
+Possesses 2 abilities, Unnerve and Grim Neigh.
 268
 The Pokémon summons a sandstorm in battle and extends its duration.
 The Pokémon summons a sandstorm in battle and extends its duration.
@@ -85630,8 +85630,8 @@ I was totally washed away!
 I was totally washed away!
 You've cut off our flow before it even got going.
 You've cut off our flow before it even got going.
-“That was a white-hot match!”
-“That was a white-hot match!”
+That was a white-hot match!
+That was a white-hot match!
 Great Pokémon and Trainer! It's no surprise that you won!
 Great Pokémon and Trainer! It's no surprise that you won!
 I'm disappointed, but I'm not going to dwell on it.
@@ -86391,30 +86391,12 @@ Earthquakes
 Earthquakes
 Heatwave
 Heatwave
-indoor1
-indoor1
 Fire
 Fire
-elite3
-elite3
 Water
 Water
-water
-water
-rocky
-rocky
-snow
-snow
-champion1
-champion1
-forest
-forest
 Mist
 Mist
-elite8
-elite8
-elite4
-elite4
 User
 User
 Near Ally
@@ -86803,6 +86785,10 @@ Unbending Pride
 Unbending Pride
 {1} increased its side's Sync Energy by 1!
 {1} increased its side's Sync Energy by 1!
+Touch at Your Own Peril
+Touch at Your Own Peril
+Team Luck Reaction
+Team Luck Reaction
 Swirling Storm
 Swirling Storm
 Shining Silver Soul
@@ -86811,20 +86797,92 @@ Shining Silver Soul
 {1} braced itself!
 {1}'s HP is already full!
 {1}'s HP is already full!
+Shiftier Striker 1
+Shiftier Striker 1
+Force Field 1
+Force Field 1
+Afflicter's Advantage
+Afflicter's Advantage
+Mind-Bracing Affliction 4
+Mind-Bracing Affliction 4
+Power Combo
+Power Combo
+Mind-Bracing Infliction 2
+Mind-Bracing Infliction 2
+Catalytic Infliction
+Catalytic Infliction
 The Tailwind blew from behind {1}!
 The Tailwind blew from behind {1}!
+Brainstorm
+Brainstorm
+Fortuitous X3
+Fortuitous X3
+Honing Hit
+Honing Hit
+Seeking Hit
+Seeking Hit
+Brain Gain
+Brain Gain
+Pep Rally
+Pep Rally
+Fleeter Feet
+Fleeter Feet
+Strengthening Status
+Strengthening Status
+Journey from Pallet
+Journey from Pallet
+Pride of Pallet
+Pride of Pallet
 Attack Booster MAX
 Attack Booster MAX
 {1} Performance
 {1} Performance
+Sandy Brawn Gain
+Sandy Brawn Gain
+Evasive Maneusvers
+Evasive Maneusvers
+Bad Break
+Bad Break
 Love of Pallet
 Love of Pallet
+Illuminating White Blaze
+Illuminating White Blaze
+MP Regain
+MP Regain
 {1} restored PP to {2}'s trainer move!
 {1} restored PP to {2}'s trainer move!
 {1}'s trainer move is already at maximum PP.
 {1}'s trainer move is already at maximum PP.
+Look Alive
+Look Alive
+Team Shout
+Team Shout
+Gentle Morning Sun
+Gentle Morning Sun
+Warm Moonlight
+Warm Moonlight
+Everlasting Rainbow
+Everlasting Rainbow
+Rock-Solid Rest
+Rock-Solid Rest
+Fierce Entry 2
+Fierce Entry 2
+Fierce Entry 6
+Fierce Entry 6
+Grand Entry 2
+Grand Entry 2
+Grand Entry 6
+Grand Entry 6
+Debut Dash
+Debut Dash
 Sharp Entry 3
 Sharp Entry 3
+Smart Entry 2
+Smart Entry 2
+Smart Start
+Smart Start
+Tripping Wire
+Tripping Wire
 The sun will only last 3 turns!
 The sun will only last 3 turns!
 The rain will only last 3 turns!
@@ -86869,38 +86927,138 @@ The Poison Zone was extended!
 The Poison Zone was extended!
 {1} gained a restorative aura!
 {1} gained a restorative aura!
+Kanto Flag Bearer
+Kanto Flag Bearer
+Johto Flag Bearer
+Johto Flag Bearer
+Hoenn Flag Bearer
+Hoenn Flag Bearer
+Sinnoh Flag Bearer
+Sinnoh Flag Bearer
+Unova Flag Bearer
+Unova Flag Bearer
+Kalos Flag Bearer
+Kalos Flag Bearer
+Alola Flag Bearer
+Alola Flag Bearer
+Galar Flag Bearer
+Galar Flag Bearer
+Flag Bearer
+Flag Bearer
 {1} granted its side a damage increase and damage reduction to all moves!
 {1} granted its side a damage increase and damage reduction to all moves!
+Kanto Pride
+Kanto Pride
+Johto Pride
+Johto Pride
+Hoenn Pride
+Hoenn Pride
+Unova Pride
+Unova Pride
+Kalos Pride
+Kalos Pride
+Alola Pride
+Alola Pride
+Galar Pride
+Galar Pride
+Pride
+Pride
 {1} granted its side a damage increase and damage reduction to physical moves!
 {1} granted its side a damage increase and damage reduction to physical moves!
+Kanto Spirit
+Kanto Spirit
+Johto Spirit
+Johto Spirit
+Hoenn Spirit
+Hoenn Spirit
+Unova Spirit
+Unova Spirit
+Kalos Spirit
+Kalos Spirit
+Alola Spirit
+Alola Spirit
+Galar Spirit
+Galar Spirit
+Spirit
+Spirit
 {1} granted its side a damage increase and damage reduction to special moves!
 {1} granted its side a damage increase and damage reduction to special moves!
+Evasive Strike
+Evasive Strike
+Mind Games
+Mind Games
+Sundering
+Sundering
+Ruthless
+Ruthless
+Punishing Strike
+Punishing Strike
+Tripping Strike
+Tripping Strike
+Defense Destroyer
+Defense Destroyer
+Super Slowering Hit
+Super Slowering Hit
+Satisfied Snarl
+Satisfied Snarl
+Lucky Seven
+Lucky Seven
+Disarm
+Disarm
+Unfortunate Strike
+Unfortunate Strike
+Discombobulate
+Discombobulate
+Healing Sun
+Healing Sun
 {1}'s Healing Sun restored its HP.
 {1}'s Healing Sun restored its HP.
+Sunbathe
+Sunbathe
 {1}'s Sunbathe restored its HP.
 {1}'s Sunbathe restored its HP.
 {1}'s HP was restored by {2}'s Sunbathe.
 {1}'s HP was restored by {2}'s Sunbathe.
+Refreshing Rain
+Refreshing Rain
 {1}'s Refreshing Rain restored its HP.
 {1}'s Refreshing Rain restored its HP.
 {1}'s HP was restored by {2}'s Refreshing Rain.
 {1}'s HP was restored by {2}'s Refreshing Rain.
+Shock Recovery
+Shock Recovery
 {1}'s Shock Recovery restored its HP.
 {1}'s Shock Recovery restored its HP.
+Haunted Healing
+Haunted Healing
 {1}'s Haunted Healing restored its HP.
 {1}'s Haunted Healing restored its HP.
+Brawling Restoration
+Brawling Restoration
 {1}'s Brawling Restoration restored its HP.
 {1}'s Brawling Restoration restored its HP.
 {1}'s HP was restored by {2}'s Brawling Restoration.
 {1}'s HP was restored by {2}'s Brawling Restoration.
+Umbral Restoration
+Umbral Restoration
 {1}'s Umbral Restoration restored its HP.
 {1}'s Umbral Restoration restored its HP.
 {1}'s HP was restored by {2}'s Umbral Restoration.
 {1}'s HP was restored by {2}'s Umbral Restoration.
+Venomous
+Venomous
 {1}'s Venomous badly poisoned {2}!
 {1}'s Venomous badly poisoned {2}!
+Hassling Hit
+Hassling Hit
 {1} was trapped by {2}!
 {1} was trapped by {2}!
+Gobsmack
+Gobsmack
+Scorching Touch
+Scorching Touch
+Attack Trap
+Attack Trap
 Shimmering White Snow
 Shimmering White Snow
 {1} became weaker to Ice type attacks!
@@ -86913,14 +87071,20 @@ Entrancing Melody
 Entrancing Melody
 {1} became weaker to {2} type attacks!
 {1} became weaker to {2} type attacks!
+Sand Fortress
+Sand Fortress
 {1}'s stats cannot be lowered during a Sandstorm!
 {1}'s stats cannot be lowered during a Sandstorm!
 {1}'s {2} prevents stat loss during a Sandstorm!
 {1}'s {2} prevents stat loss during a Sandstorm!
+Solar Shield
+Solar Shield
 {1}'s stats cannot be lowered when it's Sunny!
 {1}'s stats cannot be lowered when it's Sunny!
 {1}'s {2} prevents stat loss when it's Sunny!
 {1}'s {2} prevents stat loss when it's Sunny!
+Fast Runner
+Fast Runner
 Melemele Ocean Breeze
 Melemele Ocean Breeze
 {1}'s Melemele Ocean Breeze boosts its allies!
@@ -89629,8 +89793,8 @@ Please enter the first Pokémon.
 Please enter the first Pokémon.
 Add another Pokémon?
 Add another Pokémon?
-Set the level for {1} (max. #{params.maxNumber}).
-Set the level for {1} (max. #{params.maxNumber}).
+Set the level for {1} (max. {2}).
+Set the level for {1} (max. {2}).
 This trainer must have at least 1 Pokémon!
 This trainer must have at least 1 Pokémon!
 The Trainer's data was added to the list of battles and in PBS/trainers.txt.
@@ -90109,8 +90273,8 @@ Change quantity
 Change quantity
 Make Mystery Gift
 Make Mystery Gift
-Choose new quantity of {1} (max. #{Settings::BAG_MAX_PER_SLOT}).
-Choose new quantity of {1} (max. #{Settings::BAG_MAX_PER_SLOT}).
+Choose new quantity of {1} (max. {2}).
+Choose new quantity of {1} (max. {2}).
 How many do you want to withdraw?
 How many do you want to withdraw?
 Withdrew {1} {2}.
@@ -90186,25 +90350,25 @@ Sync
 Titan
 Titan
 Kanto
-Kanto
+Kanto 
 Johto
-Johto
+Johto 
 Hoenn
-Hoenn
+Hoenn 
 Sinnoh
-Sinnoh
+Sinnoh 
 Unova
-Unova
+Unova 
 Kalos
-Kalos
+Kalos 
 Alola
-Alola
+Alola 
 Galar
-Galar
+Galar 
 Frontier
-Frontier
+Frontier 
 Hisui
-Hisui
+Hisui 
 Badges:
 Badges:
 Pokédex:
@@ -90383,8 +90547,8 @@ Box name?
 Box name?
 Select
 Select
-Apply filter or begin search?#{filterIndicator}
-Apply filter or begin search?#{filterIndicator}
+Apply filter or begin search?{1}
+Apply filter or begin search?{1}
 Level
 Level
 Shiny
@@ -90417,10 +90581,10 @@ Restrict to or exclude shiny pokemon?
 Restrict to or exclude shiny pokemon?
 Enter the name of the Pokemon species. Leave blank to search using only filters.
 Enter the name of the Pokemon species. Leave blank to search using only filters.
-Box #{match[0]+1}#{spacer}[#{match[1]}]
-Box #{match[0]+1}#{spacer}[#{match[1]}]
-Located #{searchTarget}! Jump to box?
-Located #{searchTarget}! Jump to box?
+Box {1}{2}[{3}]
+Box {1}{2}[{3}]
+Located {1}! Jump to box?
+Located {1}! Jump to box?
 No results were found matching the species and/or filters.
 No results were found matching the species and/or filters.
 x{1: 2d}
@@ -90709,8 +90873,8 @@ Graphics/Pictures/Naming/icon_mode
 Graphics/Pictures/Naming/icon_mode
 Opens the Key Bindings window, where you can choose which keyboard keys to use for each control.
 Opens the Key Bindings window, where you can choose which keyboard keys to use for each control.
-Take a screenshot. It is put in the same folder as the save file.
-Take a screenshot. It is put in the same folder as the save file.
+Take a screenshot. It is put in the Screenshots folder.
+Take a screenshot. It is put in the Screenshots folder.
 Use the Arrow keys to move the main character.<<n>>You can also use the Arrow keys to select entries and navigate menus.
 Use the Arrow keys to move the main character.<<r>><<n>><<r>><<n>>You can also use the Arrow keys to select entries and navigate menus.
 Used to confirm a choice, interact with people and things, and move through text. (Default: C)
@@ -90779,6 +90943,10 @@ Hall of Fame
 \se[PC access]Accessed the Hall of Fame.
 Keep Grinding!\^
 Keep Grinding!\^
+- Veteran
+ - Veteran
+- Ace
+ - Ace
 {1}Practice Completion No.{2}{3}
 {1}Practice Completion No.{2}{3}
 Congrats! Practice Records Logged!
@@ -90787,6 +90955,8 @@ Congrats! Practice Records Logged!
 \se[PC access]Accessed the Practice.
 Congratulations!<<n>>Try Again!\^
 Congratulations!<<n>>Try Again!\^
+- Master
+ - Master
 {1}Club Completion No.{2}{3}
 {1}Club Completion No.{2}{3}
 Congrats! Club Records Logged!
@@ -90799,8 +90969,8 @@ Hall of Grandeur No.
 Hall of Grandeur No.
 Win count:
 Win count:
-Congrats! #{$game_variables[81]} Straight Wins!
-Congrats! #{$game_variables[81]} Straight Wins!
+Congrats! {1} Straight Wins!
+Congrats! {1} Straight Wins!
 \se[PC access]Accessed the Gauntlet.
 \se[PC access]Accessed the Gauntlet.
 Duet Completion No.{1}{2}
@@ -90815,6 +90985,12 @@ Congrats! Mayhem Records Logged!
 Congrats! Mayhem Records Logged!
 \se[PC access]Accessed the Mayhem.
 \se[PC access]Accessed the Mayhem.
+- Rookie
+ - Rookie
+DESPAIR
+DESPAIR
+{1} Challenge Team{2}
+{1} Challenge Team{2}
 "{1}" v.{2} by:
 "{1}" v.{2} by:
 "Pokémon Essentials" was created by:
@@ -91215,8 +91391,8 @@ This property cannot be edited.
 This property cannot be edited.
 Set the value for {1}.
 Set the value for {1}.
-Set the value for {1} (0-#{@maxvalue}).
-Set the value for {1} (0-#{@maxvalue}).
+Set the value for {1} (0-{2}).
+Set the value for {1} (0-{2}).
 Enable the setting {1}?
 Enable the setting {1}?
 True
@@ -93193,8 +93369,2228 @@ You have no room left in the Bag.
 \GYou don't have enough money.
 Processing common events
 Processing common events
+\bBrock: Hey \PN! Good to see you here. Let's have a good battle.
+\bBrock: Hey \PN! Good to see you here. Let's have a good battle.
+\bBrock: Wow \PN, strong as ever. Let me know if you'd like me to groom your Pokémon.
+\bBrock: Wow \PN, strong as ever. Let me know if you'd like me to groom your Pokémon.
+\bBrock: I've really improved, haven't I?
+\bBrock: I've really improved, haven't I?
+\<<r>>Misty: Oh, it's \PN! I still remember how we met, with you stealing my bike. I'm gonna pay you back for that now!
+\<<r>>Misty: Oh, it's \PN! I still remember how we met, with you stealing my bike. I'm gonna pay you back for that now!
+\<<r>>Misty: Grr, I'll get you next time!
+\<<r>>Misty: Grr, I'll get you next time!
+\<<r>>Misty: Yay, I win!
+\<<r>>Misty: Yay, I win!
+\bLt. Surge: Hah, it's \PN. Your Pikachu may have beaten my Raichu before, but not this time!
+\bLt. Surge: Hah, it's \PN. Your Pikachu may have beaten my Raichu before, but not this time!
+\bLt. Surge: Nice one kid. I'll shock you next time!
+\bLt. Surge: Nice one kid. I'll shock you next time!
+\bLt. Surge: Haha! I shocked you into surrender!
+\bLt. Surge: Haha! I shocked you into surrender!
+\<<r>>Erika: Yawn... Oh, it's \PN. Try not to rely on a disobedient Pokémon this time!
+\<<r>>Erika: Yawn... Oh, it's \PN. Try not to rely on a disobedient Pokémon this time!
+\<<r>>Erika: Oh my, you've become so genuinely strong! I suppose I dozed off when I shouldn't have.
+\<<r>>Erika: Oh my, you've become so genuinely strong! I suppose I dozed off when I shouldn't have.
+\<<r>>Erika: Oh dear, still so cocky?
+\<<r>>Erika: Oh dear, still so cocky?
+\<<r>>Sabrina: I had a vision of this moment, \PN. Let's battle and witness the future with our own eyes!
+\<<r>>Sabrina: I had a vision of this moment, \PN. Let's battle and witness the future with our own eyes!
+\<<r>>Sabrina: I already foresaw your victory.
+\<<r>>Sabrina: I already foresaw your victory.
+\<<r>>Sabrina: I already foresaw your defeat.
+\<<r>>Sabrina: I already foresaw your defeat.
+\<<r>>Janine: I suppose you don't know who I am, \PN. I'm Janine, Koga's daughter. Let's see if you're as strong as my father says you are!
+\<<r>>Janine: I suppose you don't know who I am, \PN. I'm Janine, Koga's daughter. Let's see if you're as strong as my father says you are!
+\<<r>>Janine: You truly are a champion!
+\<<r>>Janine: You truly are a champion!
+\<<r>>Janine: Guess I can hold my own against the strongest out there!
+\<<r>>Janine: Guess I can hold my own against the strongest out there!
+\bBlaine: We meet again, \PN! We're not in a volcano this time, but this is still a great place to battle.
+\bBlaine: We meet again, \PN! We're not in a volcano this time, but this is still a great place to battle.
+\bBlaine: Yeah, that set my heart aflame!
+\bBlaine: Yeah, that set my heart aflame!
+\bBlaine: What a blazing battle. Until we meet again, \PN!
+\bBlaine: What a blazing battle. Until we meet again, \PN!
+\bBill: Hey, it's \PN. I'm not much of a battler, but I'll still give you a good battle to thank you for getting me out of that Kabuto costume!
+\bBill: Hey, it's \PN. I'm not much of a battler, but I'll still give you a good battle to thank you for getting me out of that Kabuto costume!
+\bBill: Haha, as expected.
+\bBill: Haha, as expected.
+\bBill: Woah, didn't expect that!
+\bBill: Woah, didn't expect that!
+\<<r>>Lorelei: Oh my, it's \PN? Champion or not, I freeze all opponents solid!
+\<<r>>Lorelei: Oh my, it's \PN? Champion or not, I freeze all opponents solid!
+\<<r>>Lorelei: Pardon. You are quite the strong trainer now, \PN.
+\<<r>>Lorelei: Pardon. You are quite the strong trainer now, \PN.
+\<<r>>Lorelei: Stopped you frozen in your tracks, according to strategy.
+\<<r>>Lorelei: Stopped you frozen in your tracks, according to strategy.
+\<<r>>Agatha: \PN, huh. Very well, I won't hold back this time.
+\<<r>>Agatha: \PN, huh. Very well, I won't hold back this time.
+\<<r>>Agatha: My, my. These old bones didn't stand a chance!
+\<<r>>Agatha: My, my. These old bones didn't stand a chance!
+\<<r>>Agatha: Eheheh!
+\<<r>>Agatha: Eheheh!
+\bGary: Hey, \PN! I'm gonna beat you this time!
+\bGary: Hey, \PN! I'm gonna beat you this time!
+\bGary: Hah, that was close. I'll beat you next time!
+\bGary: Hah, that was close. I'll beat you next time!
+\bGary: Smell ya later, \PN!
+\bGary: Smell ya later, \PN!
+\bOak: Oh, it's \PN! Surprised to see me here? I used to be quite the battler back in my day. Let's see if I can still give you a good battle!
+\bOak: Oh, it's \PN! Surprised to see me here? I used to be quite the battler back in my day. Let's see if I can still give you a good battle!
+\bOak: As expected, I couldn't keep you with you. Keep going!
+\bOak: As expected, I couldn't keep you with you. Keep going!
+\bOak: I've still got strength left in these old bones!
+\bOak: I've still got strength left in these old bones!
+\bFalkner: \PN, you'll need more a jolt of electricity to take down my birds. Still think you stand a chance?
+\bFalkner: \PN, you'll need more a jolt of electricity to take down my birds. Still think you stand a chance?
+\bFalkner: The winds blew for your victory this time. Remember to keep soaring high!
+\bFalkner: The winds blew for your victory this time. Remember to keep soaring high!
+\bFalkner: The winds blew for my victory this time. I'll keep soaring hihgher and higher!
+\bFalkner: The winds blew for my victory this time. I'll keep soaring hihgher and higher!
+\bBugsy: Let me demonstrate what I've learned from my studies, \PN!
+\bBugsy: Let me demonstrate what I've learned from my studies, \PN!
+\bBugsy: Back to the books.
+\bBugsy: Back to the books.
+\bBugsy: Up and at 'em!
+\bBugsy: Up and at 'em!
+\<<r>>Whitney: Let's do this fair and square, \PN. I'll show you the power of cuteness!
+\<<r>>Whitney: Let's do this fair and square, \PN. I'll show you the power of cuteness!
+\<<r>>Whitney: Hey! You're not allowed to do that!
+\<<r>>Whitney: Hey! You're not allowed to do that!
+\<<r>>Whitney: Don't blame me, it's not my fault.
+\<<r>>Whitney: Don't blame me, it's not my fault.
+\bMorty: \PN, the one chosen by Ho-oh. Come at me with everything you've got!
+\bMorty: \PN, the one chosen by Ho-oh. Come at me with everything you've got!
+\bMorty: As expected of the one chosen by Ho-oh.
+\bMorty: As expected of the one chosen by Ho-oh.
+\bMorty: Guess I'm worthy of meeting Ho-oh now.
+\bMorty: Guess I'm worthy of meeting Ho-oh now.
+\bChuck: Hahaha! Good to see you, \PN. You'd better give it your all!
+\bChuck: Hahaha! Good to see you, \PN. You'd better give it your all!
+\bChuck: Hoo... Back to training.
+\bChuck: Hoo... Back to training.
+\bChuck: Hahaha! You'd better get back to training!
+\bChuck: Hahaha! You'd better get back to training!
+\<<r>>Jasmine: Glad we don't have to wait so long for a battle this time, \PN. Get ready, my steel types will hang on until the end!
+\<<r>>Jasmine: Glad we don't have to wait so long for a battle this time, \PN. Get ready, my steel types will hang on until the end!
+\<<r>>Jasmine: Come and visit me and Amphy any time!
+\<<r>>Jasmine: Come and visit me and Amphy any time!
+\<<r>>Jasmine: See, we lasted until the end.
+\<<r>>Jasmine: See, we lasted until the end.
+\bPryce: \PN, thank you again for reminding me the importance of bonds and trust with my Pokémon. But I won't hold back against you because of that!
+\bPryce: \PN, thank you again for reminding me the importance of bonds and trust with my Pokémon. But I won't hold back against you because of that!
+\bPryce: Haha, looks like you still cherish your Pokémon deeply.
+\bPryce: Haha, looks like you still cherish your Pokémon deeply.
+\bPryce: Our bonds and trust were what brought us this victory.
+\bPryce: Our bonds and trust were what brought us this victory.
+\<<r>>Clair: I use my full power against any opponent. Especially you, \PN!
+\<<r>>Clair: I use my full power against any opponent. Especially you, \PN!
+\<<r>>Clair: My full power... wasn't enough?
+\<<r>>Clair: My full power... wasn't enough?
+\<<r>>Clair: Well, don't underestimate me next time.
+\<<r>>Clair: Well, don't underestimate me next time.
+\bKoga: \PN, I can tell that you've learnt that brute strength isn't everything. So I'm gonna make you feel the despair of poison and my ninja techniques!
+\bKoga: \PN, I can tell that you've learnt that brute strength isn't everything. So I'm gonna make you feel the despair of poison and my ninja techniques!
+\bKoga: This despair... I've never felt it before. I'll need to hone my ninja senses even more for next time.
+\bKoga: This despair... I've never felt it before. I'll need to hone my ninja senses even more for next time.
+\bKoga: Continue to practice and hone your skills.
+\bKoga: Continue to practice and hone your skills.
+\bBruno: Ready to battle, \PN? Hoo hah!
+\bBruno: Ready to battle, \PN? Hoo hah!
+\bBruno: Time for some intense training!
+\bBruno: Time for some intense training!
+\bBruno: Time for you to do some intense training!
+\bBruno: Time for you to do some intense training!
+\<<r>>Lyra: Hey \PN, long time no see! I've grown so much stronger since the last time we met. Wanna find out how much?
+\<<r>>Lyra: Hey \PN, long time no see! I've grown so much stronger since the last time we met. Wanna find out how much?
+\<<r>>Lyra: You've grown so much stronger too!
+\<<r>>Lyra: You've grown so much stronger too!
+\<<r>>Lyra: My training paid off!
+\<<r>>Lyra: My training paid off!
+\bEthan: Let me know if you ever want help, OK?
+\bEthan: Let me know if you ever want help, OK?
+\bEthan: We've got your back.
+\bEthan: We've got your back.
+\bEthan: See you around!
+\bEthan: See you around!
+\bElm: Hey \PN, how's it going? I hope I can give you a good battle.
+\bElm: Hey \PN, how's it going? I hope I can give you a good battle.
+\bElm: Oh? Well, I suppose I should've expected that.
+\bElm: Oh? Well, I suppose I should've expected that.
+\bElm: Try not to overdo it.
+\bElm: Try not to overdo it.
+\<<r>>Roxanne: Hey \PN! The kids at my school are really looking up to you now. Let's show them a battle where strategy shines!
+\<<r>>Roxanne: Hey \PN! The kids at my school are really looking up to you now. Let's show them a battle where strategy shines!
+\<<r>>Roxanne: Your strategies caught me off guard!
+\<<r>>Roxanne: Your strategies caught me off guard!
+\<<r>>Roxanne: My strategies were executed flawlessly.
+\<<r>>Roxanne: My strategies were executed flawlessly.
+\bBrawly: Oh, \PN! You'd better be prepared, my Pokémon have been trained harder than ever against the waves!
+\bBrawly: Oh, \PN! You'd better be prepared, my Pokémon have been trained harder than ever against the waves!
+\bBrawly: Looks like we couldn't overcome this huge wave this time.
+\bBrawly: Looks like we couldn't overcome this huge wave this time.
+\bBrawly: Just another big wave that my Pokémon were able to overcome.
+\bBrawly: Just another big wave that my Pokémon were able to overcome.
+\bWattson: Wahaha! I'm looking forward to an electrifying battle, \PN!
+\bWattson: Wahaha! I'm looking forward to an electrifying battle, \PN!
+\bWattson: Wahaha! You made sparks fly out of me!
+\bWattson: Wahaha! You made sparks fly out of me!
+\bWattson: Wahaha! Looks like sparks flew out of you!
+\bWattson: Wahaha! Looks like sparks flew out of you!
+\<<r>>Flannery: Welcome to... wait, this isn't my gym. Ah whatever, you know how this works. Let's just battle!
+\<<r>>Flannery: Welcome to... wait, this isn't my gym. Ah whatever, you know how this works. Let's just battle!
+\<<r>>Flannery: I overheated from your fiery passion!
+\<<r>>Flannery: I overheated from your fiery passion!
+\<<r>>Flannery: Told you I wasn't easy!
+\<<r>>Flannery: Told you I wasn't easy!
+\bNorman: Hello again, \PN. Thank you again for taking care of Max and May during your time in Hoenn. As thanks, let me show you my newly honed skills.
+\bNorman: Hello again, \PN. Thank you again for taking care of Max and May during your time in Hoenn. As thanks, let me show you my newly honed skills.
+\bNorman: That's what I'd expect from a Champion! But be sure to grow even stronger for our next battle.
+\bNorman: That's what I'd expect from a Champion! But be sure to grow even stronger for our next battle.
+\bNorman: I look forward to battling you again, \PN.
+\bNorman: I look forward to battling you again, \PN.
+\<<r>>Winona: \PN, witness our elegant choreography!
+\<<r>>Winona: \PN, witness our elegant choreography!
+\<<r>>Winona: Keep soaring high, \PN.
+\<<r>>Winona: Keep soaring high, \PN.
+\<<r>>Winona: I was one with my bird Pokémon and it showed!
+\<<r>>Winona: I was one with my bird Pokémon and it showed!
+\bTate: Surprised to see both of us here together, \PN? \<<r>>Liza: After all, we battle as one with our awesome, powerful combination!
+\bTate: Surprised to see both of us here together, \PN? \<<r>>Liza: After all, we battle as one with our awesome, powerful combination!
+\bTate: Our teamwork failed! \<<r>>Liza: We'll improve our combination even more!
+\bTate: Our teamwork failed! \<<r>>Liza: We'll improve our combination even more!
+\bTate: Our teamwork worked! \<<r>>Liza: Don't underestimate our combination!
+\bTate: Our teamwork worked! \<<r>>Liza: Don't underestimate our combination!
+\bJuan: \PN! Bear witness to our improved artistry.
+\bJuan: \PN! Bear witness to our improved artistry.
+\bJuan: You won beautifully.
+\bJuan: You won beautifully.
+\bJuan: What a beautiful win!
+\bJuan: What a beautiful win!
+\bDrake: Well \PN! Dealt with that cockiness of yours now, have you? Show it to me in battle!
+\bDrake: Well \PN! Dealt with that cockiness of yours now, have you? Show it to me in battle!
+\bDrake: Very good! Keep pressing forward!
+\bDrake: Very good! Keep pressing forward!
+\bDrake: Don't think my age has slowed me down!
+\bDrake: Don't think my age has slowed me down!
+\<<r>>May: Hey \PN! Let me show you what my contest experience in Johto has taught me!
+\<<r>>May: Hey \PN! Let me show you what my contest experience in Johto has taught me!
+\<<r>>May: Haha, you're still as strong as ever!
+\<<r>>May: Haha, you're still as strong as ever!
+\<<r>>May: Is it time to challenge the Grand Festival again?
+\<<r>>May: Is it time to challenge the Grand Festival again?
+\bBirch: Didn't imagine seeing me here, \PN? Sure, I might not be at your level, but I can put up a fight.
+\bBirch: Didn't imagine seeing me here, \PN? Sure, I might not be at your level, but I can put up a fight.
+\bBirch: Alright, we'll get the hang of this next time.
+\bBirch: Alright, we'll get the hang of this next time.
+\bBirch: I did better than I expected!
+\bBirch: I did better than I expected!
+\bRoark: Hey \PN. Looks like it'll be my strength that gets tested this time!
+\bRoark: Hey \PN. Looks like it'll be my strength that gets tested this time!
+\bRoark: I wonder if my father will be a match for you now.
+\bRoark: I wonder if my father will be a match for you now.
+\bRoark: I smash my way through any obstacle.
+\bRoark: I smash my way through any obstacle.
+\<<r>>Gardenia: You still have that winning aura around you, \PN. Let's see if you'll win again!
+\<<r>>Gardenia: You still have that winning aura around you, \PN. Let's see if you'll win again!
+\<<r>>Gardenia: You're still pretty good, huh?
+\<<r>>Gardenia: You're still pretty good, huh?
+\<<r>>Gardenia: Looks like I caught you off-guard!
+\<<r>>Gardenia: Looks like I caught you off-guard!
+\<<r>>Maylene: I accept your challenge, \PN! I already know that you'll be super hard to beat.
+\<<r>>Maylene: I accept your challenge, \PN! I already know that you'll be super hard to beat.
+\<<r>>Maylene: Ha... ha... You're tough. But I'm gonna keep getting stronger, just you wait!
+\<<r>>Maylene: Ha... ha... You're tough. But I'm gonna keep getting stronger, just you wait!
+\<<r>>Maylene: Ha... ha... You're tough. But I trained so hard for this moment and it paid off!
+\<<r>>Maylene: Ha... ha... You're tough. But I trained so hard for this moment and it paid off!
+\bCrasher Wake: \PN! My Pokémon will take everything you can throw at them and pull you under!
+\bCrasher Wake: \PN! My Pokémon will take everything you can throw at them and pull you under!
+\bCrasher Wake: I got pulled under instead!
+\bCrasher Wake: I got pulled under instead!
+\bCrasher Wake: Come back when you resurface from that!
+\bCrasher Wake: Come back when you resurface from that!
+\<<r>>Fantina: Ohohoho! You wish to see me dance, yes? Very well, let us dance, \PN.
+\<<r>>Fantina: Ohohoho! You wish to see me dance, yes? Very well, let us dance, \PN.
+\<<r>>Fantina: It seems that even a single misstep can be fatal. Very well, I will keep refining my dance!
+\<<r>>Fantina: It seems that even a single misstep can be fatal. Very well, I will keep refining my dance!
+\<<r>>Fantina: Ohohoho! You'll need to do better than that to stop the dance of my Ghost type Pokémon!
+\<<r>>Fantina: Ohohoho! You'll need to do better than that to stop the dance of my Ghost type Pokémon!
+\bByron: Oh, \PN! Remember, I'm not as weak as my son!
+\bByron: Oh, \PN! Remember, I'm not as weak as my son!
+\bByron: Looks like you completely broke through our defense!
+\bByron: Looks like you completely broke through our defense!
+\bByron: Gwahahaha! That's disappointing.
+\bByron: Gwahahaha! That's disappointing.
+\<<r>>Candice: Ready to push beyond your limits with me, \PN? Let's focus, shall we?
+\<<r>>Candice: Ready to push beyond your limits with me, \PN? Let's focus, shall we?
+\<<r>>Candice: Your focus melted the ice!
+\<<r>>Candice: Your focus melted the ice!
+\<<r>>Candice: I'll focus even harder next time!
+\<<r>>Candice: I'll focus even harder next time!
+\bVolkner: Good to see you again, \PN. I know I can expect an exciting battle from you.
+\bVolkner: Good to see you again, \PN. I know I can expect an exciting battle from you.
+\bVolkner: That was electrifying!
+\bVolkner: That was electrifying!
+\bVolkner: That was a thrilling battle!
+\bVolkner: That was a thrilling battle!
+\bAaron: Bug Pokémon are nasty-mean, and yet they're beautiful, too.
+\bAaron: Bug Pokémon are nasty-mean, and yet they're beautiful, too.
+\bAaron: We were likes moths to a flame against you!
+\bAaron: We were likes moths to a flame against you!
+\bAaron: Don't underestimate Bug Pokémon!
+\bAaron: Don't underestimate Bug Pokémon!
+\<<r>>Bertha: Well \PN, would you show this old lady how much you've learned about observation?
+\<<r>>Bertha: Well \PN, would you show this old lady how much you've learned about observation?
+\<<r>>Bertha: Looks like someone's learned a lot about observation!
+\<<r>>Bertha: Looks like someone's learned a lot about observation!
+\<<r>>Bertha: Looks like someone's still got a lot of learning to do.
+\<<r>>Bertha: Looks like someone's still got a lot of learning to do.
+\bFlint: I can feel your determination, \PN. Your will is truly on fire!
+\bFlint: I can feel your determination, \PN. Your will is truly on fire!
+\bFlint: We were burned to ashes!
+\bFlint: We were burned to ashes!
+\bFlint: We burned you to ashes!
+\bFlint: We burned you to ashes!
+\bLucian: Ah, hello \PN. Shall we get started?
+\bLucian: Ah, hello \PN. Shall we get started?
+\bLucian: This'll make for a good book.
+\bLucian: This'll make for a good book.
+\bBarry: \PN! I'm fining you a million dollars if you try and run away from this battle!
+\bBarry: \PN! I'm fining you a million dollars if you try and run away from this battle!
+\bBarry: I don't get it... Well, I'm fining you a million dollars anyway!
+\bBarry: I don't get it... Well, I'm fining you a million dollars anyway!
+\bBarry: Hehe, I'm so happy! I can't even keep a straight face right now!
+\bBarry: Hehe, I'm so happy! I can't even keep a straight face right now!
+\<<r>>Dawn: Hi \PN! Let me show you what I've learnt from contests since we last saw each other!
+\<<r>>Dawn: Hi \PN! Let me show you what I've learnt from contests since we last saw each other!
+\<<r>>Dawn: I guess you'll always be getting stronger. I'm going to get even better too!
+\<<r>>Dawn: I guess you'll always be getting stronger. I'm going to get even better too!
+\<<r>>Dawn: How's that? Reckon I could take on the Sinnoh Grand Festival again now?
+\<<r>>Dawn: How's that? Reckon I could take on the Sinnoh Grand Festival again now?
+\bRowan: Hi \PN. It's been a long while since I battled, but I'll put up as much of a fight as I can.
+\bRowan: Hi \PN. It's been a long while since I battled, but I'll put up as much of a fight as I can.
+\bRowan: Haha, as expected.
+\bRowan: Haha, as expected.
+\bRowan: You definitely underestimated me too much!
+\bRowan: You definitely underestimated me too much!
+\bCilan: \PN, fancy seeing you here! It's time for the battle to be served.
+\bCilan: \PN, fancy seeing you here! It's time for the battle to be served.
+\bCilan: You served us a great battle!
+\bCilan: You served us a great battle!
+\bCilan: Did we serve you a great battle?
+\bCilan: Did we serve you a great battle?
+\bChili: Let's get this heated up, \PN!
+\bChili: Let's get this heated up, \PN!
+\bChili: Yeeeeooow! We got burned up!
+\bChili: Yeeeeooow! We got burned up!
+\bChili: Awwww yeah! That was a fiery battle!
+\bChili: Awwww yeah! That was a fiery battle!
+\bCress: Jumping into the deep end, \PN? How brave of you. Let's see how long that lasts!
+\bCress: Jumping into the deep end, \PN? How brave of you. Let's see how long that lasts!
+\bCress: I see... Looks like we should've prepared for that.
+\bCress: I see... Looks like we should've prepared for that.
+\bCress: What incredible luck for us!
+\bCress: What incredible luck for us!
+\<<r>>Lenora: I'm going to read your moves and shut down your strategy, no matter what it may be.
+\<<r>>Lenora: I'm going to read your moves and shut down your strategy, no matter what it may be.
+\<<r>>Lenora: I was completely outread!
+\<<r>>Lenora: I was completely outread!
+\<<r>>Lenora: Just as I said before.
+\<<r>>Lenora: Just as I said before.
+\bBurgh: Are you able to give me an elegant battle that'll inspire me, \PN? Let's find out.
+\bBurgh: Are you able to give me an elegant battle that'll inspire me, \PN? Let's find out.
+\bBurgh: Even though I lost, that was a truly inspiring battle!
+\bBurgh: Even though I lost, that was a truly inspiring battle!
+\bBurgh: My Pokémon are still buzzing from that battle!
+\bBurgh: My Pokémon are still buzzing from that battle!
+\<<r>>Elesa: So this is the Pokémon World Championships? There's no better stage than for me and my Pokémon to shine. Think you can keep up with us, sweetie?
+\<<r>>Elesa: So this is the Pokémon World Championships? There's no better stage than for me and my Pokémon to shine. Think you can keep up with us, sweetie?
+\<<r>>Elesa: Your Pokémon were so dazzling! Keep shining, ok?
+\<<r>>Elesa: Your Pokémon were so dazzling! Keep shining, ok?
+\<<r>>Elesa: My Pokémon really dazzled on this stage!
+\<<r>>Elesa: My Pokémon really dazzled on this stage!
+\bClay: Ya ain't beating me again, \PN. I'll be making damn sure of that this time!
+\bClay: Ya ain't beating me again, \PN. I'll be making damn sure of that this time!
+\bClay: Hmph, another fluke?
+\bClay: Hmph, another fluke?
+\bClay: Ya gotta be more headstrong than that to beat me!
+\bClay: Ya gotta be more headstrong than that to beat me!
+\<<r>>Skyla: I know how this battle's gonna end already thanks to my Air Battle. Let's see if it holds.
+\<<r>>Skyla: I know how this battle's gonna end already thanks to my Air Battle. Let's see if it holds.
+\<<r>>Skyla: Haha, looks like traditional battles are truly the only way to find out the real outcome of a battle.
+\<<r>>Skyla: Haha, looks like traditional battles are truly the only way to find out the real outcome of a battle.
+\<<r>>Skyla: See, what did I say? If you really wanna prove my Air Battle wrong, you've gotta do better than that!
+\<<r>>Skyla: See, what did I say? If you really wanna prove my Air Battle wrong, you've gotta do better than that!
+\bBrycen: The stage is set, the actors are here, and the time is upon us. Let's begin.
+\bBrycen: The stage is set, the actors are here, and the time is upon us. Let's begin.
+\bBrycen: Of course, that was a real battle, not just a film with actors. You did well.
+\bBrycen: Of course, that was a real battle, not just a film with actors. You did well.
+\bBrycen: And the hero is triumphant!
+\bBrycen: And the hero is triumphant!
+\<<r>>Roxie: Whatdya say, \PN? Let's turn it up to eleven and wow the crowd together with this battle!
+\<<r>>Roxie: Whatdya say, \PN? Let's turn it up to eleven and wow the crowd together with this battle!
+\<<r>>Roxie: That spoke to my soul. You rock!
+\<<r>>Roxie: That spoke to my soul. You rock!
+\<<r>>Roxie: That shook me to the core! Let's do this again sometime!
+\<<r>>Roxie: That shook me to the core! Let's do this again sometime!
+\bCheren: Ready to learn something from this battle, \PN? Every battle is a learning opportunity, after all.
+\bCheren: Ready to learn something from this battle, \PN? Every battle is a learning opportunity, after all.
+\bCheren: I suppose I couldn't teach you much with this battle. I suppose if you were in my class, this would let you graduate!
+\bCheren: I suppose I couldn't teach you much with this battle. I suppose if you were in my class, this would let you graduate!
+\bCheren: Pay more attention to your opponent next time.
+\bCheren: Pay more attention to your opponent next time.
+\bDrayden: \PN, thank you for helping Iris in her journey. Now, will you continue to grow, or will you stagnate here and fall to me?.
+\bDrayden: \PN, thank you for helping Iris in her journey. Now, will you continue to grow, or will you stagnate here and fall to me?.
+\bDrayden: Looks like you'll continue to grow stronger and stronger!
+\bDrayden: Looks like you'll continue to grow stronger and stronger!
+\bDrayden: Don't stagnate, otherwise things like this will happen.
+\bDrayden: Don't stagnate, otherwise things like this will happen.
+\bMarlon: We should totally ride some waves together, dude!
+\bMarlon: We should totally ride some waves together, dude!
+\bMarlon: Yo, you really made a splash out there, dude!
+\bMarlon: Yo, you really made a splash out there, dude!
+\bMarlon: That was a sick battle, dude! Let's go for a swim together soon.
+\bMarlon: That was a sick battle, dude! Let's go for a swim together soon.
+\<<r>>Caitlin: Who is so uncouth as to disturb my sleep? Hmm, \PN. Please, try not to bore me.
+\<<r>>Caitlin: Who is so uncouth as to disturb my sleep? Hmm, \PN. Please, try not to bore me.
+\<<r>>Caitlin: That was difficult to be bored by. Not bad.
+\<<r>>Caitlin: That was difficult to be bored by. Not bad.
+\<<r>>Caitlin: That was a bore. I suppose I'll be taking my leave and going back to sleep now.
+\<<r>>Caitlin: That was a bore. I suppose I'll be taking my leave and going back to sleep now.
+\<<r>>Bianca: Oops, let me find my Poké Balls... There they are. Let's battle, \PN!
+\<<r>>Bianca: Oops, let me find my Poké Balls... There they are. Let's battle, \PN!
+\<<r>>Bianca: Me? Oh! I'd love to join you!
+\<<r>>Bianca: Me? Oh! I'd love to join you!
+\<<r>>Bianca: Bye-bye!!
+\<<r>>Bianca: Bye-bye!!
+\<<r>>Juniper: In this battle, show me what you've learned from your adventures in Unova and beyond, \PN!
+\<<r>>Juniper: In this battle, show me what you've learned from your adventures in Unova and beyond, \PN!
+\<<r>>Juniper: You sure showed me a lot! Keep exploring the world, \PN!
+\<<r>>Juniper: You sure showed me a lot! Keep exploring the world, \PN!
+\<<r>>Juniper: Looks like you didn't get to show me everything in this battle. That's okay, you can show me next time.
+\<<r>>Juniper: Looks like you didn't get to show me everything in this battle. That's okay, you can show me next time.
+\bN: \PN, thanks again for showing me how people and Pokémon can co-exist as partners. Let me show you how that's made me stronger!
+\bN: \PN, thanks again for showing me how people and Pokémon can co-exist as partners. Let me show you how that's made me stronger!
+\bN: I'm glad that your Pokémon are happy to be with you.
+\bN: I'm glad that your Pokémon are happy to be with you.
+\bN: My bonds with my Pokémon gave me this victory.
+\bN: My bonds with my Pokémon gave me this victory.
+\<<r>>Viola: My lens is always focused on victory!
+\<<r>>Viola: My lens is always focused on victory!
+\<<r>>Viola: Let me take a picture to celebrate your victory.
+\<<r>>Viola: Let me take a picture to celebrate your victory.
+\<<r>>Viola: Let me take a picture to celebrate my victory!
+\<<r>>Viola: Let me take a picture to celebrate my victory!
+\bGrant: Time to climb to the top by defeating you, \PN!
+\bGrant: Time to climb to the top by defeating you, \PN!
+\bGrant: You've climbed so high already. Keep climbing!
+\bGrant: You've climbed so high already. Keep climbing!
+\bGrant: Looks like I'm a lot closer to the top now!
+\bGrant: Looks like I'm a lot closer to the top now!
+\<<r>>Korrina: Time for Lady Korrina's grand appearance! Let's get things rolling!
+\<<r>>Korrina: Time for Lady Korrina's grand appearance! Let's get things rolling!
+\<<r>>Korrina: Lucario and I will win next time!
+\<<r>>Korrina: Lucario and I will win next time!
+\<<r>>Korrina: Annnd it's Lady Korrina's grand victory!
+\<<r>>Korrina: Annnd it's Lady Korrina's grand victory!
+\bRamos: I'll show ya that dem wizened trees can still blossom! Not that I'm old, mind yeh.
+\bRamos: I'll show ya that dem wizened trees can still blossom! Not that I'm old, mind yeh.
+\bRamos: Still got the quickness of youth but the skill of a master, I see.
+\bRamos: Still got the quickness of youth but the skill of a master, I see.
+\bRamos: I may be past my prime, but I'm still in season!
+\bRamos: I may be past my prime, but I'm still in season!
+\bClemont: The future is now, thanks to science! Get ready for a challenge, \PN.
+\bClemont: The future is now, thanks to science! Get ready for a challenge, \PN.
+\bClemont: That was a great battle! I'm looking forward to our next one.
+\bClemont: That was a great battle! I'm looking forward to our next one.
+\bClemont: That was definitely a futuristic battle!
+\bClemont: That was definitely a futuristic battle!
+\<<r>>Valerie: The elusive Fairy may appear frail as the breeze and delicate as a bloom, but it is strong.
+\<<r>>Valerie: The elusive Fairy may appear frail as the breeze and delicate as a bloom, but it is strong.
+\<<r>>Valerie: I hope that you will continue to find things worth smiling about tomorrow...
+\<<r>>Valerie: I hope that you will continue to find things worth smiling about tomorrow...
+\<<r>>Valerie: Oh goodness, what a pity... Even the most innocent looking Pokémon may hide tremendous strength.
+\<<r>>Valerie: Oh goodness, what a pity... Even the most innocent looking Pokémon may hide tremendous strength.
+\<<r>>Olympia: Thank you again for your efforts in saving Kalos, \PN. But now, we have an ancient custom deciding one's destiny. The battle begins!
+\<<r>>Olympia: Thank you again for your efforts in saving Kalos, \PN. But now, we have an ancient custom deciding one's destiny. The battle begins!
+\<<r>>Olympia: Continue to create your own path, \PN. Your future is bright!
+\<<r>>Olympia: Continue to create your own path, \PN. Your future is bright!
+\<<r>>Olympia: Winner and loser. A winged Pokémon leads on, to the goal of both.
+\<<r>>Olympia: Winner and loser. A winged Pokémon leads on, to the goal of both.
+\bWulfric: Come on, \PN. Let's battle - not for learning about learning from them or bonds - but because it's fun!
+\bWulfric: Come on, \PN. Let's battle - not for learning about learning from them or bonds - but because it's fun!
+\bWulfric: Impressive! Your Pokémon fought with great courage.
+\bWulfric: Impressive! Your Pokémon fought with great courage.
+\bWulfric: You know what, \PN? Your Pokémon really threw everything they had into that battle just now. You truly are something, you know?
+\bWulfric: You know what, \PN? Your Pokémon really threw everything they had into that battle just now. You truly are something, you know?
+\<<r>>Malva: I might've been a part of Team Flare before, but things are different now.
+\<<r>>Malva: I might've been a part of Team Flare before, but things are different now.
+\<<r>>Malva: Hmph. If you want your dreams to come true, you have to be strong enough to force them to happen.
+\<<r>>Malva: Hmph. If you want your dreams to come true, you have to be strong enough to force them to happen.
+\<<r>>Malva: Ooh, I am delighted!
+\<<r>>Malva: Ooh, I am delighted!
+\bSiebold: I'm very much looking forward to a battle full of exceptional treats and battles.
+\bSiebold: I'm very much looking forward to a battle full of exceptional treats and battles.
+\bSiebold: And yet, I shall store my memory of you and your Pokémon forever away within my heart.
+\bSiebold: And yet, I shall store my memory of you and your Pokémon forever away within my heart.
+\bSiebold: Our battle was like food for my soul. It shall keep me going. That is how I will pay my respects to you for giving your all in battle!
+\bSiebold: Our battle was like food for my soul. It shall keep me going. That is how I will pay my respects to you for giving your all in battle!
+\bWikstrom: Verily am I the famed blade of hardened steel!
+\bWikstrom: Verily am I the famed blade of hardened steel!
+\bWikstrom: Glorious! The trust that you share with your honorable Pokémon surpasses even mine!
+\bWikstrom: Glorious! The trust that you share with your honorable Pokémon surpasses even mine!
+\bWikstrom: Winning against such a worthy opponent doth give my soul wings - thus do I soar!
+\bWikstrom: Winning against such a worthy opponent doth give my soul wings - thus do I soar!
+\<<r>>Drasna: Oh, goodness, it's \PN! How lovely to see you here. This is my chance to have my revenge!
+\<<r>>Drasna: Oh, goodness, it's \PN! How lovely to see you here. This is my chance to have my revenge!
+\<<r>>Drasna: Oh, you and your Pokémon are simply charming!
+\<<r>>Drasna: Oh, you and your Pokémon are simply charming!
+\<<r>>Drasna: Oh my, how can this be? I'm glad I was finally able to get my revenge.
+\<<r>>Drasna: Oh my, how can this be? I'm glad I was finally able to get my revenge.
+\<<r>>Shauna: I may be a Pokémon Performer, but I can still battle!
+\<<r>>Shauna: I may be a Pokémon Performer, but I can still battle!
+\<<r>>Shauna: I suppose I need more battling experience.
+\<<r>>Shauna: I suppose I need more battling experience.
+\<<r>>Shauna: My experiences have paid off!
+\<<r>>Shauna: My experiences have paid off!
+\bTierno: Wanna see my improved dance moves, \PN?
+\bTierno: Wanna see my improved dance moves, \PN?
+\bTierno: Our dance moves couldn't stop you again!
+\bTierno: Our dance moves couldn't stop you again!
+\bTierno: How'd you like our dance moves?
+\bTierno: How'd you like our dance moves?
+\bTrevor: This is gonna be a great photo op!
+\bTrevor: This is gonna be a great photo op!
+\bTrevor: I got some nice photos, but they were for your Pokémon!
+\bTrevor: I got some nice photos, but they were for your Pokémon!
+\bTrevor: I got some nice photos of my Pokémon!
+\bTrevor: I got some nice photos of my Pokémon!
+\<<r>>Serena: Hey \PN! I'm glad we get to battle here. Let me show you what I've learnt in Hoenn!
+\<<r>>Serena: Hey \PN! I'm glad we get to battle here. Let me show you what I've learnt in Hoenn!
+\<<r>>Serena: I'm glad I was able to give it my all!
+\<<r>>Serena: I'm glad I was able to give it my all!
+\<<r>>Serena: Hehe, I won! See you around, \PN.
+\<<r>>Serena: Hehe, I won! See you around, \PN.
+\bSycamore: How is your Pokémon journey going, \PN? Show me what you've learnt.
+\bSycamore: How is your Pokémon journey going, \PN? Show me what you've learnt.
+\bSycamore: Looks like you've been doing well! Keep going, \PN.
+\bSycamore: Looks like you've been doing well! Keep going, \PN.
+\bSycamore: I'm tougher than I look, you know.
+\bSycamore: I'm tougher than I look, you know.
+\bIlima: Greetings, \PN! I have been looking forward to facing Alola's first champion.
+\bIlima: Greetings, \PN! I have been looking forward to facing Alola's first champion.
+\bIlima: What an incredible trainer you are!
+\bIlima: What an incredible trainer you are!
+\bIlima: I see. Unfortunately, this is where it ends for you.
+\bIlima: I see. Unfortunately, this is where it ends for you.
+\<<r>>Lana: Hey \PN! I'm gonna reel you in with my skills!
+\<<r>>Lana: Hey \PN! I'm gonna reel you in with my skills!
+\<<r>>Lana: I got reeled in instead!
+\<<r>>Lana: I got reeled in instead!
+\<<r>>Lana: We reeled you in!
+\<<r>>Lana: We reeled you in!
+\bKiawe: Finally, we get to battle each other on the world stage, \PN. I'll show you how much I've improved!
+\bKiawe: Finally, we get to battle each other on the world stage, \PN. I'll show you how much I've improved!
+\bKiawe: Looks like I need to get in some extra training. Win this for me \PN, alright?
+\bKiawe: Looks like I need to get in some extra training. Win this for me \PN, alright?
+\bKiawe: My training paid off!
+\bKiawe: My training paid off!
+\<<r>>Mallow: Hi \PN! Let me serve you up with a plate of my new improved Super Mallow Special!
+\<<r>>Mallow: Hi \PN! Let me serve you up with a plate of my new improved Super Mallow Special!
+\<<r>>Mallow: Hmm... I think we needed more flavor in that. I'll keep improving the recipe for next time!
+\<<r>>Mallow: Hmm... I think we needed more flavor in that. I'll keep improving the recipe for next time!
+\<<r>>Mallow: How'd you like that dish? Pretty flavorful, right?
+\<<r>>Mallow: How'd you like that dish? Pretty flavorful, right?
+\bSophocles: Oh, hi \PN! Wanna see my cool gadgets in this battle?
+\bSophocles: Oh, hi \PN! Wanna see my cool gadgets in this battle?
+\bSophocles: Oh well. I guess there's next time.
+\bSophocles: Oh well. I guess there's next time.
+\bSophocles: My gadgets were pretty cool, right?
+\bSophocles: My gadgets were pretty cool, right?
+\<<r>>Mina: Heyyy, you and your Pokémon would make a real pretty painting. I'll sketch your composition in this battle!
+\<<r>>Mina: Heyyy, you and your Pokémon would make a real pretty painting. I'll sketch your composition in this battle!
+\<<r>>Mina: At least I got your victory pose. Wanna see it?
+\<<r>>Mina: At least I got your victory pose. Wanna see it?
+\<<r>>Mina: Hehe, I got to sketch your loser's pose. Wanna see it?
+\<<r>>Mina: Hehe, I got to sketch your loser's pose. Wanna see it?
+\<<r>>Acerola: Heya \PN! I know you've grown a lot stronger since taking on Tapu Bulu. But I'm still gonna try and beat you!
+\<<r>>Acerola: Heya \PN! I know you've grown a lot stronger since taking on Tapu Bulu. But I'm still gonna try and beat you!
+\<<r>>Acerola: Hehe, that training really paid off, huh?
+\<<r>>Acerola: Hehe, that training really paid off, huh?
+\<<r>>Acerola: Hehe, not good enough! Did that give you a fright?
+\<<r>>Acerola: Hehe, not good enough! Did that give you a fright?
+\bHapu: I may be the newest Island Kahuna, but that doesn't mean I'm the weakest!
+\bHapu: I may be the newest Island Kahuna, but that doesn't mean I'm the weakest!
+\bHapu: I'll have to continue training harder so that I won't be outdone next time!
+\bHapu: I'll have to continue training harder so that I won't be outdone next time!
+\bHapu: I may be young, but don't underestimate me!
+\bHapu: I may be young, but don't underestimate me!
+\bNanu: Yawn... Well, if it isn't \PN. Let's make this quick.
+\bNanu: Yawn... Well, if it isn't \PN. Let's make this quick.
+\bNanu: See ya later.
+\bNanu: See ya later.
+\bNanu: Great, now I have to continue with this tournament.
+\bNanu: Great, now I have to continue with this tournament.
+\<<r>>Olivia: My my, it's \PN. How much more polished are you now?
+\<<r>>Olivia: My my, it's \PN. How much more polished are you now?
+\<<r>>Olivia: You're certainly much more polished than you were before.
+\<<r>>Olivia: You're certainly much more polished than you were before.
+\<<r>>Olivia: You're certainly more polished than you were before, but you could use more polishing.
+\<<r>>Olivia: You're certainly more polished than you were before, but you could use more polishing.
+\<<r>>Kahili: Let the winds of victory blow for the better trainer.
+\<<r>>Kahili: Let the winds of victory blow for the better trainer.
+\<<r>>Kahili: The wind seems to be blowing in your favor today.
+\<<r>>Kahili: The wind seems to be blowing in your favor today.
+\<<r>>Kahili: The wind seems to be blowing in my favor today.
+\<<r>>Kahili: The wind seems to be blowing in my favor today.
+\bHala: Oh ho ho! If it isn't \PN! Old Hala's gonna make you holler!
+\bHala: Oh ho ho! If it isn't \PN! Old Hala's gonna make you holler!
+\bHala: Dahahaha! Well played! You're certainly a fine Trainer with fine Pokémon!
+\bHala: Dahahaha! Well played! You're certainly a fine Trainer with fine Pokémon!
+\bHala: Don't underestimate the strength of a kahuna!
+\bHala: Don't underestimate the strength of a kahuna!
+\bHau: I'm not gonna let this end the same way it ended in the Alola League!
+\bHau: I'm not gonna let this end the same way it ended in the Alola League!
+\bHau: That was amazing! I'll be rooting for you, \PN!
+\bHau: That was amazing! I'll be rooting for you, \PN!
+\bHau: That was amazing! Root for me, ok?
+\bHau: That was amazing! Root for me, ok?
+\<<r>>Lillie: Hi \PN! I guess we have to battle, since we're here.
+\<<r>>Lillie: Hi \PN! I guess we have to battle, since we're here.
+\<<r>>Lillie: Hehe, that was a fun battle!
+\<<r>>Lillie: Hehe, that was a fun battle!
+\<<r>>Lillie: Hehe, that was a fun battle! Didn't expect to win, either!
+\<<r>>Lillie: Hehe, that was a fun battle! Didn't expect to win, either!
+\<<r>>Lusamine: Ah, \PN. It's nice that we get to battle each other when there's no world-ending stakes to fight for.
+\<<r>>Lusamine: Ah, \PN. It's nice that we get to battle each other when there's no world-ending stakes to fight for.
+\<<r>>Lusamine: That was still a great battle. You're certainly the person that saved me back in Ultra Space.
+\<<r>>Lusamine: That was still a great battle. You're certainly the person that saved me back in Ultra Space.
+\<<r>>Lusamine: That was a great battle. Looks like I've grown a lot stronger since I was stuck in Ultra Space.
+\<<r>>Lusamine: That was a great battle. Looks like I've grown a lot stronger since I was stuck in Ultra Space.
+\bGuzma: \PN! I'm gonna beat you down until there's nothing's left! Big bad Guzma is here!
+\bGuzma: \PN! I'm gonna beat you down until there's nothing's left! Big bad Guzma is here!
+\bGuzma: Tch. I'll beat you down properly next time.
+\bGuzma: Tch. I'll beat you down properly next time.
+\bGuzma: Haha! That's all you've got? I was gonna destroy even more!
+\bGuzma: Haha! That's all you've got? I was gonna destroy even more!
+\bRyuki: YO! I'll show you that I'm as good, if not better than a real gym leader!
+\bRyuki: YO! I'll show you that I'm as good, if not better than a real gym leader!
+\bRyuki: My babies won't lose to you next time!
+\bRyuki: My babies won't lose to you next time!
+\bRyuki: See that! I'm gonna rock this place!
+\bRyuki: See that! I'm gonna rock this place!
+\bEmmet: I am Emmet. I am a Subway Boss. And I like winning more than anything else. So let's start a great battle in which every Pokémon uses various moves!
+\bEmmet: I am Emmet. I am a Subway Boss. And I like winning more than anything else. So let's start a great battle in which every Pokémon uses various moves!
+\bEmmet: I am Emmet. I lost against you. Because you are the strongest Trainer I've fought lately!
+\bEmmet: I am Emmet. I lost against you. Because you are the strongest Trainer I've fought lately!
+\bEmmet: I am Emmet. I won against you. But I think I just got lucky.
+\bEmmet: I am Emmet. I won against you. But I think I just got lucky.
+\bIngo: I am the Subway Boss Ingo. Will you go on to victory or defeat? All aboard!
+\bIngo: I am the Subway Boss Ingo. Will you go on to victory or defeat? All aboard!
+\bIngo: Bravo!! Your talent has brought you to the destination called Victory!
+\bIngo: Bravo!! Your talent has brought you to the destination called Victory!
+\bIngo: Ah. Your battle was not bad at all. However, we seem to have done slightly better than you.
+\bIngo: Ah. Your battle was not bad at all. However, we seem to have done slightly better than you.
+\bNoland: Hey, hey! How's it going? You keeping up with your studies? ...Oh? You've taken on a harder look than the last time I saw you. All right! Bring it on!
+\bNoland: Hey, hey! How's it going? You keeping up with your studies? ...Oh? You've taken on a harder look than the last time I saw you. All right! Bring it on!
+\bNoland: Way to work! That was a good lesson, eh? You keep up your studies!
+\bNoland: Way to work! That was a good lesson, eh? You keep up your studies!
+\bNoland: Heh... You're a pretty bright spark... Next time, I'll come after you hard. No holds barred, understand? You keep up your studies!
+\bNoland: Heh... You're a pretty bright spark... Next time, I'll come after you hard. No holds barred, understand? You keep up your studies!
+\<<r>>Greta: Hey! Howdy! I was really looking forward to seeing you again! I won't allow a halfhearted effort! Let's get this started!
+\<<r>>Greta: Hey! Howdy! I was really looking forward to seeing you again! I won't allow a halfhearted effort! Let's get this started!
+\<<r>>Greta: Arrrgh! This is so infuriating! If we ever battle again, I won't lose! Don't you forget it! Bye-bye!
+\<<r>>Greta: Arrrgh! This is so infuriating! If we ever battle again, I won't lose! Don't you forget it! Bye-bye!
+\<<r>>Greta: Heheh! What did you expect? You have to try harder than that!
+\<<r>>Greta: Heheh! What did you expect? You have to try harder than that!
+\bTucker: Ah... The pummeling roar of the crowd... Their furnace-like heat of excitement... This is a wonderful place... Let the battle begin!
+\bTucker: Ah... The pummeling roar of the crowd... Their furnace-like heat of excitement... This is a wonderful place... Let the battle begin!
+\bTucker: You're genuinely fantastic! I will very much look forward to our next encounter!
+\bTucker: You're genuinely fantastic! I will very much look forward to our next encounter!
+\bTucker: Ahahaha! Aren't you embarrassed? Everyone's watching!
+\bTucker: Ahahaha! Aren't you embarrassed? Everyone's watching!
+\<<r>>Lucy: You again... I've trampled flowers and braved storms to get to where I am... I don't feel any compulsion to keep losing to the same opponent. Now! Come on!
+\<<r>>Lucy: You again... I've trampled flowers and braved storms to get to where I am... I don't feel any compulsion to keep losing to the same opponent. Now! Come on!
+\<<r>>Lucy: Urk... That's all there is... Disappear already...
+\<<r>>Lucy: Urk... That's all there is... Disappear already...
+\<<r>>Lucy: Humph... Your luck ran out before this battle.
+\<<r>>Lucy: Humph... Your luck ran out before this battle.
+\bSpenser: Gwahahah! This time, I won't bluster or hold back. Ready now? Prepare to lose! Kaaah!
+\bSpenser: Gwahahah! This time, I won't bluster or hold back. Ready now? Prepare to lose! Kaaah!
+\bSpenser: Gwahahah! My brethren and I will be eagerly awaiting the next opportunity to see you!
+\bSpenser: Gwahahah! My brethren and I will be eagerly awaiting the next opportunity to see you!
+\bSpenser: Gwahahaha! My brethren, we have nothing to fear!
+\bSpenser: Gwahahaha! My brethren, we have nothing to fear!
+\<<r>>Anabel: Fufu... I won't have to hold back against you... It's been too long since I've been able to battle without thinking about anything... Let's begin, shall we?
+\<<r>>Anabel: Fufu... I won't have to hold back against you... It's been too long since I've been able to battle without thinking about anything... Let's begin, shall we?
+\<<r>>Anabel: Fufu, congratulations... I have never had a Pokémon battle so enjoyable before... I wish I could battle with you again...
+\<<r>>Anabel: Fufu, congratulations... I have never had a Pokémon battle so enjoyable before... I wish I could battle with you again...
+\<<r>>Anabel: I'm very sorry... That was disappointing.
+\<<r>>Anabel: I'm very sorry... That was disappointing.
+\bBrandon: Ah, \PN. You did well to beat me last time. Now then, bring me everything you have! I'm braced for it all!
+\bBrandon: Ah, \PN. You did well to beat me last time. Now then, bring me everything you have! I'm braced for it all!
+\bBrandon: That's it! You've done it! You kept working for this!
+\bBrandon: That's it! You've done it! You kept working for this!
+\bBrandon: Hey! Don't give up now! Get up! Don't lose faith in yourself!
+\bBrandon: Hey! Don't give up now! Get up! Don't lose faith in yourself!
+\bPalmer: Hi \PN! Show me the bond you've built with your Pokémon. Show me what you've learned through battles with Trainers!
+\bPalmer: Hi \PN! Show me the bond you've built with your Pokémon. Show me what you've learned through battles with Trainers!
+\bPalmer: A magnificent bout that was! Let's battle again!
+\bPalmer: A magnificent bout that was! Let's battle again!
+\bMilo: Ah, it's \PN! I've heard many things about you. My name's Milo, and I'm quite partial to Grass-type Pokémon. This'll be a real doozy of a battle!
+\bMilo: Ah, it's \PN! I've heard many things about you. My name's Milo, and I'm quite partial to Grass-type Pokémon. This'll be a real doozy of a battle!
+\bMilo: That must have been a fulfilling Pokémon battle for you! Until next time!
+\bMilo: That must have been a fulfilling Pokémon battle for you! Until next time!
+\bMilo: Don't underestimate the power of Grass! Until next time!
+\bMilo: Don't underestimate the power of Grass! Until next time!
+\<<r>>Nessa: Well, if it isn't the famous \PN. I'm Nessa. I love fishing, but I love Pokémon battles even more and I'm itching for a battle with you!
+\<<r>>Nessa: Well, if it isn't the famous \PN. I'm Nessa. I love fishing, but I love Pokémon battles even more and I'm itching for a battle with you!
+\<<r>>Nessa: How...? How can this be?! *sigh* Now that I've battled you, I think I understand. Keep going, \PN.
+\<<r>>Nessa: How...? How can this be?! *sigh* Now that I've battled you, I think I understand. Keep going, \PN.
+\<<r>>Nessa: What did you think of our graceful Water-type moves? I've worked to refine them to their purest form, y'know.
+\<<r>>Nessa: What did you think of our graceful Water-type moves? I've worked to refine them to their purest form, y'know.
+\bKabu: Oh, it's \PN. I am Kabu. You've got to remember that in the end, the match is decided by which side is able to unleash their true potential. Show me what you've got!
+\bKabu: Oh, it's \PN. I am Kabu. You've got to remember that in the end, the match is decided by which side is able to unleash their true potential. Show me what you've got!
+\bKabu: Clearly, your talent surpassed my many years of experience. I still have much to learn!
+\bKabu: Clearly, your talent surpassed my many years of experience. I still have much to learn!
+\bKabu: That last battle raged hotter than even flames! But you'll need to burn even brighter to beat me!
+\bKabu: That last battle raged hotter than even flames! But you'll need to burn even brighter to beat me!
+\<<r>>Bea: Trainer of Pikachu. I've trained hard for this rematch.
+\<<r>>Bea: Trainer of Pikachu. I've trained hard for this rematch.
+\<<r>>Bea: I will continue to train.
+\<<r>>Bea: I will continue to train.
+\bAllister: R-Ready.
+\bAllister: R-Ready.
+\bAllister: U-Until next time.
+\bAllister: U-Until next time.
+\<<r>>Opal: Oh? Ready for another quiz?
+\<<r>>Opal: Oh? Ready for another quiz?
+\<<r>>Opal: I've grown tired. Leave.
+\<<r>>Opal: I've grown tired. Leave.
+\<<r>>Opal: You need to appreciate pink more.
+\<<r>>Opal: You need to appreciate pink more.
+\bGordie: Hey there. The name's Gordie. I admit I feel a little bad for doing this to you, but... I'm going to use this match to show the crowd that my Pokémon are unbeatable! So, let's get this over with!
+\bGordie: Hey there. The name's Gordie. I admit I feel a little bad for doing this to you, but... I'm going to use this match to show the crowd that my Pokémon are unbeatable! So, let's get this over with!
+\bGordie: That was... impressive. I just need to train harder, that's all.
+\bGordie: That was... impressive. I just need to train harder, that's all.
+\bGordie: Well, you conducted yourself just as I would have expected, \PN. All it takes is one pitfall for a battle to end in disaster, and that's what happened here.
+\bGordie: Well, you conducted yourself just as I would have expected, \PN. All it takes is one pitfall for a battle to end in disaster, and that's what happened here.
+\<<r>>Melony: Hey \PN. I am Melony. I think you'll find my battle style is quite severe. You won't be able to escape when I freeze you solid!
+\<<r>>Melony: Hey \PN. I am Melony. I think you'll find my battle style is quite severe. You won't be able to escape when I freeze you solid!
+\<<r>>Melony: \PN... You're pretty good, huh? Of course, seeing my Pokémon lose is sad, but to meet someone so young with such ability is quite grand. Well done!
+\<<r>>Melony: \PN... You're pretty good, huh? Of course, seeing my Pokémon lose is sad, but to meet someone so young with such ability is quite grand. Well done!
+\<<r>>Melony: You know, I can bring the temperature down even lower. Until next time.
+\<<r>>Melony: You know, I can bring the temperature down even lower. Until next time.
+\bPiers: This crowd... I'll get the audience pumped up, even without usin' Dynamax!
+\bPiers: This crowd... I'll get the audience pumped up, even without usin' Dynamax!
+\bPiers: That's it?! Piers doesn't do encores, but I admit I'm tempted right now!
+\bPiers: That's it?! Piers doesn't do encores, but I admit I'm tempted right now!
+\bRaihan: Finally! I've been waiting for someone strong to battle, but I didn't think it would be you, \PN! Let's bring the storm!
+\bRaihan: Finally! I've been waiting for someone strong to battle, but I didn't think it would be you, \PN! Let's bring the storm!
+\bRaihan: I might have lost, but I still look good. Maybe I should snap a quick selfie...
+\bRaihan: I might have lost, but I still look good. Maybe I should snap a quick selfie...
+\bRaihan: That was a great victory. Time for a great selfie!
+\bRaihan: That was a great victory. Time for a great selfie!
+\bHop: \PN! I'll defeat you for my brother Leon!
+\bHop: \PN! I'll defeat you for my brother Leon!
+\bHop: Dang... I didn't know you were this strong!
+\bHop: Dang... I didn't know you were this strong!
+\bHop: Now Leon has one less worry!
+\bHop: Now Leon has one less worry!
+\<<r>>Marnie: Glad you could make it without any trouble, \PN. Let's battle!
+\<<r>>Marnie: Glad you could make it without any trouble, \PN. Let's battle!
+\<<r>>Marnie: You were amazing. And I did my best.
+\<<r>>Marnie: You were amazing. And I did my best.
+\<<r>>Magnolia: My, if it isn't \PN. Thank you again for you help in stopping the Darkest Day, but that doesn't mean I'll hold back in this battle.
+\<<r>>Magnolia: My, if it isn't \PN. Thank you again for you help in stopping the Darkest Day, but that doesn't mean I'll hold back in this battle.
+\<<r>>Magnolia: I suppose I need to do more research on how to use Dynamax more effectively.
+\<<r>>Magnolia: I suppose I need to do more research on how to use Dynamax more effectively.
+\<<r>>Magnolia: I suppose my research on using Dynamax paid off.
+\<<r>>Magnolia: I suppose my research on using Dynamax paid off.
+\<<r>>Sonia: Hey \PN! I'm not much of a battler, but I'll show you how knowledge on Pokémon can give you an advantage in battle!
+\<<r>>Sonia: Hey \PN! I'm not much of a battler, but I'll show you how knowledge on Pokémon can give you an advantage in battle!
+\<<r>>Sonia: Phew! I gave that everything I had and used all my knowledge and still couldn't beat you. You're truly incredible!
+\<<r>>Sonia: Phew! I gave that everything I had and used all my knowledge and still couldn't beat you. You're truly incredible!
+\<<r>>Sonia: Phew! I gave that everything I had and used all my knowledge and still barely won. You're truly incredible!
+\<<r>>Sonia: Phew! I gave that everything I had and used all my knowledge and still barely won. You're truly incredible!
+\<<r>>Cissy: Ah, \PN. It's a shame I can't force you to use Water-type Pokémon here, but I'll still beat you.
+\<<r>>Cissy: Ah, \PN. It's a shame I can't force you to use Water-type Pokémon here, but I'll still beat you.
+\<<r>>Cissy: Hmph. If only you'd been using Water-type Pokémon as well.
+\<<r>>Cissy: Hmph. If only you'd been using Water-type Pokémon as well.
+\<<r>>Cissy: Told you so.
+\<<r>>Cissy: Told you so.
+\bDanny: Hey, \PN. No need for a mountain trial this time, let's just battle!
+\bDanny: Hey, \PN. No need for a mountain trial this time, let's just battle!
+\bDanny: Don't worry about it, I'll get better.
+\bDanny: Don't worry about it, I'll get better.
+\bDanny: Don't worry about it, you'll get better.
+\bDanny: Don't worry about it, you'll get better.
+\bRudy: Hi \PN. Don't think I'm holding back this time.
+\bRudy: Hi \PN. Don't think I'm holding back this time.
+\bRudy: I'll battle you again when you're even better.
+\bRudy: I'll battle you again when you're even better.
+\<<r>>Luana: Oh my, it's \PN! Looks like you get to see our improved combinations.
+\<<r>>Luana: Oh my, it's \PN! Looks like you get to see our improved combinations.
+\<<r>>Luana: There are still some surprises after all.
+\<<r>>Luana: There are still some surprises after all.
+\bPaul: Oh, \PN. What am I doing here? To prove myself as the strongest trainer in the world, of course. Let's see how much we've both improved since last time.
+\bPaul: Oh, \PN. What am I doing here? To prove myself as the strongest trainer in the world, of course. Let's see how much we've both improved since last time.
+\bPaul: I'd expect nothing less from you. Until next time.
+\bPaul: I'd expect nothing less from you. Until next time.
+\bPaul: Hmph. That wasn't on purpose, was it?
+\bPaul: Hmph. That wasn't on purpose, was it?
+\bTrip: Heh, \PN. Can't wait to beat you properly again!
+\bTrip: Heh, \PN. Can't wait to beat you properly again!
+\bTrip: I'm not surprised. Until next time.
+\bTrip: I'm not surprised. Until next time.
+\bTrip: Hmph. Is that all?
+\bTrip: Hmph. Is that all?
+\bDrake: Hey, \PN! Let's see what two champions can do.
+\bDrake: Hey, \PN! Let's see what two champions can do.
+\bDrake: It's always great to battle someone on my level.
+\bDrake: It's always great to battle someone on my level.
+\bGiovanni: \PN... Crushing my plans time and time again. Get ready for a world of pain!
+\bGiovanni: \PN... Crushing my plans time and time again. Get ready for a world of pain!
+\bGiovanni: Grr... I will have my revenge!
+\bGiovanni: Grr... I will have my revenge!
+\bGiovanni: Hmm... All according to plan.
+\bGiovanni: Hmm... All according to plan.
+\bLance: We meet again, \PN. Thank you again for supporting me in my work for the Pokémon G-Men. I'm excited to battle you - as equals!
+\bLance: We meet again, \PN. Thank you again for supporting me in my work for the Pokémon G-Men. I'm excited to battle you - as equals!
+\bLance: That was a great battle! Looks like you've surpassed me.
+\bLance: That was a great battle! Looks like you've surpassed me.
+\bLance: That was close, but you're not quite there yet.
+\bLance: That was close, but you're not quite there yet.
+\bSteven: Well \PN, I know how strong you are already. Let's battle!
+\bSteven: Well \PN, I know how strong you are already. Let's battle!
+\bSteven: I suppose you're the strongest there is!
+\bSteven: I suppose you're the strongest there is!
+\bSteven: I'll be the strongest there is next time.
+\bSteven: I'll be the strongest there is next time.
+\bWallace: How good to see you again, \PN. Surely you remember me this time. Well, even if you don't, my masterful performance will force you to!
+\bWallace: How good to see you again, \PN. Surely you remember me this time. Well, even if you don't, my masterful performance will force you to!
+\bWallace: Your masterful performance bedazzled me!
+\bWallace: Your masterful performance bedazzled me!
+\bWallace: Don't you know, beauty contributes to strength?
+\bWallace: Don't you know, beauty contributes to strength?
+\<<r>>Cynthia: Ah, \PN. It's good to have the opportunity to battle you again - with no holds barred!
+\<<r>>Cynthia: Ah, \PN. It's good to have the opportunity to battle you again - with no holds barred!
+\<<r>>Cynthia: That battle was too much fun!
+\<<r>>Cynthia: That battle was too much fun!
+\bAlder: Oh... \PN! Let's have a good fight.
+\bAlder: Oh... \PN! Let's have a good fight.
+\bAlder: Well done. Keep going forwards!
+\bAlder: Well done. Keep going forwards!
+\bAlder: Another step further.
+\bAlder: Another step further.
+\<<r>>Iris: Hey \PN! Let me show you how much I've improved since the last time we battled!
+\<<r>>Iris: Hey \PN! Let me show you how much I've improved since the last time we battled!
+\<<r>>Iris: Phew... I've gotta keep improving still!
+\<<r>>Iris: Phew... I've gotta keep improving still!
+\<<r>>Iris: Phew... That was a tough battle!
+\<<r>>Iris: Phew... That was a tough battle!
+\bAlain: Of all people I get to battle here, it's you, \PN. I'm glad we get the chance to battle again.
+\bAlain: Of all people I get to battle here, it's you, \PN. I'm glad we get the chance to battle again.
+\bAlain: As expected. Stand proud \PN, you're strong.
+\bAlain: As expected. Stand proud \PN, you're strong.
+\bAlain: Unlucky \PN, don't underestimate me. Remember that I've beaten you before, even if it was a close battle back then.
+\bAlain: Unlucky \PN, don't underestimate me. Remember that I've beaten you before, even if it was a close battle back then.
+\<<r>>Diantha: Oh, \PN! I've been hoping to battle you again and I'm glad we get the chance to do so here!
+\<<r>>Diantha: Oh, \PN! I've been hoping to battle you again and I'm glad we get the chance to do so here!
+\<<r>>Diantha: Witnessing the noble spirits of you and your Pokémon in battle has really touched my heart...
+\<<r>>Diantha: Witnessing the noble spirits of you and your Pokémon in battle has really touched my heart...
+\<<r>>Diantha: Oh, fantastic! My team was pretty cool, right? It's a bit embarrassing to show off, but I love to show their best sides!
+\<<r>>Diantha: Oh, fantastic! My team was pretty cool, right? It's a bit embarrassing to show off, but I love to show their best sides!
+\bGladion: Let's do this, \PN! I'm giving this everything I've got, so don't hold back.
+\bGladion: Let's do this, \PN! I'm giving this everything I've got, so don't hold back.
+\bGladion: That's the \PN I'd expect to battle. This is your victory.
+\bGladion: That's the \PN I'd expect to battle. This is your victory.
+\bGladion: That's the \PN I'd expect to battle. Took me a lot more than I thought I'd need to win!
+\bGladion: That's the \PN I'd expect to battle. Took me a lot more than I thought I'd need to win!
+\bKukui: Are you pumped, cousin? Let's have fun while giving it everything we've got!
+\bKukui: Are you pumped, cousin? Let's have fun while giving it everything we've got!
+\bKukui: Woo! Wonderful fight. Let's do it again someday when we've got time.
+\bKukui: Woo! Wonderful fight. Let's do it again someday when we've got time.
+\bKukui: Woo! I couldn't have such a satisfying victory against anyone else!
+\bKukui: Woo! I couldn't have such a satisfying victory against anyone else!
+\bLeon: Good to see you here, \PN. Ready for a Champion Time?
+\bLeon: Good to see you here, \PN. Ready for a Champion Time?
+\bLeon: That truly was a Champion Time!
+\bLeon: That truly was a Champion Time!
 \b{1} GC Credits have been awarded to you.
 \b{1} GC Credits have been awarded to you.
+\bBrock: They will have a hard time inflicting any damage on us!
+\bBrock: They will have a hard time inflicting any damage on us!
+\bBrock: Let me show you my rock-hard willpower!
+\bBrock: Let me show you my rock-hard willpower!
+\bBrock: Well, I'll see you around!
+\bBrock: Well, I'll see you around!
+\<<r>>Misty: I'll support you with all I got!
+\<<r>>Misty: I'll support you with all I got!
+\<<r>>Misty: Woohoo! Can't wait to test out our new strength!
+\<<r>>Misty: Woohoo! Can't wait to test out our new strength!
+\<<r>>Misty: Bye!
+\<<r>>Misty: Bye!
+\bLt. Surge: Let's join forces.
+\bLt. Surge: Let's join forces.
+\bLt. Surge: I'll shock them into surrender!
+\bLt. Surge: I'll shock them into surrender!
+\bLt. Surge: Dismissed.
+\bLt. Surge: Dismissed.
+\<<r>>Erika: I'll do my best not to let you down!
+\<<r>>Erika: I'll do my best not to let you down!
+\<<r>>Erika: Oh my, how lovely!
+\<<r>>Erika: Oh my, how lovely!
+\<<r>>Erika: I'm afraid I might doze off.
+\<<r>>Erika: I'm afraid I might doze off.
+\<<r>>Sabrina: I had a vision of this moment.
+\<<r>>Sabrina: I had a vision of this moment.
+\<<r>>Sabrina: Let's witness the future with our own eyes!
+\<<r>>Sabrina: Let's witness the future with our own eyes!
+\<<r>>Sabrina: I've already foreseen it.
+\<<r>>Sabrina: I've already foreseen it.
+\<<r>>Janine: I'm the real deal!
+\<<r>>Janine: I'm the real deal!
+\<<r>>Janine: Looks like I'm up!
+\<<r>>Janine: Looks like I'm up!
+\<<r>>Janine: See ya later!
+\<<r>>Janine: See ya later!
+\bBlaine: My fiery Pokémon will incinerate all challengers!
+\bBlaine: My fiery Pokémon will incinerate all challengers!
+\bBlaine: Yeah, this sets my heart aflame!
+\bBlaine: Yeah, this sets my heart aflame!
+\bBlaine: Until we meet again!
+\bBlaine: Until we meet again!
+\bBill: You've come at the right time.
+\bBill: You've come at the right time.
+\bBill: Can I count on you?
+\bBill: Can I count on you?
+\bBill: We'll keep in touch!
+\bBill: We'll keep in touch!
+\<<r>>Lorelei: May I go with you?
+\<<r>>Lorelei: May I go with you?
+\<<r>>Lorelei: They will be at my mercy when they're frozen solid.
+\<<r>>Lorelei: They will be at my mercy when they're frozen solid.
+\<<r>>Lorelei: Pardon.
+\<<r>>Lorelei: Pardon.
+\bRyuki: Awww yeah! I'm all fired up!
+\bRyuki: Awww yeah! I'm all fired up!
+\bRyuki: You're a star, man!
+\bRyuki: You're a star, man!
+\bRyuki: Fine by me!
+\bRyuki: Fine by me!
+\<<r>>Agatha: I'll show you how a real Trainer battles.
+\<<r>>Agatha: I'll show you how a real Trainer battles.
+\<<r>>Agatha: You have a good eye, child, asking me to come along.
+\<<r>>Agatha: You have a good eye, child, asking me to come along.
+\bTrace: What d'you say? You wanna come with me?
+\bTrace: What d'you say? You wanna come with me?
+\bTrace: Th-thanks, pal! It'll be a big relief to have you!
+\bTrace: Th-thanks, pal! It'll be a big relief to have you!
+\bTrace: Right... Then I'll just be here...
+\bTrace: Right... Then I'll just be here...
+\bBlue: Just leave everything to me!
+\bBlue: Just leave everything to me!
+\bBlue: Follow my lead and try to keep up.
+\bBlue: Follow my lead and try to keep up.
+\bBlue: Smell ya later!
+\bBlue: Smell ya later!
+\<<r>>Leaf: Nice to meet you!
+\<<r>>Leaf: Nice to meet you!
+\<<r>>Leaf: This looks like a job for me!
+\<<r>>Leaf: This looks like a job for me!
+\<<r>>Leaf: See you around!
+\<<r>>Leaf: See you around!
+\bRed: ...
+\bRed: ...
+\bRed: Hm!
+\bRed: Hm!
+\bRed: Mmh!
+\bRed: Mmh!
+\bOak: Are you in need of my expertise?
+\bOak: Are you in need of my expertise?
+\bOak: Take care!
+\bOak: Take care!
+\bGiovanni: Underestimate a man like me and you'll be in a world of pain.
+\bGiovanni: Underestimate a man like me and you'll be in a world of pain.
+\bGiovanni: It was only a matter of time.
+\bGiovanni: It was only a matter of time.
+\bFalkner: Let's chase the clouds.
+\bFalkner: Let's chase the clouds.
+\bFalkner: The wind is with us! There's no time to lose!
+\bFalkner: The wind is with us! There's no time to lose!
+\bFalkner: See you later.
+\bFalkner: See you later.
+\bBugsy: Let me demonstrate what I've learned from my studies!
+\bBugsy: Let me demonstrate what I've learned from my studies!
+\bBugsy: Bye!
+\bBugsy: Bye!
+\<<r>>Whitney: You just can't help to be infatuated with me, huh?
+\<<r>>Whitney: You just can't help to be infatuated with me, huh?
+\<<r>>Whitney: Hey!
+\<<r>>Whitney: Hey!
+\bMorty: I can see what others cannot.
+\bMorty: I can see what others cannot.
+\bMorty: We're aiming for number one.
+\bMorty: We're aiming for number one.
+\bMorty: Later!
+\bMorty: Later!
+\bChuck: Kyah!
+\bChuck: Kyah!
+\bChuck: You better be ready!
+\bChuck: You better be ready!
+\bChuck: Hoh!
+\bChuck: Hoh!
+\<<r>>Jasmine: Steel will hang on to the very end!
+\<<r>>Jasmine: Steel will hang on to the very end!
+\<<r>>Jasmine: I'd love to join you!
+\<<r>>Jasmine: I'd love to join you!
+\<<r>>Jasmine: See you!
+\<<r>>Jasmine: See you!
+\bPryce: I do not lose easily.
+\bPryce: I do not lose easily.
+\bPryce: I will lend you my strength, young one.
+\bPryce: I will lend you my strength, young one.
+\bPryce: Farewell.
+\bPryce: Farewell.
+\<<r>>Clair: I will use my full power against any opponent.
+\<<r>>Clair: I will use my full power against any opponent.
+\<<r>>Clair: Fine! I suppose I can help you out.
+\<<r>>Clair: Fine! I suppose I can help you out.
+\<<r>>Clair: Well, I'll see you later.
+\<<r>>Clair: Well, I'll see you later.
+\bWill: Nothing stands a chance against my psychic powers.
+\bWill: Nothing stands a chance against my psychic powers.
+\bWill: My, oh marvelous.
+\bWill: My, oh marvelous.
+\bWill: See you!
+\bWill: See you!
+\bKoga: They shall feel the despair of poison!
+\bKoga: They shall feel the despair of poison!
+\bKoga: I would be honored to accompany you.
+\bKoga: I would be honored to accompany you.
+\bKoga: Begone!
+\bKoga: Begone!
+\bBruno: Believe in our potential!
+\bBruno: Believe in our potential!
+\bBruno: Off you go.
+\bBruno: Off you go.
+\<<r>>Karen: I'm really a force to be reckoned with!
+\<<r>>Karen: I'm really a force to be reckoned with!
+\<<r>>Karen: I suppose I'm satisfied.
+\<<r>>Karen: I suppose I'm satisfied.
+\<<r>>Karen: Till we meet again.
+\<<r>>Karen: Till we meet again.
+\bLance: Something tells me the two of us are going to make a first-class team.
+\bLance: Something tells me the two of us are going to make a first-class team.
+\bLance: Allow me to lend you my strength, whenever you should need it.
+\bLance: Allow me to lend you my strength, whenever you should need it.
+\bLance: Later.
+\bLance: Later.
+\<<r>>Lyra: I'm not sure what the future holds, but we'll have fun no matter what!
+\<<r>>Lyra: I'm not sure what the future holds, but we'll have fun no matter what!
+\<<r>>Lyra: Time for an adventure!
+\<<r>>Lyra: Time for an adventure!
+\<<r>>Lyra: Bye-bye!
+\<<r>>Lyra: Bye-bye!
+\bSilver: Oh, it's you. Whatever...
+\bSilver: Oh, it's you. Whatever...
+\bSilver: Let's see what you're made of.
+\bSilver: Let's see what you're made of.
+\bSilver: Yeah.
+\bSilver: Yeah.
+\bElm: How's it going?
+\bElm: How's it going?
+\bElm: Oh?
+\bElm: Oh?
+\<<r>>Roxanne: Let's strategize before a battle.
+\<<r>>Roxanne: Let's strategize before a battle.
+\<<r>>Roxanne: I shall accompany you.
+\<<r>>Roxanne: I shall accompany you.
+\<<r>>Roxanne: Then excuse me, while I am planning my moves.
+\<<r>>Roxanne: Then excuse me, while I am planning my moves.
+\bBrawly: The next big wave! Nice to meet you!
+\bBrawly: The next big wave! Nice to meet you!
+\bBrawly: I think this will be a good wave to ride!
+\bBrawly: I think this will be a good wave to ride!
+\bBrawly: Later.
+\bBrawly: Later.
+\bWattson: I'm looking forward to our electrifying battle!
+\bWattson: I'm looking forward to our electrifying battle!
+\bWattson: We'll make sparks fly out from them!
+\bWattson: We'll make sparks fly out from them!
+\bWattson: Wahahahah!
+\bWattson: Wahahahah!
+\<<r>>Flannery: Your fiery passion! It's gonna overheat!
+\<<r>>Flannery: Your fiery passion! It's gonna overheat!
+\<<r>>Flannery: Wait, we're totally gonna win together, right?
+\<<r>>Flannery: Wait, we're totally gonna win together, right?
+\<<r>>Flannery: Bye-bye!
+\<<r>>Flannery: Bye-bye!
+\bNorman: Let me show you my newly honed skills.
+\bNorman: Let me show you my newly honed skills.
+\bNorman: You better give it your best shot!
+\bNorman: You better give it your best shot!
+\bNorman: Take care.
+\bNorman: Take care.
+\<<r>>Winona: Witness our elegant choreography!
+\<<r>>Winona: Witness our elegant choreography!
+\<<r>>Winona: With splendor!
+\<<r>>Winona: With splendor!
+\<<r>>Winona: Until later then.
+\<<r>>Winona: Until later then.
+\bTate: We're gonna surprise you! \<<r>>Liza: Our awesome, powerful combination!
+\bTate: We're gonna surprise you! \<<r>>Liza: Our awesome, powerful combination!
+\bTate: I sense we'll work well together!
+\bTate: I sense we'll work well together!
+\<<r>>Liza: See ya!
+\<<r>>Liza: See ya!
+\bJuan: I care about winning beautifully!
+\bJuan: I care about winning beautifully!
+\bJuan: Please, they shall bear witness to our artistry.
+\bJuan: Please, they shall bear witness to our artistry.
+\bJuan: Ahahaha!
+\bJuan: Ahahaha!
+\bSidney: I think we'll have fun with this.
+\bSidney: I think we'll have fun with this.
+\bSidney: Nothing's gonna stop us!
+\bSidney: Nothing's gonna stop us!
+\bSidney: Later!
+\bSidney: Later!
+\<<r>>Phoebe: Just see if they can even touch my Pokémon!
+\<<r>>Phoebe: Just see if they can even touch my Pokémon!
+\<<r>>Phoebe: I already foresee a bond between us!
+\<<r>>Phoebe: I already foresee a bond between us!
+\<<r>>Phoebe: See you again!
+\<<r>>Phoebe: See you again!
+\<<r>>Glacia: Sigh. So many weak opponents.
+\<<r>>Glacia: Sigh. So many weak opponents.
+\<<r>>Glacia: I sincerely hope you can show me a bit more fun than the last few.
+\<<r>>Glacia: I sincerely hope you can show me a bit more fun than the last few.
+\<<r>>Glacia: Farewell.
+\<<r>>Glacia: Farewell.
+\bDrake: A team's true worth is in the strength of their spirit!
+\bDrake: A team's true worth is in the strength of their spirit!
+\bDrake: Let us press onward together!
+\bDrake: Let us press onward together!
+\bDrake: Farewell!!
+\bDrake: Farewell!!
+\bSteven: When it comes down to it, I'm just the strongest there is right now.
+\bSteven: When it comes down to it, I'm just the strongest there is right now.
+\bSteven: Imagine what we could do as a team.
+\bSteven: Imagine what we could do as a team.
+\bSteven: See you around.
+\bSteven: See you around.
+\bWallace: I represent beauty as well as intelligence.
+\bWallace: I represent beauty as well as intelligence.
+\bWallace: And I want to feel bedazzled by your masterful performance.
+\bWallace: And I want to feel bedazzled by your masterful performance.
+\bWallace: I'll be seeing you.
+\bWallace: I'll be seeing you.
+\bWally: My Pokémon have given me the courage and strength to fight. I have to win for their sake!
+\bWally: My Pokémon have given me the courage and strength to fight. I have to win for their sake!
+\bWally: I promise, I won't let you down.
+\bWally: I promise, I won't let you down.
+\bWally: Bye!
+\bWally: Bye!
+\<<r>>May: I'm going to try to find what I can do to help!
+\<<r>>May: I'm going to try to find what I can do to help!
+\<<r>>May: I was hoping you'd decide to take me with you!
+\<<r>>May: I was hoping you'd decide to take me with you!
+\<<r>>May: Bye!
+\<<r>>May: Bye!
+\bBrendan: If you ever need help, give me a call! I'm your guy!
+\bBrendan: If you ever need help, give me a call! I'm your guy!
+\bBrendan: I'm going with you! Let's show 'em what we're made of!
+\bBrendan: I'm going with you! Let's show 'em what we're made of!
+\bBrendan: See ya.
+\bBrendan: See ya.
+\bBirch: Imagine seeing you here!
+\bBirch: Imagine seeing you here!
+\bBirch: Alright, we will get the hang of this.
+\bBirch: Alright, we will get the hang of this.
+\bBirch: Sure!
+\bBirch: Sure!
+\bMaxie: To propel humanity to greater heights of progress and evolution.
+\bMaxie: To propel humanity to greater heights of progress and evolution.
+\bMaxie: I see you require my help. And thus, we become the strongest.
+\bMaxie: I see you require my help. And thus, we become the strongest.
+\bMaxie: Farewell.
+\bMaxie: Farewell.
+\bArchie: To return everything to its unspoiled beginnings!
+\bArchie: To return everything to its unspoiled beginnings!
+\bArchie: No question about it. Bwahaha! Leave it to me!
+\bArchie: No question about it. Bwahaha! Leave it to me!
+\bArchie: See ya later.
+\bArchie: See ya later.
+\bRoark: We will smash our way through any obstacle.
+\bRoark: We will smash our way through any obstacle.
+\bRoark: I'll show you this tough coal miner's true strength.
+\bRoark: I'll show you this tough coal miner's true strength.
+\bRoark: See you around.
+\bRoark: See you around.
+\<<r>>Gardenia: Today is another day where we can give it our all!
+\<<r>>Gardenia: Today is another day where we can give it our all!
+\<<r>>Gardenia: When it comes to plant Pokémon, you can't go wrong with me.
+\<<r>>Gardenia: When it comes to plant Pokémon, you can't go wrong with me.
+\<<r>>Gardenia: Bye bye! Catch you later!
+\<<r>>Gardenia: Bye bye! Catch you later!
+\<<r>>Maylene: I'll accept an invitation anytime, anywhere!
+\<<r>>Maylene: I'll accept an invitation anytime, anywhere!
+\<<r>>Maylene: Can I come with you?
+\<<r>>Maylene: Can I come with you?
+\<<r>>Maylene: Bye.
+\<<r>>Maylene: Bye.
+\bCrasher Wake: The torrential masked master will wash them all away!
+\bCrasher Wake: The torrential masked master will wash them all away!
+\bCrasher Wake: Feast your eyes on the monster wave that I bring!
+\bCrasher Wake: Feast your eyes on the monster wave that I bring!
+\bCrasher Wake: So long!
+\bCrasher Wake: So long!
+\<<r>>Fantina: You wish to see me dance, yes?
+\<<r>>Fantina: You wish to see me dance, yes?
+\<<r>>Fantina: You choose me? Oh, no, I choose you!
+\<<r>>Fantina: You choose me? Oh, no, I choose you!
+\<<r>>Fantina: Au revoir!
+\<<r>>Fantina: Au revoir!
+\bByron: I have the confidence to batter down any defenses!
+\bByron: I have the confidence to batter down any defenses!
+\bByron: This is where we make our stand!
+\bByron: This is where we make our stand!
+\<<r>>Candice: My focus can melt ice! I'm ready to go.
+\<<r>>Candice: My focus can melt ice! I'm ready to go.
+\<<r>>Candice: I'll show you, so you better be ready!
+\<<r>>Candice: I'll show you, so you better be ready!
+\<<r>>Candice: Got it!
+\<<r>>Candice: Got it!
+\bVolkner: Every one of my Pokémon are top class in potential.
+\bVolkner: Every one of my Pokémon are top class in potential.
+\bVolkner: You need my help? Ehh, sure.
+\bVolkner: You need my help? Ehh, sure.
+\bVolkner: Later.
+\bVolkner: Later.
+\bAaron: Let's give it our best shot.
+\bAaron: Let's give it our best shot.
+\bAaron: Later!
+\bAaron: Later!
+\<<r>>Bertha: Well, would you show this old lady how much you've learned?
+\<<r>>Bertha: Well, would you show this old lady how much you've learned?
+\<<r>>Bertha: Don't worry. This old lady has your back.
+\<<r>>Bertha: Don't worry. This old lady has your back.
+\<<r>>Bertha: Next time then.
+\<<r>>Bertha: Next time then.
+\bFlint: I can feel your determination. Your will is truly on fire!
+\bFlint: I can feel your determination. Your will is truly on fire!
+\bFlint: How about if I tag along? I bet I can spice things up a bit.
+\bFlint: How about if I tag along? I bet I can spice things up a bit.
+\bFlint: See ya.
+\bFlint: See ya.
+\bLucian: Ah, hello. You're here to pick me, too?
+\bLucian: Ah, hello. You're here to pick me, too?
+\bLucian: I'm more than happy to be of assistance.
+\bLucian: I'm more than happy to be of assistance.
+\bLucian: Take care!
+\bLucian: Take care!
+\<<r>>Cynthia: It's time to show the world why I'm proud to be a Champion!
+\<<r>>Cynthia: It's time to show the world why I'm proud to be a Champion!
+\<<r>>Cynthia: Heheh, I knew you'd choose me.
+\<<r>>Cynthia: Heheh, I knew you'd choose me.
+\<<r>>Cynthia: I'll be seeing you.
+\<<r>>Cynthia: I'll be seeing you.
+\bBarry: I'm gonna have to fine you a billion if you do not pick me!
+\bBarry: I'm gonna have to fine you a billion if you do not pick me!
+\bBarry: Heh, so happy! I can't even keep a straight face right now!
+\bBarry: Heh, so happy! I can't even keep a straight face right now!
+\bBarry: I don't get it...
+\bBarry: I don't get it...
+\<<r>>Dawn: If you ever need help, I can be your mentor!
+\<<r>>Dawn: If you ever need help, I can be your mentor!
+\<<r>>Dawn: United like this, our dream team has no chance of losing!
+\<<r>>Dawn: United like this, our dream team has no chance of losing!
+\<<r>>Dawn: Catch you later!
+\<<r>>Dawn: Catch you later!
+\bLucas: You and me are a dream team. Nobody can beat us!
+\bLucas: You and me are a dream team. Nobody can beat us!
+\bLucas: You can bet I'll do my best!
+\bLucas: You can bet I'll do my best!
+\bLucas: Be seein' ya!
+\bLucas: Be seein' ya!
+\bRowan: It's been a long while since I battled...
+\bRowan: It's been a long while since I battled...
+\bRowan: Let's have a look at this old man now...
+\bRowan: Let's have a look at this old man now...
+\bRowan: Sure.
+\bRowan: Sure.
+\bCyrus: The world should be complete. The world must change.
+\bCyrus: The world should be complete. The world must change.
+\bCyrus: Do you need my strength? Very well.
+\bCyrus: Do you need my strength? Very well.
+\bCyrus: Farewell
+\bCyrus: Farewell
+\bCilan: So, um, if you're OK with me...
+\bCilan: So, um, if you're OK with me...
+\bCilan: I'll, um, put everything I've got into being, er, you know, your partner.
+\bCilan: I'll, um, put everything I've got into being, er, you know, your partner.
+\bCilan: No hard feelings...
+\bCilan: No hard feelings...
+\bChili: Ta-da! That's me, a scorcher!
+\bChili: Ta-da! That's me, a scorcher!
+\bChili: Yeeeeooow! Time to play with FIRE!!
+\bChili: Yeeeeooow! Time to play with FIRE!!
+\bChili: Awwww!
+\bChili: Awwww!
+\bCress: How exceedingly lucky for you to meet me.
+\bCress: How exceedingly lucky for you to meet me.
+\bCress: I see...
+\bCress: I see...
+\<<r>>Lenora: I'm going to research how we can seek victory!
+\<<r>>Lenora: I'm going to research how we can seek victory!
+\<<r>>Lenora: Now, with that, let's start our road to victory!
+\<<r>>Lenora: Now, with that, let's start our road to victory!
+\<<r>>Lenora: No? Ok.
+\<<r>>Lenora: No? Ok.
+\bBurgh: No matter how many times we meet, I always discover something new about you.
+\bBurgh: No matter how many times we meet, I always discover something new about you.
+\bBurgh: My Pokémon's buzzing to come along!
+\bBurgh: My Pokémon's buzzing to come along!
+\bBurgh: See you around.
+\bBurgh: See you around.
+\<<r>>Elesa: The world is my stage. Watch how the spotlight follows me.
+\<<r>>Elesa: The world is my stage. Watch how the spotlight follows me.
+\<<r>>Elesa: Think you can keep up, sweetie?
+\<<r>>Elesa: Think you can keep up, sweetie?
+\<<r>>Elesa: Bye!
+\<<r>>Elesa: Bye!
+\bClay: I got more grit than anyone.
+\bClay: I got more grit than anyone.
+\bClay: Got some work to be done? I'm expectin' a bonus for this.
+\bClay: Got some work to be done? I'm expectin' a bonus for this.
+\bClay: I'll be seein' y'all!
+\bClay: I'll be seein' y'all!
+\<<r>>Skyla: Whether you want to fly or blow your opponents away, you can count on me!
+\<<r>>Skyla: Whether you want to fly or blow your opponents away, you can count on me!
+\<<r>>Skyla: Ready for takeoff!
+\<<r>>Skyla: Ready for takeoff!
+\<<r>>Skyla: See you!
+\<<r>>Skyla: See you!
+\bBrycen: The time is upon us. Use them to your advantage.
+\bBrycen: The time is upon us. Use them to your advantage.
+\bBrycen: I shall be honored to lend you a hand.
+\bBrycen: I shall be honored to lend you a hand.
+\bBrycen: I bid you farewell!
+\bBrycen: I bid you farewell!
+\<<r>>Roxie: Poison days, poison on the stage!
+\<<r>>Roxie: Poison days, poison on the stage!
+\<<r>>Roxie: We're gonna wow the crowd together!
+\<<r>>Roxie: We're gonna wow the crowd together!
+\<<r>>Roxie: See ya.
+\<<r>>Roxie: See ya.
+\bCheren: I aim to be a wall for them to overcome.
+\bCheren: I aim to be a wall for them to overcome.
+\bCheren: Maybe I'll follow along for a while.
+\bCheren: Maybe I'll follow along for a while.
+\bCheren: See you around.
+\bCheren: See you around.
+\bDrayden: I've simply been pursuing greater strength.
+\bDrayden: I've simply been pursuing greater strength.
+\bDrayden: Show us the bright future.
+\bDrayden: Show us the bright future.
+\bDrayden: Moving on.
+\bDrayden: Moving on.
+\bMarlon: We should totally go for a swim sometime, dude!
+\bMarlon: We should totally go for a swim sometime, dude!
+\bMarlon: Yo, I'll come along for the ride!
+\bMarlon: Yo, I'll come along for the ride!
+\bMarlon: Catch you later!
+\bMarlon: Catch you later!
+\bGrimsley: I guess you could say I'm a bit of a risk taker.
+\bGrimsley: I guess you could say I'm a bit of a risk taker.
+\bGrimsley: Following your lead seems like a good bet.
+\bGrimsley: Following your lead seems like a good bet.
+\bGrimsley: Until we meet again.
+\bGrimsley: Until we meet again.
+\<<r>>Shauntal: Would this pairing be the subject of my new novel?
+\<<r>>Shauntal: Would this pairing be the subject of my new novel?
+\<<r>>Shauntal: This could write a best-seller about us!
+\<<r>>Shauntal: This could write a best-seller about us!
+\<<r>>Shauntal: Bye!
+\<<r>>Shauntal: Bye!
+\bMarshal: I dedicate my life and soul to mastering the art of battle.
+\bMarshal: I dedicate my life and soul to mastering the art of battle.
+\bMarshal: Count me in.
+\bMarshal: Count me in.
+\bMarshal: See ya around.
+\bMarshal: See ya around.
+\<<r>>Caitlin: Who is so uncouth as to disturb my sleep?
+\<<r>>Caitlin: Who is so uncouth as to disturb my sleep?
+\<<r>>Caitlin: Please, try not to bore me.
+\<<r>>Caitlin: Please, try not to bore me.
+\<<r>>Caitlin: *giggle*
+\<<r>>Caitlin: *giggle*
+\bAlder: Take deep breaths and relax both your body and spirit.
+\bAlder: Take deep breaths and relax both your body and spirit.
+\bAlder: Farewell!
+\bAlder: Farewell!
+\bBenga: Let's pursue our goals together!
+\bBenga: Let's pursue our goals together!
+\bBenga: Let's head out!
+\bBenga: Let's head out!
+\bBenga: Bye!
+\bBenga: Bye!
+\<<r>>Iris: People call me the girl who knows the hearts of dragons!
+\<<r>>Iris: People call me the girl who knows the hearts of dragons!
+\<<r>>Iris: Are you going out now? I wanna go, too!
+\<<r>>Iris: Are you going out now? I wanna go, too!
+\<<r>>Iris: Later!
+\<<r>>Iris: Later!
+\<<r>>Bianca: My knowledge of Pokémon will help us get along better!
+\<<r>>Bianca: My knowledge of Pokémon will help us get along better!
+\bHugh: Just to let you know... They're about to feel my rage!
+\bHugh: Just to let you know... They're about to feel my rage!
+\bHugh: Back me up.
+\bHugh: Back me up.
+\bHugh: Sure.
+\bHugh: Sure.
+\<<r>>Hilda: Trust me, I'm really good at this stuff!
+\<<r>>Hilda: Trust me, I'm really good at this stuff!
+\<<r>>Hilda: Yup, good choice!
+\<<r>>Hilda: Yup, good choice!
+\<<r>>Hilda: See ya!
+\<<r>>Hilda: See ya!
+\bHilbert: When we team up, no one can stop us!
+\bHilbert: When we team up, no one can stop us!
+\bHilbert: Ready when you are!
+\bHilbert: Ready when you are!
+\bHilbert: See you again!
+\bHilbert: See you again!
+\<<r>>Rosa: We'll keep things exciting for you!
+\<<r>>Rosa: We'll keep things exciting for you!
+\<<r>>Rosa: You can count on me! I always do my best.
+\<<r>>Rosa: You can count on me! I always do my best.
+\<<r>>Rosa: Laters!
+\<<r>>Rosa: Laters!
+\bNate: We can't let this awesome opportunity pass us by!
+\bNate: We can't let this awesome opportunity pass us by!
+\bNate: Now let's show them how it's done!
+\bNate: Now let's show them how it's done!
+\bNate: Okay!
+\bNate: Okay!
+\<<r>>Juniper: Will your path be promising?
+\<<r>>Juniper: Will your path be promising?
+\<<r>>Juniper: Show them what you have learned!
+\<<r>>Juniper: Show them what you have learned!
+\<<r>>Juniper: Bye!
+\<<r>>Juniper: Bye!
+\bN: I will show you that my love for my friends permeates every cell of my body.
+\bN: I will show you that my love for my friends permeates every cell of my body.
+\bN: Show me just what kinds of wonderful dreams you have.
+\bN: Show me just what kinds of wonderful dreams you have.
+\bN: Ok!
+\bN: Ok!
+\bGhetsis: Liberate every Pokémon from every person in the world, and release them all.
+\bGhetsis: Liberate every Pokémon from every person in the world, and release them all.
+\bGhetsis: My beautiful ideals must be realized.
+\bGhetsis: My beautiful ideals must be realized.
+\bGhetsis: Farewell.
+\bGhetsis: Farewell.
+\<<r>>Viola: I promise I'll snag some amazing photos in the process!
+\<<r>>Viola: I promise I'll snag some amazing photos in the process!
+\<<r>>Viola: Well, I'll see you later!
+\<<r>>Viola: Well, I'll see you later!
+\bGrant: Let's climb this wall together.
+\bGrant: Let's climb this wall together.
+\bGrant: It's important that you never give up.
+\bGrant: It's important that you never give up.
+\bGrant: Until we meet again!
+\bGrant: Until we meet again!
+\<<r>>Korrina: Time for Lady Korrina's grand appearance!
+\<<r>>Korrina: Time for Lady Korrina's grand appearance!
+\<<r>>Korrina: It's time to get things rolling!
+\<<r>>Korrina: It's time to get things rolling!
+\<<r>>Korrina: See you!
+\<<r>>Korrina: See you!
+\bRamos: I'll show dem wizened trees can still blossom! Not that I'm old, mind yeh.
+\bRamos: I'll show dem wizened trees can still blossom! Not that I'm old, mind yeh.
+\bRamos: I may be old, but I'm worth at least five younger Trainers!
+\bRamos: I may be old, but I'm worth at least five younger Trainers!
+\bRamos: I'll see ya 'round!
+\bRamos: I'll see ya 'round!
+\bClemont: The future is now, thanks to science.
+\bClemont: The future is now, thanks to science.
+\bClemont: Me? Okay, I'll do my best!
+\bClemont: Me? Okay, I'll do my best!
+\bClemont: Bye for now!
+\bClemont: Bye for now!
+\<<r>>Valerie: My Pokémon may appear frail and delicate, but looks can be deceiving.
+\<<r>>Valerie: My Pokémon may appear frail and delicate, but looks can be deceiving.
+\<<r>>Valerie: Shall I join you?
+\<<r>>Valerie: Shall I join you?
+\<<r>>Valerie: See you later.
+\<<r>>Valerie: See you later.
+\<<r>>Olympia: So the stars decree. Olympia shall fight by your side.
+\<<r>>Olympia: So the stars decree. Olympia shall fight by your side.
+\<<r>>Olympia: A shared destiny! Let us embark together to face it as one!
+\<<r>>Olympia: A shared destiny! Let us embark together to face it as one!
+\<<r>>Olympia: Farewell.
+\<<r>>Olympia: Farewell.
+\bWulfric: Know who I am?
+\bWulfric: Know who I am?
+\bWulfric: Y'know, I'm as tough as an iceberg.
+\bWulfric: Y'know, I'm as tough as an iceberg.
+\bWulfric: You take care o' yourself now!
+\bWulfric: You take care o' yourself now!
+\<<r>>Malva: I'll handle this.
+\<<r>>Malva: I'll handle this.
+\<<r>>Malva: I do so hate to be kept waiting.
+\<<r>>Malva: I do so hate to be kept waiting.
+\<<r>>Malva: Hmph.
+\<<r>>Malva: Hmph.
+\bSiebold: I'm very much looking forward to a night full of exceptional treats and battles.
+\bSiebold: I'm very much looking forward to a night full of exceptional treats and battles.
+\bSiebold: I can count on you to bring the flavor!
+\bSiebold: I can count on you to bring the flavor!
+\bSiebold: Excuse me.
+\bSiebold: Excuse me.
+\bWikstrom: And let my body be thy shield!
+\bWikstrom: And let my body be thy shield!
+\bWikstrom: My word.
+\bWikstrom: My word.
+\<<r>>Drasna: Oh, goodness! Is it my turn already?
+\<<r>>Drasna: Oh, goodness! Is it my turn already?
+\<<r>>Drasna: They'll be satisfied tonight with our performance.
+\<<r>>Drasna: They'll be satisfied tonight with our performance.
+\<<r>>Drasna: Oh, dear me!
+\<<r>>Drasna: Oh, dear me!
+\<<r>>Diantha: Allow me to show you how I shine, living up to the title of Champion!
+\<<r>>Diantha: Allow me to show you how I shine, living up to the title of Champion!
+\<<r>>Diantha: It's your time to shine too.
+\<<r>>Diantha: It's your time to shine too.
+\<<r>>Diantha: See you around!
+\<<r>>Diantha: See you around!
+\<<r>>Shauna: Let's make some great memories!
+\<<r>>Shauna: Let's make some great memories!
+\<<r>>Shauna: I never, ever wanna forget this!
+\<<r>>Shauna: I never, ever wanna forget this!
+\<<r>>Shauna: Buh-bye!
+\<<r>>Shauna: Buh-bye!
+\bTierno: Shall we dance on beatdown?
+\bTierno: Shall we dance on beatdown?
+\bTierno: Challenge accepted!
+\bTierno: Challenge accepted!
+\bTierno: See ya next time!
+\bTierno: See ya next time!
+\bTrevor: E-excuse me! I believe I could be of help!
+\bTrevor: E-excuse me! I believe I could be of help!
+\bTrevor: Thank you so much!
+\bTrevor: Thank you so much!
+\bTrevor: Alright.
+\bTrevor: Alright.
+\<<r>>Serena: Don't cut corners! You have to give it your all.
+\<<r>>Serena: Don't cut corners! You have to give it your all.
+\<<r>>Serena: Our feelings are one and the same!
+\<<r>>Serena: Our feelings are one and the same!
+\<<r>>Serena: See you!
+\<<r>>Serena: See you!
+\bCalem: Teaming up with you seems to be the quickest path to getting stronger.
+\bCalem: Teaming up with you seems to be the quickest path to getting stronger.
+\bCalem: I'm just getting started!
+\bCalem: I'm just getting started!
+\bCalem: See ya!
+\bCalem: See ya!
+\bSycamore: How is your Pokémon journey going so far?
+\bSycamore: How is your Pokémon journey going so far?
+\bSycamore: What sorts of encounters await us today?
+\bSycamore: What sorts of encounters await us today?
+\bSycamore: See you later.
+\bSycamore: See you later.
+\bLysandre: The world must remain beautiful. I can't stand the thought of it becoming uglier.
+\bLysandre: The world must remain beautiful. I can't stand the thought of it becoming uglier.
+\bLysandre: Let's see what potential you have hidden within you.
+\bLysandre: Let's see what potential you have hidden within you.
+\bLysandre: You are not a chosen one!
+\bLysandre: You are not a chosen one!
+\bIlima: Greetings! I have been observing your talents.
+\bIlima: Greetings! I have been observing your talents.
+\bIlima: I sincerely look forward to your assistance.
+\bIlima: I sincerely look forward to your assistance.
+\bIlima: I'll wait.
+\bIlima: I'll wait.
+\<<r>>Lana: Please allow me to join you.
+\<<r>>Lana: Please allow me to join you.
+\<<r>>Lana: You look like you're well worth catching.
+\<<r>>Lana: You look like you're well worth catching.
+\<<r>>Lana: Goodbye!
+\<<r>>Lana: Goodbye!
+\bKiawe: The power of a roaring blaze burns within us.
+\bKiawe: The power of a roaring blaze burns within us.
+\bKiawe: We'll fully display our vaunted dancing!
+\bKiawe: We'll fully display our vaunted dancing!
+\bKiawe: No, don't!
+\bKiawe: No, don't!
+\<<r>>Mallow: Let me serve them up a plate of my Super Mallow Special!
+\<<r>>Mallow: Let me serve them up a plate of my Super Mallow Special!
+\<<r>>Mallow: Time to start cooking with gas!
+\<<r>>Mallow: Time to start cooking with gas!
+\<<r>>Mallow: See ya!
+\<<r>>Mallow: See ya!
+\bSophocles: I'm a tough kid. N-no, really! I'm a tough kid!
+\bSophocles: I'm a tough kid. N-no, really! I'm a tough kid!
+\bSophocles: Ooh, I wanna come along!
+\bSophocles: Ooh, I wanna come along!
+\bSophocles: See you later!
+\bSophocles: See you later!
+\<<r>>Mina: Heyyy, you and your Pokémon would make a real pretty painting.
+\<<r>>Mina: Heyyy, you and your Pokémon would make a real pretty painting.
+\<<r>>Mina: Let's give 'em a grand trial!
+\<<r>>Mina: Let's give 'em a grand trial!
+\<<r>>Mina: See ya! Alola!
+\<<r>>Mina: See ya! Alola!
+\<<r>>Acerola: You'll be sorry if you don't take me with you!
+\<<r>>Acerola: You'll be sorry if you don't take me with you!
+\<<r>>Acerola: Fright them and fight them with me!
+\<<r>>Acerola: Fright them and fight them with me!
+\<<r>>Acerola: Boooo!
+\<<r>>Acerola: Boooo!
+\bHapu: I may be young, but that does not mean I will be outdone!
+\bHapu: I may be young, but that does not mean I will be outdone!
+\bHapu: I will gladly come to your aid.
+\bHapu: I will gladly come to your aid.
+\bHapu: Until we meet again!
+\bHapu: Until we meet again!
+\bNanu: If you don't wanna battle, I'm going home.
+\bNanu: If you don't wanna battle, I'm going home.
+\bNanu: Well, aren't we just merry companions.
+\bNanu: Well, aren't we just merry companions.
+\bNanu: Guess I can take it easy now.
+\bNanu: Guess I can take it easy now.
+\<<r>>Olivia: We'll grind them to dust, with my polished diamonds!
+\<<r>>Olivia: We'll grind them to dust, with my polished diamonds!
+\<<r>>Olivia: You've got to have a certain level of polish to partner with me.
+\<<r>>Olivia: You've got to have a certain level of polish to partner with me.
+\<<r>>Olivia: Well, I'll see you later.
+\<<r>>Olivia: Well, I'll see you later.
+\<<r>>Kahili: Let's see how far we can fly for my new personal best.
+\<<r>>Kahili: Let's see how far we can fly for my new personal best.
+\<<r>>Kahili: We'll be heading toward a hole in one!
+\<<r>>Kahili: We'll be heading toward a hole in one!
+\<<r>>Kahili: I hope we meet again.
+\<<r>>Kahili: I hope we meet again.
+\bMolayne: The stars has always watch over our adventures.
+\bMolayne: The stars has always watch over our adventures.
+\bMolayne: To aim for a better tomorrow!
+\bMolayne: To aim for a better tomorrow!
+\bMolayne: See you later.
+\bMolayne: See you later.
+\bHala: I'm glad to meet you, child.
+\bHala: I'm glad to meet you, child.
+\bHala: Our energy will be uncontained!
+\bHala: Our energy will be uncontained!
+\bHala: See ya later!
+\bHala: See ya later!
+\bHau: I know you wanna win... And I'm gonna make sure that happens!
+\bHau: I know you wanna win... And I'm gonna make sure that happens!
+\bHau: I'm totally on board for this!
+\bHau: I'm totally on board for this!
+\bHau: I'm out!
+\bHau: I'm out!
+\<<r>>Lillie: I'll do my best so that no Pokémon have to end up getting hurt!
+\<<r>>Lillie: I'll do my best so that no Pokémon have to end up getting hurt!
+\<<r>>Lillie: I'll work hard for the team.
+\<<r>>Lillie: I'll work hard for the team.
+\<<r>>Lillie: I'll see you soon, right?
+\<<r>>Lillie: I'll see you soon, right?
+\bGladion: You can't protect anything if you're weak.
+\bGladion: You can't protect anything if you're weak.
+\bGladion: Alright. Let's go.
+\bGladion: Alright. Let's go.
+\bGladion: See you around.
+\bGladion: See you around.
+\<<r>>Selene: I'm fired up to the max! Bring it on!
+\<<r>>Selene: I'm fired up to the max! Bring it on!
+\<<r>>Selene: Sweet! Come on, let's go try it out!
+\<<r>>Selene: Sweet! Come on, let's go try it out!
+\<<r>>Selene: See you later!
+\<<r>>Selene: See you later!
+\bElio: Don't worry, in the end, everything will be all right.
+\bElio: Don't worry, in the end, everything will be all right.
+\bElio: I've got your back!
+\bElio: I've got your back!
+\bElio: See ya!
+\bElio: See ya!
+\bKukui: I wanna research your moves! Can't wait to get in there and battle!
+\bKukui: I wanna research your moves! Can't wait to get in there and battle!
+\bKukui: Give it everything you've got! My body is ready. Woo!
+\bKukui: Give it everything you've got! My body is ready. Woo!
+\bKukui: See ya!
+\bKukui: See ya!
+\<<r>>Lusamine: You may find you have nothing left to protect if you stop caring your Pokemon.
+\<<r>>Lusamine: You may find you have nothing left to protect if you stop caring your Pokemon.
+\<<r>>Lusamine: I promise I'll keep you safe...
+\<<r>>Lusamine: I promise I'll keep you safe...
+\<<r>>Lusamine: I'll see you again.
+\<<r>>Lusamine: I'll see you again.
+\bGuzma: Wanna see what destruction looks like? Here it is in human form!
+\bGuzma: Wanna see what destruction looks like? Here it is in human form!
+\bGuzma: It's time to smash! Let's go break some stuff!
+\bGuzma: It's time to smash! Let's go break some stuff!
+\bGuzma: Later.
+\bGuzma: Later.
+\bEusine: I am determined, of my dreams, and victories.
+\bEusine: I am determined, of my dreams, and victories.
+\bEusine: Yes. Let's go together.
+\bEusine: Yes. Let's go together.
+\bEusine: Farewell.
+\bEusine: Farewell.
+\<<r>>Cheryl: Winning's all about striking the right balance of offense and defense.
+\<<r>>Cheryl: Winning's all about striking the right balance of offense and defense.
+\<<r>>Cheryl: We should warn them, my Pokémon can be quite rambunctious.
+\<<r>>Cheryl: We should warn them, my Pokémon can be quite rambunctious.
+\<<r>>Cheryl: Until we meet again.
+\<<r>>Cheryl: Until we meet again.
+\<<r>>Mira: Please! Please take me to the exit!
+\<<r>>Mira: Please! Please take me to the exit!
+\<<r>>Mira: Alright! They will be shocked by what Mira can do!
+\<<r>>Mira: Alright! They will be shocked by what Mira can do!
+\<<r>>Mira: Oh no!
+\<<r>>Mira: Oh no!
+\bRiley: It is a bit odd that I would be training here, but this is a good ground to strengthen myself.
+\bRiley: It is a bit odd that I would be training here, but this is a good ground to strengthen myself.
+\bRiley: Let's forego the small talk and proceed right to battle.
+\bRiley: Let's forego the small talk and proceed right to battle.
+\bRiley: I'll be hanging around here.
+\bRiley: I'll be hanging around here.
+\bBuck: Now this! This is a smoking-hot situation we would enjoy!
+\bBuck: Now this! This is a smoking-hot situation we would enjoy!
+\bBuck: Let's not waste time! Let's do this!
+\bBuck: Let's not waste time! Let's do this!
+\bBuck: Huh, what?
+\bBuck: Huh, what?
+\<<r>>Marley: Don't be mean by leaving me behind. Take me with you.
+\<<r>>Marley: Don't be mean by leaving me behind. Take me with you.
+\<<r>>Marley: I... won't lose...!
+\<<r>>Marley: I... won't lose...!
+\<<r>>Marley: I'm getting to dislike you a little.
+\<<r>>Marley: I'm getting to dislike you a little.
+\bEmmet: Follow the rules, and our tracks go on forever!
+\bEmmet: Follow the rules, and our tracks go on forever!
+\bEmmet: Announcement! Full speed ahead!
+\bEmmet: Announcement! Full speed ahead!
+\bEmmet: See you next stop!
+\bEmmet: See you next stop!
+\bIngo: Safety protocol's in place, this journey's only just begun!
+\bIngo: Safety protocol's in place, this journey's only just begun!
+\bIngo: Eh-eh-hem. All aboooard!
+\bIngo: Eh-eh-hem. All aboooard!
+\bIngo: Door's closing!
+\bIngo: Door's closing!
+\bNoland: Gather up all the knowledge you've got, and show them what we can do!
+\bNoland: Gather up all the knowledge you've got, and show them what we can do!
+\bNoland: I like how you think.
+\bNoland: I like how you think.
+\bNoland: Hey, hey.
+\bNoland: Hey, hey.
+\<<r>>Greta: Are you sure you're up with me?
+\<<r>>Greta: Are you sure you're up with me?
+\<<r>>Greta: Okay! Let's see you ignite my passion for battle!
+\<<r>>Greta: Okay! Let's see you ignite my passion for battle!
+\<<r>>Greta: Oh, come on!
+\<<r>>Greta: Oh, come on!
+\bTucker: Ahahah! Do you hear it? They're all itching to see our partnership!
+\bTucker: Ahahah! Do you hear it? They're all itching to see our partnership!
+\bTucker: Embrace the brilliant glow!
+\bTucker: Embrace the brilliant glow!
+\bTucker: Oh well!
+\bTucker: Oh well!
+\<<r>>Lucy: I've trampled flowers and braved storms to get to where I am today.
+\<<r>>Lucy: I've trampled flowers and braved storms to get to where I am today.
+\<<r>>Lucy: Your luck... I hope you didn't use it all up.
+\<<r>>Lucy: Your luck... I hope you didn't use it all up.
+\<<r>>Lucy: Disappear already...
+\<<r>>Lucy: Disappear already...
+\bSpenser: The bond you share with your Pokémon! Prove it!
+\bSpenser: The bond you share with your Pokémon! Prove it!
+\bSpenser: Your Pokémon's eyes are truly clear and unclouded.
+\bSpenser: Your Pokémon's eyes are truly clear and unclouded.
+\bSpenser: Hahahaha!!
+\bSpenser: Hahahaha!!
+\<<r>>Anabel: Let me see your talent in its entirety.
+\<<r>>Anabel: Let me see your talent in its entirety.
+\<<r>>Anabel: Looks like we have a job to do.
+\<<r>>Anabel: Looks like we have a job to do.
+\<<r>>Anabel: Next time!
+\<<r>>Anabel: Next time!
+\bBrandon: You coming here means you have that much confidence in yourself, am I right?
+\bBrandon: You coming here means you have that much confidence in yourself, am I right?
+\bBrandon: Hahahah! This should be exciting!
+\bBrandon: Hahahah! This should be exciting!
+\bBrandon: Well well...
+\bBrandon: Well well...
+\bPalmer: We'll have to give them our best effort, as a way of respect!
+\bPalmer: We'll have to give them our best effort, as a way of respect!
+\bPalmer: Bravo! I look forward to this on a great deal.
+\bPalmer: Bravo! I look forward to this on a great deal.
+\bPalmer: No problem!
+\bPalmer: No problem!
+\<<r>>Dahlia: No need to worry. Let chance do what it does.
+\<<r>>Dahlia: No need to worry. Let chance do what it does.
+\<<r>>Dahlia: Are you incredible because you are so lucky?
+\<<r>>Dahlia: Are you incredible because you are so lucky?
+\<<r>>Dahlia: Swayed by luck.
+\<<r>>Dahlia: Swayed by luck.
+\bThorton: Just so you know, pleasure to meet me.
+\bThorton: Just so you know, pleasure to meet me.
+\bThorton: According to my data, battling with me is the optimal choice.
+\bThorton: According to my data, battling with me is the optimal choice.
+\bThorton: Calculated.
+\bThorton: Calculated.
+\bDarach: Let me assure you, you won't be shortchanged with me.
+\bDarach: Let me assure you, you won't be shortchanged with me.
+\bDarach: Allow me to accompany you.
+\bDarach: Allow me to accompany you.
+\bDarach: Please excuse me.
+\bDarach: Please excuse me.
+\<<r>>Argenta: I believe I am the most daunting pick here.
+\<<r>>Argenta: I believe I am the most daunting pick here.
+\<<r>>Argenta: Oh. You made a good pick.
+\<<r>>Argenta: Oh. You made a good pick. 
+\<<r>>Argenta: Fun times seem to last only a moment.
+\<<r>>Argenta: Fun times seem to last only a moment.
+\bMilo: We're not going to be done in that easy! We're tough as weeds!
+\bMilo: We're not going to be done in that easy! We're tough as weeds!
+\bMilo: All right. Let's get going!
+\bMilo: All right. Let's get going!
+\bMilo: All right, then. See you!
+\bMilo: All right, then. See you!
+\<<r>>Nessa: I'll show you why they call me the raging wave!
+\<<r>>Nessa: I'll show you why they call me the raging wave!
+\<<r>>Nessa: Hope you're ready to make some waves!
+\<<r>>Nessa: Hope you're ready to make some waves!
+\<<r>>Nessa: Bye! See you soon.
+\<<r>>Nessa: Bye! See you soon.
+\bKabu: Should you need my help, please do not hesitate to ask. I'll turn up the heat for you!
+\bKabu: Should you need my help, please do not hesitate to ask. I'll turn up the heat for you!
+\bKabu: I will expend my strength while learning from your example.
+\bKabu: I will expend my strength while learning from your example.
+\bKabu: See you again.
+\bKabu: See you again.
+\<<r>>Bea: I'll use karate along with my Pokémon's moves!
+\<<r>>Bea: I'll use karate along with my Pokémon's moves!
+\<<r>>Bea: Allow me to fight by your side.
+\<<r>>Bea: Allow me to fight by your side.
+\<<r>>Bea: Farewell.
+\<<r>>Bea: Farewell.
+\bAllister: There are things that... only I can see. D-do you... wanna know about them?
+\bAllister: There are things that... only I can see. D-do you... wanna know about them?
+\bAllister: We can fight... together!
+\bAllister: We can fight... together!
+\bAllister: G-g'bye!
+\bAllister: G-g'bye!
+\<<r>>Opal: You could use some more pink, child.
+\<<r>>Opal: You could use some more pink, child.
+\<<r>>Opal: Good. Let me show you the power of pink, child.
+\<<r>>Opal: Good. Let me show you the power of pink, child.
+\<<r>>Opal: On you go, child.
+\<<r>>Opal: On you go, child.
+\bGordie: If we team up, our battles are bound to get the crowd going!
+\bGordie: If we team up, our battles are bound to get the crowd going!
+\bGordie: We're a monolith of power!
+\bGordie: We're a monolith of power!
+\bGordie: Later!
+\bGordie: Later!
+\<<r>>Melony: I think you'll find my battle style is quite severe.
+\<<r>>Melony: I think you'll find my battle style is quite severe.
+\<<r>>Melony: Very well, I will lend you my help.
+\<<r>>Melony: Very well, I will lend you my help.
+\<<r>>Melony: See you later.
+\<<r>>Melony: See you later.
+\bAvery: With my prodigious psychic powers, the idea that anyone should ever be able to defeat us is positively unimaginable!
+\bAvery: With my prodigious psychic powers, the idea that anyone should ever be able to defeat us is positively unimaginable!
+\bAvery: Allow me to assist you - with elegance!
+\bAvery: Allow me to assist you - with elegance!
+\bAvery: A good day to you, then.
+\bAvery: A good day to you, then.
+\<<r>>Klara: This seems like a great chance to show off just how toxic we can be!
+\<<r>>Klara: This seems like a great chance to show off just how toxic we can be!
+\<<r>>Klara: Choosing me, eh? You really know what you're doing!
+\<<r>>Klara: Choosing me, eh? You really know what you're doing!
+\<<r>>Klara: Buh-bye!
+\<<r>>Klara: Buh-bye!
+\bPiers: Get ready for a mosh pit with me and my partner!
+\bPiers: Get ready for a mosh pit with me and my partner!
+\bPiers: Now, time to rock!
+\bPiers: Now, time to rock!
+\bPiers: Cheers.
+\bPiers: Cheers.
+\bMustard: I'm just itching for a battle!
+\bMustard: I'm just itching for a battle!
+\bMustard: I'm pleased as cheese to join you!
+\bMustard: I'm pleased as cheese to join you!
+\bMustard: Catch you around!
+\bMustard: Catch you around!
+\bPeony: Let's have ourselves a smashin' adventure!
+\bPeony: Let's have ourselves a smashin' adventure!
+\bPeony: Off we go, chief!
+\bPeony: Off we go, chief!
+\bPeony: Come on, mate! Don't leave me hangin'!
+\bPeony: Come on, mate! Don't leave me hangin'!
+\bRaihan: We'll send everyone in the stadium flying!
+\bRaihan: We'll send everyone in the stadium flying!
+\bRaihan: I'll show you what it's like to have a future champ by your side!
+\bRaihan: I'll show you what it's like to have a future champ by your side!
+\bRaihan: Cheers!
+\bRaihan: Cheers!
+\bLeon: You've got nothing to worry about while I'm around.
+\bLeon: You've got nothing to worry about while I'm around.
+\bLeon: We're going to get the crowd roaring!
+\bLeon: We're going to get the crowd roaring!
+\bLeon: 'Til next time!
+\bLeon: 'Til next time!
+\bHop: Let's show everyone the greatest battle ever – and set the world on fire!
+\bHop: Let's show everyone the greatest battle ever – and set the world on fire!
+\bHop: Let's give 'em a taste of our true power!
+\bHop: Let's give 'em a taste of our true power!
+\bHop: Catch you later!
+\bHop: Catch you later!
+\bBede: Let's show them a world they haven't seen before.
+\bBede: Let's show them a world they haven't seen before.
+\bBede: Follow my example.
+\bBede: Follow my example.
+\bBede: I suppose I must excuse myself.
+\bBede: I suppose I must excuse myself.
+\<<r>>Marnie: My cheers will really get us goin'!
+\<<r>>Marnie: My cheers will really get us goin'!
+\<<r>>Marnie: Sure, I can lend you a hand.
+\<<r>>Marnie: Sure, I can lend you a hand.
+\<<r>>Marnie: See you 'round.
+\<<r>>Marnie: See you 'round.
+\bVictor: I'll show you what I can do!
+\bVictor: I'll show you what I can do!
+\bVictor: Let me join you!
+\bVictor: Let me join you!
+\bVictor: Later!
+\bVictor: Later!
+\<<r>>Gloria: Hullo! You're bringing me along, right?
+\<<r>>Gloria: Hullo! You're bringing me along, right?
+\<<r>>Gloria: Of course you are.
+\<<r>>Gloria: Of course you are.
+\<<r>>Gloria: Aww, see ya!
+\<<r>>Gloria: Aww, see ya!
+\<<r>>Magnolia: You look like you could you an expert on Dynamax by your side.
+\<<r>>Magnolia: You look like you could you an expert on Dynamax by your side.
+\<<r>>Magnolia: I'll give you all the support I can give.
+\<<r>>Magnolia: I'll give you all the support I can give.
+\<<r>>Magnolia: Very well.
+\<<r>>Magnolia: Very well.
+\<<r>>Sonia: Y-you want me on the team?
+\<<r>>Sonia: Y-you want me on the team?
+\<<r>>Sonia: All right! I'll count on you if we're in a pinch!
+\<<r>>Sonia: All right! I'll count on you if we're in a pinch!
+\<<r>>Sonia: Alright. Byeee!
+\<<r>>Sonia: Alright. Byeee!
+\<<r>>Oleana: There is beauty, even in trash.
+\<<r>>Oleana: There is beauty, even in trash.
+\<<r>>Oleana: Ohoho, interesting! Allow me to join you.
+\<<r>>Oleana: Ohoho, interesting! Allow me to join you.
+\<<r>>Oleana: I must excuse myself.
+\<<r>>Oleana: I must excuse myself.
+\bRose: I'm curious to see your potential.
+\bRose: I'm curious to see your potential.
+\bRose: Excellent. I'll give it my all as well!
+\bRose: Excellent. I'll give it my all as well!
+\bRose: Goodbye for now!
+\bRose: Goodbye for now!
+\<<r>>Mai: Want me to lend you a hand?
+\<<r>>Mai: Want me to lend you a hand?
+\<<r>>Mai: Time to investigate!
+\<<r>>Mai: Time to investigate!
+\<<r>>Mai: Later!
+\<<r>>Mai: Later!
+\bLian: I suppose I shouldn't turn you away before you say anything.
+\bLian: I suppose I shouldn't turn you away before you say anything.
+\bLian: Help? I suppose you recognise my skill.
+\bLian: Help? I suppose you recognise my skill.
+\bLian: And it seems we've settled things here.
+\bLian: And it seems we've settled things here.
+\<<r>>Arezu: I'm great at both Pokémon battles and haircuts!
+\<<r>>Arezu: I'm great at both Pokémon battles and haircuts!
+\<<r>>Arezu: Count me in! I'd like to learn even more with you!
+\<<r>>Arezu: Count me in! I'd like to learn even more with you!
+\<<r>>Arezu: Let me know if you'd like a haircut later!
+\<<r>>Arezu: Let me know if you'd like a haircut later!
+\<<r>>Calaba: I suppose you've come to bother me to ask for my help.
+\<<r>>Calaba: I suppose you've come to bother me to ask for my help.
+\<<r>>Calaba: I suppose I could lend a whelp like you my guidance.
+\<<r>>Calaba: I suppose I could lend a whelp like you my guidance.
+\<<r>>Calaba: Ho, interesting!
+\<<r>>Calaba: Ho, interesting!
+\bIscan: So, um... you want m-my help?
+\bIscan: So, um... you want m-my help?
+\bIscan: Well then... i-if you insist.
+\bIscan: Well then... i-if you insist.
+\bIscan: Um... okay.
+\bIscan: Um... okay.
+\<<r>>Palina: I would be happy to see your potential in action, by your side.
+\<<r>>Palina: I would be happy to see your potential in action, by your side.
+\<<r>>Palina: Certainly.
+\<<r>>Palina: Certainly.
+\<<r>>Palina: You'd best be off then.
+\<<r>>Palina: You'd best be off then.
+\bMelli: So, you want to team up with the great Melli?
+\bMelli: So, you want to team up with the great Melli?
+\bMelli: Fine! Be glad and rejoice!
+\bMelli: Fine! Be glad and rejoice!
+\bMelli: Oh, for shame! What utter calamity...
+\bMelli: Oh, for shame! What utter calamity...
+\bIngo: Let's conduct our victory together.
+\bIngo: Let's conduct our victory together.
+\bIngo: Onward we roll!
+\bIngo: Onward we roll!
+\bIngo: Until next time.
+\bIngo: Until next time.
+\<<r>>Sabi: You'll always be okay if you've got a trusty partner, like me!
+\<<r>>Sabi: You'll always be okay if you've got a trusty partner, like me!
+\<<r>>Sabi: It's nice having someone new to play with! Let's go!
+\<<r>>Sabi: It's nice having someone new to play with! Let's go!
+\<<r>>Sabi: Aww, you don't want to play with Sabi?
+\<<r>>Sabi: Aww, you don't want to play with Sabi?
+\bGaeric: My musculature is as hard and unyielding as ice!
+\bGaeric: My musculature is as hard and unyielding as ice!
+\bGaeric: This one's alright. Let's get on with it now!
+\bGaeric: This one's alright. Let's get on with it now!
+\bGaeric: Till next we meet!
+\bGaeric: Till next we meet!
+\<<r>>Coin: I'm bored. Wish there were someone to rob...
+\<<r>>Coin: I'm bored. Wish there were someone to rob...
+\<<r>>Coin: Oh? I'll be your good-luck piece, then!
+\<<r>>Coin: Oh? I'll be your good-luck piece, then!
+\<<r>>Coin: Guess I lose the coin toss sometimes...
+\<<r>>Coin: Guess I lose the coin toss sometimes...
+\<<r>>Charm: You don't appear to be frightened to see me.
+\<<r>>Charm: You don't appear to be frightened to see me.
+\<<r>>Charm: Very well, I'll be your lucky Charm!
+\<<r>>Charm: Very well, I'll be your lucky Charm!
+\<<r>>Charm: I suppose Charms don't work all the time...
+\<<r>>Charm: I suppose Charms don't work all the time...
+\<<r>>Clover: You saw me out here and didn't even think to turn and run?
+\<<r>>Clover: You saw me out here and didn't even think to turn and run?
+\<<r>>Clover: Hehe, your luck won't run out with me by your side!
+\<<r>>Clover: Hehe, your luck won't run out with me by your side!
+\<<r>>Clover: I guess my luck ran out...
+\<<r>>Clover: I guess my luck ran out...
+\bBeni: Oh, you see potential in my ninja techniques?
+\bBeni: Oh, you see potential in my ninja techniques?
+\bBeni: Your dream of victory is mine, too.
+\bBeni: Your dream of victory is mine, too.
+\bBeni: It seems my ninja techniques will soon be consigned to history...
+\bBeni: It seems my ninja techniques will soon be consigned to history...
+\<<r>>Zisu: Hey! Did you need something from me?
+\<<r>>Zisu: Hey! Did you need something from me?
+\<<r>>Zisu: Captain Zisu of the Security Corps, reporting for duty!
+\<<r>>Zisu: Captain Zisu of the Security Corps, reporting for duty!
+\<<r>>Zisu: Take all the time you need to think it through.
+\<<r>>Zisu: Take all the time you need to think it through.
+\bKamado: Hrrm. Would you like me to accompany you?
+\bKamado: Hrrm. Would you like me to accompany you?
+\bKamado: Hrrm! I shall lend you my strength.
+\bKamado: Hrrm! I shall lend you my strength.
+\bKamado: Hrrm. Very well.
+\bKamado: Hrrm. Very well.
+\<<r>>Irida: Let's explore a world we've never seen before!
+\<<r>>Irida: Let's explore a world we've never seen before!
+\<<r>>Irida: Great choice! You won't regret it!
+\<<r>>Irida: Great choice! You won't regret it!
+\<<r>>Irida: See you!
+\<<r>>Irida: See you!
+\bAdaman: I'll cut the greetings! We don't have any more time to waste!
+\bAdaman: I'll cut the greetings! We don't have any more time to waste!
+\bAdaman: You can count on me.
+\bAdaman: You can count on me.
+\bAdaman: See ya later!
+\bAdaman: See ya later!
+\<<r>>Cyllene: You may use my assistance.
+\<<r>>Cyllene: You may use my assistance.
+\<<r>>Cyllene: Let's go.
+\<<r>>Cyllene: Let's go.
+\<<r>>Cyllene: I'll allow it.
+\<<r>>Cyllene: I'll allow it.
+\<<r>>Akari: Show me how you make a heart-to-heart connection with Pokémon!
+\<<r>>Akari: Show me how you make a heart-to-heart connection with Pokémon!
+\<<r>>Akari: Okay! Let's do this together!
+\<<r>>Akari: Okay! Let's do this together!
+\<<r>>Akari: I'll see you later.
+\<<r>>Akari: I'll see you later.
+\bRei: I still don't know much about this place... mind if I team up with you?
+\bRei: I still don't know much about this place... mind if I team up with you?
+\bRei: Great. I'll show you my skills!
+\bRei: Great. I'll show you my skills!
+\bRei: Okay. See ya.
+\bRei: Okay. See ya.
+\bLaventon: Shall we help each other out?
+\bLaventon: Shall we help each other out?
+\bLaventon: Well, that's smashing!
+\bLaventon: Well, that's smashing!
+\bLaventon: Ah, I suppose that can happen.
+\bLaventon: Ah, I suppose that can happen.
+\<<r>>Cogita: Oh my, would you like to utilise the power of Sinnoh's myths and legends?
+\<<r>>Cogita: Oh my, would you like to utilise the power of Sinnoh's myths and legends?
+\<<r>>Cogita: Very well.
+\<<r>>Cogita: Very well.
+\<<r>>Cogita: On with you, then.
+\<<r>>Cogita: On with you, then.
+\bVolo: I'll fight to seize my dream, even if I must do it alone!
+\bVolo: I'll fight to seize my dream, even if I must do it alone!
+\bVolo: Very well. I'll lend you my power.
+\bVolo: Very well. I'll lend you my power.
+\bVolo: Until next time.
+\bVolo: Until next time.
+\bBrock: My Pokémon and I are rock-hard with true-grit determination!
+\bBrock: My Pokémon and I are rock-hard with true-grit determination!
+\<<r>>Misty: We'll show you an elegant battle!
+\<<r>>Misty: We'll show you an elegant battle!
+\<<r>>Erika: I won't go easy on you!
+\<<r>>Erika: I won't go easy on you!
+\<<r>>Leaf: You think you can get through me?
+\<<r>>Leaf: You think you can get through me?
+\bBlue: We're at the top of our game!
+\bBlue: We're at the top of our game!
+\bGiovanni: Can you handle this?
+\bGiovanni: Can you handle this?
+\bMorty: The future is ours!
+\bMorty: The future is ours!
+\bBrendan: See if you can keep up with us!
+\bBrendan: See if you can keep up with us!
+\<<r>>May: We're gonna win this!
+\<<r>>May: We're gonna win this!
+\bSteven: Let's get started.
+\bSteven: Let's get started.
+\bCyrus: The human heart is weak.
+\bCyrus: The human heart is weak.
+\<<r>>Cynthia: No need for words.
+\<<r>>Cynthia: No need for words.
+\<<r>>Dawn: We won't lose to anyone!
+\<<r>>Dawn: We won't lose to anyone!
+\<<r>>Elesa: Think you can keep up with us, sweetie?
+\<<r>>Elesa: Think you can keep up with us, sweetie?
+\bGrimsley: Winner takes all!
+\bGrimsley: Winner takes all!
+\bHilbert: Let's do this!
+\bHilbert: Let's do this!
+\<<r>>Hilda: This battle is ours to win!
+\<<r>>Hilda: This battle is ours to win!
+\<<r>>Korrina: Let's give it all we've got!
+\<<r>>Korrina: Let's give it all we've got!
+\bSilver: We can't lose here!
+\bSilver: We can't lose here!
+\bLysandre: Conviction without power is meaningless.
+\bLysandre: Conviction without power is meaningless.
+\<<r>>Roxie: Up for a jam?
+\<<r>>Roxie: Up for a jam?
+\bPiers: Listen to my soulful melody.
+\bPiers: Listen to my soulful melody.
+\bIngo: Ready for an exciting train ride?
+\bIngo: Ready for an exciting train ride?
+\bEmmet: Our next stop is: victory!
+\bEmmet: Our next stop is: victory!
+\<<r>>May: Let's be friends after this battle, okay?
+\<<r>>May: Let's be friends after this battle, okay?
+\<<r>>Skyla: Time for lift-off!
+\<<r>>Skyla: Time for lift-off!
+\bRaihan: You can't tame us!
+\bRaihan: You can't tame us!
+\bWally: We'll win this for sure!
+\bWally: We'll win this for sure!
+\bN: We'll put our hearts into this!
+\bN: We'll put our hearts into this!
+\<<r>>Diantha: This win will be ours!
+\<<r>>Diantha: This win will be ours!
+\bLeon: Let's have a Champion Time!
+\bLeon: Let's have a Champion Time!
+\bHau: Bring it on!
+\bHau: Bring it on!
+\<<r>>Lana: Let's reel them in!
+\<<r>>Lana: Let's reel them in!
+\<<r>>Acerola: We're gonna get serious!
+\<<r>>Acerola: We're gonna get serious!
+\<<r>>Mina: That's a great composition. Let me sketch it.
+\<<r>>Mina: That's a great composition. Let me sketch it.
+\<<r>>Gloria: Time to unleash the power!
+\<<r>>Gloria: Time to unleash the power!
+\bEthan: We'll overcome any obstacle like a cyclone!
+\bEthan: We'll overcome any obstacle like a cyclone!
+\<<r>>Lyra: Let's get this battle going!
+\<<r>>Lyra: Let's get this battle going!
+\<<r>>Kris: I'll prove that knowledge matters in battles too!
+\<<r>>Kris: I'll prove that knowledge matters in battles too!
+\<<r>>Cynthia: Let the battle begin.
+\<<r>>Cynthia: Let the battle begin.
+\<<r>>Cynthia: We'll give this all we've got!
+\<<r>>Cynthia: We'll give this all we've got!
+\<<r>>Serena: Let's see what you can do!
+\<<r>>Serena: Let's see what you can do!
+\<<r>>Lusamine: Feel our blinding light!
+\<<r>>Lusamine: Feel our blinding light!
+\bGladion: I'll show you some soul!
+\bGladion: I'll show you some soul!
+\bGiovanni: Bear witness to my endless ambition.
+\bGiovanni: Bear witness to my endless ambition.
+\<<r>>Lillie: This is my Z-powered form!
+\<<r>>Lillie: This is my Z-powered form!
+\bN: Truth is the strongest form of power.
+\bN: Truth is the strongest form of power.
+\bSteven: I'm the strongest there is!
+\bSteven: I'm the strongest there is!
+\bSilver: We can't afford to lose now!
+\bSilver: We can't afford to lose now!
+\bCheren: We'll show you what we've learnt.
+\bCheren: We'll show you what we've learnt.
+\bBianca: Time to take the next steps to glory!
+\bBianca: Time to take the next steps to glory!
+\<<r>>May: Let's ride this wave!
+\<<r>>May: Let's ride this wave!
+\bBrendan: Let's get heated up!
+\bBrendan: Let's get heated up!
+\<<r>>Serena: I'm going to be strong enough to beat my best rival.
+\<<r>>Serena: I'm going to be strong enough to beat my best rival.
+\bCalem: Want to see what we can do at the beginning of our new journey?
+\bCalem: Want to see what we can do at the beginning of our new journey?
+\bNate: Let's have a battle that'll touch everyone's hearts.
+\bNate: Let's have a battle that'll touch everyone's hearts.
+\<<r>>Rosa: Let's make a beautiful melody!
+\<<r>>Rosa: Let's make a beautiful melody!
+\<<r>>Leaf: My love for my Pokémon gives me strength!
+\<<r>>Leaf: My love for my Pokémon gives me strength!
+\bBlue: Alright guys, follow me and try to keep up!
+\bBlue: Alright guys, follow me and try to keep up!
+\<<r>>Marnie: Wanna battle? I bet'cha do.
+\<<r>>Marnie: Wanna battle? I bet'cha do.
+\bHop: I'll show you what makes a Champion Professor strong!
+\bHop: I'll show you what makes a Champion Professor strong!
+\bBede: Hmph! You're no match for us.
+\bBede: Hmph! You're no match for us.
+\bElio: We're brighter than the sun!
+\bElio: We're brighter than the sun!
+\<<r>>Selene: We're shining brighter than the moon!
+\<<r>>Selene: We're shining brighter than the moon!
+\bLuc-ker: You won't last in the presense of our aura!
+\bLuc-ker: You won't last in the presense of our aura!
+\bLance: We accept your challenge.
+\bLance: We accept your challenge.
+\bSteven: We're truly the strongest there are now!
+\bSteven: We're truly the strongest there are now!
+\bN: Time for you to face our fully realised ideals.
+\bN: Time for you to face our fully realised ideals.
+\bAlder: We'll prove we have no limits.
+\bAlder: We'll prove we have no limits.
+\bSilver: To prove that our hearts are stronger than before, we'll crush you.
+\bSilver: To prove that our hearts are stronger than before, we'll crush you.
+\bEthan: We're soaring high!
+\bEthan: We're soaring high!
+\bBlue: Try to keep up with our mach 2 speed!
+\bBlue: Try to keep up with our mach 2 speed!
+\bBrock: You won't break our rock-solid bonds!
+\bBrock: You won't break our rock-solid bonds!
+\<<r>>Misty: Ready to face my policy for battle?
+\<<r>>Misty: Ready to face my policy for battle?
 How many credits would you like to exchange?
 How many credits would you like to exchange?
 Obtained {1} money!
@@ -93213,20 +95609,164 @@ All your Pokémon have +{1} {2} when entering a battle.
 All your Pokémon have +{1} {2} when entering a battle.
 {1} - {2}
 {1} - {2}
-YOU HAVE \v[80] CREDITS IN YOUR ACCOUNT. WHICH BUFF WOULD YOU LIKE TO BUY?\ch[75,-1,#{choices[1...]}]
-YOU HAVE \v[80] CREDITS IN YOUR ACCOUNT. WHICH BUFF WOULD YOU LIKE TO BUY?\ch[75,-1,#{choices[1...]}]
+Warrior's Blessing Lv. 1
+Warrior's Blessing Lv. 1
+Warrior's Blessing Lv. 2
+Warrior's Blessing Lv. 2
+Knight's Blessing Lv. 1
+Knight's Blessing Lv. 1
+Knight's Blessing Lv. 2
+Knight's Blessing Lv. 2
+Warlock's Blessing Lv. 1
+Warlock's Blessing Lv. 1
+Warlock's Blessing Lv. 2
+Warlock's Blessing Lv. 2
+Paladin's Blessing Lv. 1
+Paladin's Blessing Lv. 1
+Paladin's Blessing Lv. 2
+Paladin's Blessing Lv. 2
+Assassin's Blessing Lv. 1
+Assassin's Blessing Lv. 1
+Archer's Blessing Lv. 1
+Archer's Blessing Lv. 1
+Archer's Blessing Lv. 2
+Archer's Blessing Lv. 2
+Antitoxin
+Antitoxin
+Your Pokémon can't be poisoned.
+Your Pokémon can't be poisoned.
+Flameproof
+Flameproof
+Your Pokémon can't be burned.
+Your Pokémon can't be burned.
+Lithe
+Lithe
+Your Pokémon can't be paralyzed.
+Your Pokémon can't be paralyzed.
+Antifreeze
+Antifreeze
+Your Pokémon can't be frozen.
+Your Pokémon can't be frozen.
+Wide Awake
+Wide Awake
+Your Pokémon can't be put to sleep.
+Your Pokémon can't be put to sleep.
+Clearheaded
+Clearheaded
+Your Pokémon can't become confused.
+Your Pokémon can't become confused.
+Unflappable
+Unflappable
+Your Pokémon can't flinch.
+Your Pokémon can't flinch.
+Escape Artist
+Escape Artist
+Your Pokémon can't be trapped.
+Your Pokémon can't be trapped.
+Vigilance
+Vigilance
+Your Pokémon won't recieve critical hits for 3 turns.
+Your Pokémon won't recieve critical hits for 3 turns.
+Status Immunity
+Status Immunity
+Your Pokémon are immune to status conditions. Costs 4 energy.
+Your Pokémon are immune to status conditions. Costs 4 energy.
+Interference Immunity
+Interference Immunity
+Your Pokémon are immune to being flinched, trapped or confused. Costs 3 energy.
+Your Pokémon are immune to being flinched, trapped or confused. Costs 3 energy.
+Highest Vigilance
+Highest Vigilance
+Your Pokémon won't recieve critical hits for 999 turns. Costs 3 energy.
+Your Pokémon won't recieve critical hits for 999 turns. Costs 3 energy.
+Brawn Booster
+Brawn Booster
+Your Pokémon gain +1 Attack after using a move.
+Your Pokémon gain +1 Attack after using a move.
+Guard Booster
+Guard Booster
+Your Pokémon gain +1 Defense after using a move.
+Your Pokémon gain +1 Defense after using a move.
+Brain Booster
+Brain Booster
+Your Pokémon gain +1 Sp. Attack after using a move.
+Your Pokémon gain +1 Sp. Attack after using a move.
+Mind Booster
+Mind Booster
+Your Pokémon gain +1 Sp. Defense after using a move.
+Your Pokémon gain +1 Sp. Defense after using a move.
+Speed Booster
+Speed Booster
+Your Pokémon gain +1 Speed after using a move.
+Your Pokémon gain +1 Speed after using a move.
+Brawn Crusher
+Brawn Crusher
+Opponents get -1 Attack after being attacked. Sync Challenge only.
+Opponents get -1 Attack after being attacked. Sync Challenge only.
+Guard Crusher
+Guard Crusher
+Opponents get -1 Defense after being attacked. Sync Challenge only.
+Opponents get -1 Defense after being attacked. Sync Challenge only.
+Brain Crusher
+Brain Crusher
+Opponents get -1 Sp. Attack after being attacked. Sync Challenge only.
+Opponents get -1 Sp. Attack after being attacked. Sync Challenge only.
+Mind Crusher
+Mind Crusher
+Opponents get -1 Sp. Defense after being attacked. Sync Challenge only.
+Opponents get -1 Sp. Defense after being attacked. Sync Challenge only.
+Speed Crusher
+Speed Crusher
+Opponents get -1 Speed after being attacked. Sync Challenge only.
+Opponents get -1 Speed after being attacked. Sync Challenge only.
+HP Recovery Lv. 1
+HP Recovery Lv. 1
+Increase the amount of HP restored for each Pokémon from Nurse Joy to 25% of its max HP. Sync Challenge only.
+Increase the amount of HP restored for each Pokémon from Nurse Joy to 25% of its max HP. Sync Challenge only.
+HP Recovery Lv. 2
+HP Recovery Lv. 2
+Increase the amount of HP restored for each Pokémon from Nurse Joy to 50% of its max HP. Sync Challenge only.
+Increase the amount of HP restored for each Pokémon from Nurse Joy to 50% of its max HP. Sync Challenge only.
+HP Recovery Lv. 3
+HP Recovery Lv. 3
+Nurse Joy fully restores the HP of the Pokémon on your team. Sync Challenge only.
+Nurse Joy fully restores the HP of the Pokémon on your team. Sync Challenge only.
+PP Recovery Lv. 1
+PP Recovery Lv. 1
+Increase the amount of PP restored for each Pokémon's moves from Nurse Joy to 1/4 of its max PP. Sync Challenge only.
+Increase the amount of PP restored for each Pokémon's moves from Nurse Joy to 1/4 of its max PP. Sync Challenge only.
+PP Recovery Lv. 2
+PP Recovery Lv. 2
+Increase the amount of PP restored for each Pokémon's moves from Nurse Joy to 1/2 of its max PP. Sync Challenge only.
+Increase the amount of PP restored for each Pokémon's moves from Nurse Joy to 1/2 of its max PP. Sync Challenge only.
+PP Recovery Lv. 3
+PP Recovery Lv. 3
+Nurse Joy fully restores the PP of your party Pokémon's moves. Sync Challenge only.
+Nurse Joy fully restores the PP of your party Pokémon's moves. Sync Challenge only.
+Status Recovery
+Status Recovery
+Nurse Joy removes status conditions from your team. Costs 3 energy. Sync Challenge only.
+Nurse Joy removes status conditions from your team. Costs 3 energy. Sync Challenge only.
+{1} - {2} GC Credits
+{1} - {2} GC Credits
+YOU HAVE \v[80] CREDITS IN YOUR ACCOUNT. WHICH BUFF WOULD YOU LIKE TO BUY?\ch[75,-1,{1}]
+YOU HAVE \v[80] CREDITS IN YOUR ACCOUNT. WHICH BUFF WOULD YOU LIKE TO BUY?\ch[75,-1,{1}]
 NOT ENOUGH CREDITS.
 NOT ENOUGH CREDITS.
 BOUGHT {1}.
 BOUGHT {1}.
-SELECT A BUFF.\ch[75,-1,#{buffs[1...]}]
-SELECT A BUFF.\ch[75,-1,#{buffs[1...]}]
-NEED #{diff} MORE ENERGY TO EQUIP THIS BUFF.
-NEED #{diff} MORE ENERGY TO EQUIP THIS BUFF.
+SELECT A BUFF.\ch[75,-1,{1}]
+SELECT A BUFF.\ch[75,-1,{1}]
+NEED {1} MORE ENERGY TO EQUIP THIS BUFF.
+NEED {1} MORE ENERGY TO EQUIP THIS BUFF.
 EQUIPPED {1}.
 EQUIPPED {1}.
 UNEQUIPPED {1}.
 UNEQUIPPED {1}.
+Sync Challenge
+Sync Challenge
+Titan Challenge
+Titan Challenge
 Enemy Buffs ({1})
 Enemy Buffs ({1})
 Press Enter for more details.
@@ -93245,14 +95785,28 @@ Accuracy Buff
 Accuracy Buff
 Evasion Buff
 Evasion Buff
-Vigilance
-Vigilance
-Status Immunity
-Status Immunity
-Interference Immunity
-Interference Immunity
-\<<r>>I'm sorry, but you need at least 5000 Poké Dollars to initiate a wonder trade.
-\<<r>>I'm sorry, but you need at least 5000 Poké Dollars to initiate a wonder trade.
+Enemy Pokémon gain +(number) Attack when entering battle. Credit mult +0.1.
+Enemy Pokémon gain +(number) Attack when entering battle. Credit mult +0.1.
+Enemy Pokémon gain +(number) Defense when entering battle. Credit mult +0.1.
+Enemy Pokémon gain +(number) Defense when entering battle. Credit mult +0.1.
+Enemy Pokémon gain +(number) Sp. Attack when entering battle. Credit mult +0.1.
+Enemy Pokémon gain +(number) Sp. Attack when entering battle. Credit mult +0.1.
+Enemy Pokémon gain +(number) Sp. Def. when entering battle. Credit mult +0.1.
+Enemy Pokémon gain +(number) Sp. Def. when entering battle. Credit mult +0.1.
+Enemy Pokémon gain +(number) Speed when entering battle. Credit mult +0.2.
+Enemy Pokémon gain +(number) Speed when entering battle. Credit mult +0.2.
+Enemy Pokémon gain +(number) Accuracy when entering battle. Credit mult +0.05.
+Enemy Pokémon gain +(number) Accuracy when entering battle. Credit mult +0.05.
+Enemy Pokémon gain +(number) Evasion when entering battle. Credit mult +0.2.
+Enemy Pokémon gain +(number) Evasion when entering battle. Credit mult +0.2.
+Enemy Pokémon are immune to status conditions. Credit mult +0.15.
+Enemy Pokémon are immune to status conditions. Credit mult +0.15.
+Enemy Pokémon are immune to flinch, trap and confusion. Credit mult +0.15.
+Enemy Pokémon are immune to flinch, trap and confusion. Credit mult +0.15.
+Enemy Pokémon can't recieve critical hits for 999 turns. Credit mult +0.15.
+Enemy Pokémon can't recieve critical hits for 999 turns. Credit mult +0.15.
+\<<r>>I'm sorry, but you need at least $5000 to initiate a wonder trade.
+\<<r>>I'm sorry, but you need at least $5000 to initiate a wonder trade.
 \<<r>>Great, let's begin!
 \<<r>>Great, let's begin!
 Can't save the game here!
@@ -93789,8 +96343,8 @@ The storm seems to have died down a bit...
 The storm seems to have died down a bit...
 Your Dynamax Adventure is over!
 Your Dynamax Adventure is over!
-B#{floor_num}F
-B#{floor_num}F
+B{1}F
+B{1}F
 \me[Max Raid Intro]You ventured deeper into the lair...\wt[34] ...\wt[34] ...\wt[60]!\wtnp[8]
 \me[Max Raid Intro]You ventured deeper into the lair...\wt[34] ...\wt[34] ...\wt[60]!\wtnp[8]
 There's a strong {1}-type reaction coming from within the den!
@@ -93909,10 +96463,6 @@ Floor Reached:
 Floor Reached:
 Pokémon Battled:
 Pokémon Battled:
-B#{floor}F
-B#{floor}F
-#{battles}
-#{battles}
 You encountered a Scientist!
 You encountered a Scientist!
 How have the results of your adventure been so far?
@@ -94033,24 +96583,24 @@ A Bug, Dark, or Ghost-type Pokémon may be able to see through the darkness and 
 A Bug, Dark, or Ghost-type Pokémon may be able to see through the darkness and lead you through it.
 A massive boulder blocks your path forward.
 A massive boulder blocks your path forward.
-A Pokémon sufficienty trained in Attack may be physically capable of moving it.
-A Pokémon sufficienty trained in Attack may be physically capable of moving it.
+A Pokémon sufficiently trained in Attack may be physically capable of moving it.
+A Pokémon sufficiently trained in Attack may be physically capable of moving it.
 Falling rocks makes it too dangerous to move forward.
 Falling rocks makes it too dangerous to move forward.
-A Pokémon sufficienty trained in Defense may be tough enough to shield you from harm.
-A Pokémon sufficienty trained in Defense may be tough enough to shield you from harm.
+A Pokémon sufficiently trained in Defense may be tough enough to shield you from harm.
+A Pokémon sufficiently trained in Defense may be tough enough to shield you from harm.
 A steep incline makes it too difficult to move forward.
 A steep incline makes it too difficult to move forward.
-A Pokémon sufficienty trained in Speed may be quick enough to carry you forward.
-A Pokémon sufficienty trained in Speed may be quick enough to carry you forward.
+A Pokémon sufficiently trained in Speed may be quick enough to carry you forward.
+A Pokémon sufficiently trained in Speed may be quick enough to carry you forward.
 An impenetrable barrier of Dynamax energy blocks your path forward.
 An impenetrable barrier of Dynamax energy blocks your path forward.
-A Pokémon sufficienty trained in Special Attack may be powerful enough to blast through it.
-A Pokémon sufficienty trained in Special Attack may be powerful enough to blast through it.
+A Pokémon sufficiently trained in Special Attack may be powerful enough to blast through it.
+A Pokémon sufficiently trained in Special Attack may be powerful enough to blast through it.
 A powerful wave of Dynamax energy prevents you from moving forward.
 A powerful wave of Dynamax energy prevents you from moving forward.
-A Pokémon sufficienty trained in Special Defense may have enough fortitude to carry you through it.
-A Pokémon sufficienty trained in Special Defense may have enough fortitude to carry you through it.
+A Pokémon sufficiently trained in Special Defense may have enough fortitude to carry you through it.
+A Pokémon sufficiently trained in Special Defense may have enough fortitude to carry you through it.
 An intimidating gauntlet of various challenges prevents you from moving forward.
 An intimidating gauntlet of various challenges prevents you from moving forward.
 A Pokémon with balanced training may be capable of overcoming the numerous obstacles.
@@ -94059,8 +96609,8 @@ You suddenly lost your footing and fell down a deep shaft!
 You suddenly lost your footing and fell down a deep shaft!
 An overgrown mushroom nearby suddenly burst and released a cloud of spores!
 An overgrown mushroom nearby suddenly burst and released a cloud of spores!
-A mysterious ooze leaked from the cieling and fell towards you!
-A mysterious ooze leaked from the cieling and fell towards you!
+A mysterious ooze leaked from the ceiling and fell towards you!
+A mysterious ooze leaked from the ceiling and fell towards you!
 A geyser of steam suddenly erupted beneath your feet!
 A geyser of steam suddenly erupted beneath your feet!
 An electrical pulse was suddenly released by iron deposits nearby!
@@ -94121,190 +96671,6 @@ Graphics/Pictures/Pokedex/forms_overlay
 Graphics/Pictures/Pokedex/forms_overlay
 Forms
 Forms
-Take a screenshot. It is put in the Screenshots folder.
-Take a screenshot. It is put in the Screenshots folder.
-Touch at Your Own Peril
-Touch at Your Own Peril
-Team Luck Reaction
-Team Luck Reaction
-Shiftier Striker 1
-Shiftier Striker 1
-Force Field 1
-Force Field 1
-Afflicter's Advantage
-Afflicter's Advantage
-Mind-Bracing Affliction 4
-Mind-Bracing Affliction 4
-Power Combo
-Power Combo
-Mind-Bracing Infliction 2
-Mind-Bracing Infliction 2
-Catalytic Infliction
-Catalytic Infliction
-Brainstorm
-Brainstorm
-Fortuitous X3
-Fortuitous X3
-Honing Hit
-Honing Hit
-Seeking Hit
-Seeking Hit
-Brain Gain
-Brain Gain
-Pep Rally
-Pep Rally
-Fleeter Feet
-Fleeter Feet
-Strengthening Status
-Strengthening Status
-Journey from Pallet
-Journey from Pallet
-Pride of Pallet
-Pride of Pallet
-Sandy Brawn Gain
-Sandy Brawn Gain
-Evasive Maneusvers
-Evasive Maneusvers
-Bad Break
-Bad Break
-Illuminating White Blaze
-Illuminating White Blaze
-MP Regain
-MP Regain
-Look Alive
-Look Alive
-Team Shout
-Team Shout
-Gentle Morning Sun
-Gentle Morning Sun
-Warm Moonlight
-Warm Moonlight
-Everlasting Rainbow
-Everlasting Rainbow
-Rock-Solid Rest
-Rock-Solid Rest
-Fierce Entry 2
-Fierce Entry 2
-Fierce Entry 6
-Fierce Entry 6
-Grand Entry 2
-Grand Entry 2
-Grand Entry 6
-Grand Entry 6
-Debut Dash
-Debut Dash
-Smart Entry 2
-Smart Entry 2
-Smart Start
-Smart Start
-Tripping Wire
-Tripping Wire
-Kanto Flag Bearer
-Kanto Flag Bearer
-Johto Flag Bearer
-Johto Flag Bearer
-Hoenn Flag Bearer
-Hoenn Flag Bearer
-Sinnoh Flag Bearer
-Sinnoh Flag Bearer
-Unova Flag Bearer
-Unova Flag Bearer
-Kalos Flag Bearer
-Kalos Flag Bearer
-Alola Flag Bearer
-Alola Flag Bearer
-Galar Flag Bearer
-Galar Flag Bearer
-Flag Bearer
-Flag Bearer
-Kanto Pride
-Kanto Pride
-Johto Pride
-Johto Pride
-Hoenn Pride
-Hoenn Pride
-Unova Pride
-Unova Pride
-Kalos Pride
-Kalos Pride
-Alola Pride
-Alola Pride
-Galar Pride
-Galar Pride
-Pride
-Pride
-Kanto Spirit
-Kanto Spirit
-Johto Spirit
-Johto Spirit
-Hoenn Spirit
-Hoenn Spirit
-Unova Spirit
-Unova Spirit
-Kalos Spirit
-Kalos Spirit
-Alola Spirit
-Alola Spirit
-Galar Spirit
-Galar Spirit
-Spirit
-Spirit
-Evasive Strike
-Evasive Strike
-Mind Games
-Mind Games
-Sundering
-Sundering
-Ruthless
-Ruthless
-Punishing Strike
-Punishing Strike
-Tripping Strike
-Tripping Strike
-Defense Destroyer
-Defense Destroyer
-Super Slowering Hit
-Super Slowering Hit
-Satisfied Snarl
-Satisfied Snarl
-Lucky Seven
-Lucky Seven
-Disarm
-Disarm
-Unfortunate Strike
-Unfortunate Strike
-Discombobulate
-Discombobulate
-Healing Sun
-Healing Sun
-Sunbathe
-Sunbathe
-Refreshing Rain
-Refreshing Rain
-Shock Recovery
-Shock Recovery
-Haunted Healing
-Haunted Healing
-Brawling Restoration
-Brawling Restoration
-Umbral Restoration
-Umbral Restoration
-Venomous
-Venomous
-Hassling Hit
-Hassling Hit
-Gobsmack
-Gobsmack
-Scorching Touch
-Scorching Touch
-Attack Trap
-Attack Trap
-Sand Fortress
-Sand Fortress
-Solar Shield
-Solar Shield
-Fast Runner
-Fast Runner
 [25]
 1
 Cool Ribbon
@@ -94692,8 +97058,8 @@ A Ribbon awarded for defeating the Dome Ace at the Battle Frontier.
 A Ribbon awarded for defeating the Palace Maven at the Battle Frontier.
 A Ribbon awarded for defeating the Palace Maven at the Battle Frontier.
 49
-Ribbon for clearing the Pokémon League and entering the Hall of Fame in another region. 
-Ribbon for clearing the Pokémon League and entering the Hall of Fame in another region. 
+Ribbon for clearing the Pokémon League and entering the Hall of Fame in another region.
+Ribbon for clearing the Pokémon League and entering the Hall of Fame in another region.
 50
 Ribbon awarded for beating the Sinnoh Champion and entering the Hall of Fame.
 Ribbon awarded for beating the Sinnoh Champion and entering the Hall of Fame.

@@ -246,23 +246,23 @@ class DynAdventureState
       text = "{1} bravely traversed the darkness and led you across."
     when 6
       pbMessage(_INTL("A massive boulder blocks your path forward."))
-      pbMessage(_INTL("A Pokémon sufficienty trained in Attack may be physically capable of moving it."))
+      pbMessage(_INTL("A Pokémon sufficiently trained in Attack may be physically capable of moving it."))
       text = "{1} flexed its muscles and tossed the boulder aside with ease!"
     when 7
       pbMessage(_INTL("Falling rocks makes it too dangerous to move forward."))
-      pbMessage(_INTL("A Pokémon sufficienty trained in Defense may be tough enough to shield you from harm."))
+      pbMessage(_INTL("A Pokémon sufficiently trained in Defense may be tough enough to shield you from harm."))
       text = "{1} unflinchingly shrugged off the falling rocks as you moved forward!"
     when 8
       pbMessage(_INTL("A steep incline makes it too difficult to move forward."))
-      pbMessage(_INTL("A Pokémon sufficienty trained in Speed may be quick enough to carry you forward."))
+      pbMessage(_INTL("A Pokémon sufficiently trained in Speed may be quick enough to carry you forward."))
       text = "{1} bolted you up the incline without breaking a sweat!"
     when 9
       pbMessage(_INTL("An impenetrable barrier of Dynamax energy blocks your path forward."))
-      pbMessage(_INTL("A Pokémon sufficienty trained in Special Attack may be powerful enough to blast through it."))
+      pbMessage(_INTL("A Pokémon sufficiently trained in Special Attack may be powerful enough to blast through it."))
       text = "{1} let out a yawn and effortlessly shattered the barrier!"
     when 10
       pbMessage(_INTL("A powerful wave of Dynamax energy prevents you from moving forward."))
-      pbMessage(_INTL("A Pokémon sufficienty trained in Special Defense may have enough fortitude to carry you through it."))
+      pbMessage(_INTL("A Pokémon sufficiently trained in Special Defense may have enough fortitude to carry you through it."))
       text = "{1} swatted away the waves of energy and carried you through unscathed!"
     when 11
       pbMessage(_INTL("An intimidating gauntlet of various challenges prevents you from moving forward."))
@@ -313,7 +313,7 @@ class DynAdventureState
       text2 = "Luckily, the spores had no effect on {1}!"
       text3 = "{1} became sleepy due to the spores!"
     when 2
-      pbMessage(_INTL("A mysterious ooze leaked from the cieling and fell towards you!"))
+      pbMessage(_INTL("A mysterious ooze leaked from the ceiling and fell towards you!"))
       text1 = "{1} pushed you aside and was hit by the mysterious ooze instead!"
       text2 = "Luckily, the mysterious ooze had no effect on {1}!"
       text3 = "{1} became poisoned due to the mysterious ooze!"
